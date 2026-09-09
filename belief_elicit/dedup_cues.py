@@ -21,6 +21,7 @@ import argparse
 import itertools
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,6 +40,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 IOU_DEFAULT = 0.90
 RECALL_DEFAULT = 0.95
+
+#: stdout sanitiser, switched on by --no-names.  Cue names and true labels of a private
+#: dataset can carry a street name or a house number; the JSON stays complete (it lives in
+#: a git-ignored directory), only the console output is scrubbed.
+_SAFE = None
+
+
+def safe(s, width=None):
+    """Identity by default; with --no-names, replace the string by a redacted stand-in."""
+    s = "" if s is None else str(s)
+    if _SAFE:
+        s = re.sub(r"\d", "#", s)
+        s = "<redacted>" if _SAFE == "hide" else s
+    return s if width is None else s[:width]
 
 
 # ---------------- geometry ----------------
@@ -150,7 +165,7 @@ def build_all(sweep_path=SWEEP, src=SRC, iou_thr=IOU_DEFAULT, recall_thr=RECALL_
         d["place"] = r["true_label"].split(",")[0]
         images[iid] = d
         if verbose and d["affected"]:
-            print(f"  {d['place'][:18]:18s} m {m} -> {d['n_merged']}", flush=True)
+            print(f"  {safe(d['place'], 18):18s} m {m} -> {d['n_merged']}", flush=True)
     return {"meta": {"iou_threshold": iou_thr, "recall_threshold": recall_thr,
                      "src": os.path.relpath(src, ROOT).replace("\\", "/"),
                      "n_images": len(images), "missing_source_json": missing},
@@ -170,7 +185,12 @@ def main():
     ap.add_argument("--src", default=SRC)
     ap.add_argument("--sweep", default=SWEEP)
     ap.add_argument("--out", default=OUT)
+    ap.add_argument("--no-names", action="store_true",
+                    help="never print a cue name or a true label (the JSON keeps them); "
+                         "use it for datasets whose labels are private")
     a = ap.parse_args()
+    global _SAFE
+    _SAFE = "hide" if a.no_names else None
 
     print(f"=== 掩码几何去重(IoU>={a.iou:.2f} 合并;包含 recall>={a.recall:.2f} 仅报告)===")
     data = build_all(a.sweep, a.src, a.iou, a.recall)
@@ -188,18 +208,18 @@ def main():
     print(f"\n--- 全部合并组({len(merged_groups)} 组)---")
     for d, g in sorted(merged_groups, key=lambda x: -max(i[2] for i in x[1]["pair_ious"])):
         ious = ", ".join(f"{a_}-{b_}:{v:.3f}" for a_, b_, v in g["pair_ious"])
-        print(f"  [{d['place'][:16]:16s}] m={d['n_cues']} 组 {g['members']}  IoU {ious}"
+        print(f"  [{safe(d['place'], 16):16s}] m={d['n_cues']} 组 {g['members']}  IoU {ious}"
               f"  | 成员 vs 并集最大差 {g['max_member_diff_px']} px "
               f"({g['max_member_diff_frac']*100:.2f}%)")
         for k, nm in zip(g["members"], g["names"]):
-            print(f"        {k}: {nm}")
+            print(f"        {k}: {safe(nm)}")
 
     cont = [(d, c) for d in imgs.values() for c in d["containment"]]
     print(f"\n--- 包含关系(recall>={a.recall:.2f} 且 IoU<{a.iou:.2f};**不合并**,仅报告)"
           f":{len(cont)} 对 ---")
     for d, c in sorted(cont, key=lambda x: -x[1]["recall_inner_in_outer"])[:25]:
-        print(f"  [{d['place'][:16]:16s}] recall={c['recall_inner_in_outer']:.3f} "
-              f"IoU={c['iou']:.3f}  '{c['inner_name'][:34]}' ⊂ '{c['outer_name'][:34]}'")
+        print(f"  [{safe(d['place'], 16):16s}] recall={c['recall_inner_in_outer']:.3f} "
+              f"IoU={c['iou']:.3f}  '{safe(c['inner_name'], 34)}' ⊂ '{safe(c['outer_name'], 34)}'")
     if len(cont) > 25:
         print(f"  ...(另有 {len(cont)-25} 对)")
 

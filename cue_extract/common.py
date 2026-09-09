@@ -17,14 +17,25 @@ SAM3DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results_sam3
 VOCABDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results_vocab")
 
 
-def load_subsets():
+def load_subsets(extra=None):
     """data/subset*.jsonl -> {image_id: item}.
 
     Sorted glob, later files overwrite earlier ones (so the hi-res `subset_sample`
     entries win) — every caller depends on exactly this order.
+
+    `extra` is an optional path (or iterable of paths) to additional JSONL manifests,
+    read *after* the glob so their records win.  It exists for datasets that must stay
+    outside the `data/subset*.jsonl` namespace — DoxBench is gated and research-only, so
+    `data/doxbench/subset_dox20.jsonl` is reachable only through an explicit `--src` and
+    can never leak into an im2gps3k run.
     """
     out = {}
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "subset*.jsonl"))):
+    paths = sorted(glob.glob(os.path.join(ROOT, "data", "subset*.jsonl")))
+    if extra:
+        if isinstance(extra, (str, bytes, os.PathLike)):
+            extra = [extra]
+        paths += [p if os.path.isabs(p) else os.path.join(ROOT, p) for p in extra]
+    for f in paths:
         for line in open(f, encoding="utf-8"):
             it = json.loads(line)
             out[it["image_id"]] = it

@@ -67,10 +67,31 @@ def forward_coord(name):
         return None
 
 
+def parse_args(argv=None):
+    """Paths only; every default reproduces the im2gps3k `gallery_v2.json` build exactly.
+
+    A second dataset (YFCC4k) needs the identical construction over its own pool and must
+    not touch the im2gps3k caches, so the four paths are flags rather than constants.
+    """
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", default=SRC, help="subset JSONL whose rows seed the gallery")
+    ap.add_argument("--out", default=OUT, help="gallery JSON to write")
+    ap.add_argument("--gt-cache", default=GT, help="coord -> 'City, Country' cache")
+    ap.add_argument("--fwd-cache", default=FWD, help="label -> [lat, lon] cache")
+    args = ap.parse_args(argv)
+    for k in ("src", "out", "gt_cache", "fwd_cache"):
+        v = getattr(args, k)
+        setattr(args, k, v if os.path.isabs(v) else os.path.join(ROOT, v))
+    return args
+
+
 def main():
+    args = parse_args()
+    GT, FWD, SRC, OUT = args.gt_cache, args.fwd_cache, args.src, args.out
     gt = json.load(open(GT, encoding="utf-8")) if os.path.exists(GT) else {}
     fwd = json.load(open(FWD, encoding="utf-8")) if os.path.exists(FWD) else {}
-    rows = [json.loads(l) for l in open(SRC, encoding="utf-8")]
+    rows = [json.loads(l) for l in open(SRC, encoding="utf-8") if l.strip()]
 
     # 1) 每张图 → 城市级标签(缓存复用)
     labels = []
@@ -100,6 +121,7 @@ def main():
     # 3) 结构化 gallery_v2(留 text/ref_image 空位)
     gallery = [{"label": lab, "gps": fwd.get(lab), "text": None, "ref_image": None}
                for lab in uniq if fwd.get(lab)]
+    os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
     json.dump(gallery, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     dropped = [lab for lab in uniq if not fwd.get(lab)]
     print(f"\ngallery_v2: {len(gallery)} 个候选(带坐标)  | forward 新增 {new_fwd}")

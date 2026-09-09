@@ -77,3 +77,15 @@ belief_elicit/distributed_results/
 
 # Remote experiment controller runtime state and outputs
 .remote_control/
+
+# DoxBench (gated, research-only license): never commit images, GT, or derived renders
+data/doxbench/
+experiments/**/doxbench_renders/
+data/yfcc4k/
+
+# Overleaf upload bundle (generated; large PDFs)
+paper/overleaf_upload/
+
+# Local-only retained measurements and maintenance runtimes
+.local/
+data/measurement_history/

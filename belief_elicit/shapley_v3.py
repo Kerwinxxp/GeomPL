@@ -126,14 +126,23 @@ def control_maxima(gc, ic):
 
 # ---------------- the run ----------------
 
-def run(dedup, out, groups_path=GROUPS_DEFAULT, sweep_path=SWEEP, lattice_path=LATTICE):
-    """Attribute every maskable image and write `out`. dedup=True merges duplicate-mask cues."""
+def run(dedup, out, groups_path=GROUPS_DEFAULT, sweep_path=SWEEP, lattice_path=LATTICE,
+        inpaint_path=INPAINT, inpaint_ctrl_path=INPAINT_CTRL, gray_ctrl_path=GRAY_CTRL):
+    """Attribute every maskable image and write `out`. dedup=True merges duplicate-mask cues.
+
+    The inpaint / control arms are looked up by `image_id`, so a dataset that has none of
+    them (DoxBench) can pass "" / "none" for the three paths and skip the read entirely;
+    the resolvability and inpaint fields are then simply None.
+    """
+    def _arm(p):
+        return load_inpaint(p) if (dedup and p and str(p).lower() != "none") else {}
+
     sweep = load_sweep(sweep_path)
     lattice = load_lattice(lattice_path)
     G = json.load(open(groups_path, encoding="utf-8"))["images"] if dedup else {}
-    inpaint = load_inpaint(INPAINT) if dedup else {}
-    ictrl = load_inpaint(INPAINT_CTRL) if dedup else {}
-    gctrl = load_inpaint(GRAY_CTRL) if dedup else {}
+    inpaint = _arm(inpaint_path)
+    ictrl = _arm(inpaint_ctrl_path)
+    gctrl = _arm(gray_ctrl_path)
 
     rows, skipped, n_inpaint_ok, n_inpaint_bad, bad_ids = [], 0, 0, 0, []
     for r in sweep:
@@ -321,9 +330,16 @@ def main():
                          "with --no-dedup")
     ap.add_argument("--no-dedup", action="store_true",
                     help="skip the merge and attribute the raw cue list (= shapley_v2)")
+    ap.add_argument("--inpaint", default=INPAINT,
+                    help="LaMa arm results JSON; 'none' for a dataset without one")
+    ap.add_argument("--inpaint-controls", default=INPAINT_CTRL,
+                    help="LaMa control results JSON; 'none' for a dataset without one")
+    ap.add_argument("--controls", default=GRAY_CTRL,
+                    help="gray equal-area control results JSON; 'none' if there is none")
     a = ap.parse_args()
     dedup = not a.no_dedup
-    run(dedup, a.out or (OUT if dedup else SHAPLEY_V2), a.groups, a.sweep, a.lattice)
+    run(dedup, a.out or (OUT if dedup else SHAPLEY_V2), a.groups, a.sweep, a.lattice,
+        a.inpaint, a.inpaint_controls, a.controls)
 
 
 if __name__ == "__main__":

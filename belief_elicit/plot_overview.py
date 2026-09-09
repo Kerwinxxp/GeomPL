@@ -33,11 +33,17 @@ OUT = os.path.join(FIGDIR, "georanker_overview.png")
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shapley", default=SHAP, help="attribution JSON (default shapley_v2)")
-    ap.add_argument("--controls", default=CTRL)
+    ap.add_argument("--controls", default=CTRL,
+                    help="equal-area gray-control JSON; pass 'none' (or a path that does "
+                         "not exist) for a dataset that has no control arm — the "
+                         "resolvability colouring and rates are then simply left out")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args()
     S = load_shapley(a.shapley)
-    C = by_image(load_controls(a.controls))
+    have_ctrl = (a.controls or "").lower() not in ("", "none") and os.path.exists(a.controls)
+    if not have_ctrl:
+        print(f"[note] no control arm ({a.controls!r}) — resolvability is not shown")
+    C = by_image(load_controls(a.controls)) if have_ctrl else {}
     # per-cue table: v_single, phi, area, resolvable (real > its own control max), category
     rows = []
     for r in S:
@@ -55,6 +61,7 @@ def main():
             rows.append(dict(cat=c["category"] or "unknown", v=c["v_single"],
                              phi=c["phi"], area=area or 0.05,
                              resolv=(cmax is not None and c["v_single"] > cmax)))
+    n_img = len({r["image_id"] for r in S})
     v = np.array([x["v"] for x in rows]); phi = np.array([x["phi"] for x in rows])
     res = np.array([x["resolv"] for x in rows])
     area = np.array([x["area"] for x in rows])
@@ -65,15 +72,17 @@ def main():
     lim = max(v.max(), phi.max()) * 1.05
     ax[0].plot([0, lim], [0, lim], color="#999", ls="--", lw=1, label="φ = v (no correction)")
     ax[0].plot([0, lim], [0, lim / 2], color="#CCC", ls=":", lw=1, label="φ = v/2")
-    for m, c, lab in [(res, GREEN, "resolvable (real>ctrl max)"),
-                      (~res, RED, "not resolvable")]:
+    groups = ([(res, GREEN, "resolvable (real>ctrl max)"), (~res, RED, "not resolvable")]
+              if have_ctrl else [(np.ones(len(rows), bool), BLUE, "cue")])
+    for m, c, lab in groups:
         ax[0].scatter(v[m], phi[m], s=20 + area[m] * 260, c=c, alpha=0.6,
                       edgecolors="white", linewidths=0.5,
                       label=f"{lab}  ({int(m.sum())})")
     ax[0].set_xlabel("single-cue mPL  v({k})  (baseline)")
     ax[0].set_ylabel("Shapley $\\varphi_k$  (corrected)")
-    ax[0].set_title(f"(a) All {len(rows)} cues across 95 images\n"
-                    "point size ∝ mask area; color = artifact-resolvable", fontsize=11)
+    ax[0].set_title(f"(a) All {len(rows)} cues across {n_img} images\n"
+                    + ("point size ∝ mask area; color = artifact-resolvable" if have_ctrl
+                       else "point size ∝ mask area"), fontsize=11)
     ax[0].legend(fontsize=8, loc="upper left")
     ax[0].set_xlim(0, lim); ax[0].set_ylim(0, lim * 0.75)
     ax[0].grid(color="#EEE", zorder=0); ax[0].set_axisbelow(True)
@@ -94,19 +103,21 @@ def main():
     for yi, c, vm, pm, rr in zip(y, cats, vmed, pmed, resr):
         ax[1].text(vm + 0.002, yi + h / 2, f"{vm:.3f}", va="center", fontsize=8, color="#555")
         ax[1].text(pm + 0.002, yi - h / 2, f"{pm:.3f}", va="center", fontsize=8, color="#1565C0")
-        ax[1].text(max(vm, pm) + 0.018, yi, f"resolvable {rr*100:.0f}%",
-                   va="center", fontsize=8, color="#C62828")
+        if have_ctrl:
+            ax[1].text(max(vm, pm) + 0.018, yi, f"resolvable {rr*100:.0f}%",
+                       va="center", fontsize=8, color="#C62828")
     ax[1].set_yticks(y); ax[1].set_yticklabels([f"{c} (n={len(cat[c]['v'])})" for c in cats],
                                                fontsize=9)
     ax[1].set_xlabel("median mPL (nats/1000 km)")
-    ax[1].set_title("(b) Per-category: baseline mPL → Shapley φ + resolvability",
-                    fontsize=11)
+    ax[1].set_title("(b) Per-category: baseline mPL → Shapley φ + resolvability" if have_ctrl
+                    else "(b) Per-category: baseline mPL → Shapley φ", fontsize=11)
     ax[1].legend(fontsize=8.5, loc="lower right")
     ax[1].set_xlim(0, max(vmed) * 1.55)
     ax[1].grid(axis="x", color="#EEE", zorder=0); ax[1].set_axisbelow(True)
 
-    fig.suptitle("Per-cue location leakage across 95 images: raw mPL, Shapley correction, "
-                 "and artifact-resolvability", fontsize=12.5, y=1.01)
+    fig.suptitle(f"Per-cue location leakage across {n_img} images: raw mPL, Shapley "
+                 + ("correction, and artifact-resolvability" if have_ctrl else "correction"),
+                 fontsize=12.5, y=1.01)
     fig.tight_layout()
     save(fig, a.out, dpi=130)
 

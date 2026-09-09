@@ -30,11 +30,9 @@ INPAINT_VOCAB = os.path.join(HERE, "georanker_inpaint_vocab_results.json")
 SHAPLEY_V2 = os.path.join(HERE, "shapley_v2_results.json")
 SHAPLEY_V3 = os.path.join(HERE, "shapley_v3_results.json")
 DEDUP_GROUPS = os.path.join(HERE, "cue_dedup_groups.json")
-ALT_ATTRIBUTION = os.path.join(HERE, "alt_attribution_results.json")
 CALIBRATE_TAU = os.path.join(HERE, "calibrate_tau_results.json")
 ORDER2_VALIDATION = os.path.join(HERE, "order2_shapley_validation.json")
 LOCATION_PRIOR = os.path.join(HERE, "location_prior.json")
-PROTECTION_SET = os.path.join(HERE, "protection_set_results.json")
 
 # ---- generated reports ----
 DEDUP_REPORT_MD = os.path.join(HERE, "dedup_report.md")
@@ -43,7 +41,6 @@ INPAINT_REPORT_MD = os.path.join(HERE, "inpaint_report.md")
 INPAINT_SUMMARY = os.path.join(HERE, "inpaint_summary.json")
 VOCAB_REPORT_MD = os.path.join(HERE, "vocab_vs_gpt4o.md")
 VOCAB_REPORT_JSON = os.path.join(HERE, "vocab_vs_gpt4o.json")
-PROTECTION_SET_MD = os.path.join(HERE, "protection_set_report.md")
 
 # ---- pixel caches and inputs ----
 INPAINT_CACHE = os.path.join(HERE, "inpaint_cache")

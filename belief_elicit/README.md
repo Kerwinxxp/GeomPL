@@ -51,17 +51,14 @@ runner / report / plot script is a thin CLI over them.
 | `shapley_v3.py` | `shapley_v3_results.json` — holds the single attribution implementation, `run(dedup=...)` |
 | `shapley_v2.py` | `shapley_v2_results.json` — the same `run` with `dedup=False` (thin CLI) |
 | `order2_shapley.py` | `order2_shapley_validation.json` (CLI over `attribution.order2_shapley`) |
-| `alt_attribution.py` | `alt_attribution_results.json` |
 | `calibrate_tau.py` | `calibrate_tau_results.json` |
 | `dedup_report.py` | `dedup_report.md` + `.json` |
 | `inpaint_report.py` | `[vocab_]inpaint_report.md` + `[vocab_]inpaint_summary.json` |
 | `vocab_vs_gpt4o.py` | `vocab_vs_gpt4o.md` + `.json` |
 | `control_report.py` | stdout only (artifact floor, resolvability, corrected phi) |
-| `protection_set.py` | `protection_set_results.json` + `protection_set_report.md` — selection-strategy comparison under the risk metrics |
 
 **Figures** — `plot_overview` · `plot_georanker_sweep` · `plot_shapley_v2` ·
 `plot_control_v2` · `plot_dedup` · `plot_inpaint` · `plot_inpaint_check` ·
-`plot_vocab_vs_gpt4o` · `plot_case_study` · `plot_pipeline_v2` · `plot_protection_set`, all writing into
 `figures/` via `plotstyle.save`.
 
 ---
@@ -160,7 +157,6 @@ python -m belief_elicit.shapley_v3        # φ + SII after de-dup  ← primary a
 #   (both are the same implementation: shapley_v3.run(dedup=True|False))
 python -m belief_elicit.dedup_report      # BEFORE/AFTER report (v2 vs v3) → dedup_report.md
 python -m belief_elicit.control_report    # artifact floor, resolvability, corrected φ (stdout)
-python -m belief_elicit.alt_attribution   # Banzhaf / additive surrogate / Harsanyi / minimal sufficient set
 python -m belief_elicit.calibrate_tau     # temperature sensitivity, NLL/Brier/ECE, mPL ∝ 1/τ
 ```
 
@@ -181,21 +177,9 @@ python -m belief_elicit.inpaint_report                       # → inpaint_repor
 python -m belief_elicit.vocab_vs_gpt4o                       # GPT-4o vs fixed-vocabulary cue lists
 ```
 
-### 4.6 Protection-set selection (which cues to actually remove)
+### 4.6 Archived extensions
 
-Attribution says *which cue explains the shift*; protection asks *what is left after
-treating S*. The risk metrics live in `risk.py` and are measured against the adversary's
-content-free prior π, elicited once on the GPU:
-
-```bash
-# 1) the reference prior π: three content-free probes (GeoRanker venv, ~3 min)
-belief_elicit/.venv_gr/Scripts/python.exe -m belief_elicit.location_prior
-
-# 2) six selection strategies × every budget k, on the full gray lattice (CPU, ~2 s)
-python -m belief_elicit.protection_set        # + a k ≤ 2 replicate on the inpaint arm
-```
-
-Without step 1 the analysis falls back to a uniform prior and says so loudly.
+Standalone protection-set selection and alternative-attribution reports are on the local recycle branch. See the root README for the active scope and recovery instructions.
 
 ### 4.7 Figures
 
@@ -213,7 +197,6 @@ python -m belief_elicit.plot_inpaint_check
 python -m belief_elicit.plot_vocab_vs_gpt4o
 python -m belief_elicit.plot_case_study 158307292 754780171
 python -m belief_elicit.plot_pipeline_v2                     # explainer figures for the v2 pipeline
-python -m belief_elicit.plot_protection_set                 # -> figures/protection_set.png
 ```
 
 All long runs save incrementally and resume automatically if interrupted.
@@ -233,12 +216,9 @@ once the weights are cached.
 | `georanker_inpaint_results.json` | LaMa-inpaint scores: singles, pairs, all, per-cue controls |
 | `georanker_inpaint_control_results.json` | inpaint vs same-placement gray controls (`c*` / `cg*`) |
 | `georanker_inpaint_vocab_results.json` | same, for the fixed-vocabulary cue list |
-| `alt_attribution_results.json` | Banzhaf, additive-surrogate `R²`, Harsanyi dividends, minimal sufficient sets |
 | `order2_shapley_validation.json` | accuracy of the second-order truncation against the exact gray-block lattice |
 | `calibrate_tau_results.json` | τ sensitivity, NLL/Brier/ECE, `mPL(τ) ≈ mPL(1)/τ` |
 | `location_prior.json` | the adversary's content-free prior π (gray / noise / blur probes + their average) and the uniform reference |
-| `protection_set_results.json` | per-image risk cache over every subset, the six strategies' picks at every k, minimal-k/η, misleading-cue statistics, inpaint replicate |
-| `dedup_report.md` · `inpaint_report.md` · `vocab_inpaint_report.md` · `vocab_vs_gpt4o.md` · `protection_set_report.md` | generated prose reports |
 
 Full belief distributions are persisted, so any change of geometry (merge radius,
 multi-resolution partitions) is pure post-processing — no re-scoring needed.
@@ -259,7 +239,6 @@ multi-resolution partitions) is pure post-processing — no re-scoring needed.
 | `figures/case_newyork_*.png` | overlap case: `Σv({k}) > v(N)`, Shapley corrects downward |
 | `figures/case_slovenia_*.png` | backup case: `Σv({k}) < v(N)`, Shapley corrects upward |
 | `figures/pipeline_v2_walkthrough.png` · `pipeline_v2_diagram.png` | end-to-end explainer for the v2 pipeline |
-| `figures/protection_set.png` | protection: residual risk vs budget k, regret per strategy, minimal-k/η curves, and φ vs the *signed* contribution |
 
 ## 7. Headline numbers (100 images, 95 with maskable cues)
 
