@@ -1,0 +1,6239 @@
+{
+ "n_photos": 200,
+ "regions_per_photo": {
+  "0": 1,
+  "1": 4,
+  "2": 16,
+  "3": 19,
+  "4": 19,
+  "5": 26,
+  "6": 26,
+  "7": 25,
+  "8": 17,
+  "9": 13,
+  "10": 13,
+  "11": 6,
+  "12": 9,
+  "13": 2,
+  "14": 3,
+  "15": 1
+ },
+ "groups_per_photo": {
+  "0": 1,
+  "1": 9,
+  "2": 37,
+  "3": 46,
+  "4": 51,
+  "5": 31,
+  "6": 18,
+  "7": 6,
+  "8": 1
+ },
+ "other_mean": 0.11654801971953703,
+ "other_median": 0.06404251828358971,
+ "other_max": 1.0,
+ "photos_with_star": 67,
+ "words_as_region": {
+  "sky": {
+   "photos": 117,
+   "mean_area": 0.2669974032651116
+  },
+  "tree": {
+   "photos": 64,
+   "mean_area": 0.1255520403323197
+  },
+  "person": {
+   "photos": 59,
+   "mean_area": 0.16267673909789382
+  },
+  "window": {
+   "photos": 50,
+   "mean_area": 0.05496130212725041
+  },
+  "wall": {
+   "photos": 49,
+   "mean_area": 0.19118343427303688
+  },
+  "building": {
+   "photos": 49,
+   "mean_area": 0.24318035621293815
+  },
+  "water": {
+   "photos": 41,
+   "mean_area": 0.26232624476964844
+  },
+  "sign": {
+   "photos": 39,
+   "mean_area": 0.04796749778276873
+  },
+  "forest": {
+   "photos": 37,
+   "mean_area": 0.2145211215629204
+  },
+  "grass": {
+   "photos": 35,
+   "mean_area": 0.14314314810790046
+  },
+  "roof": {
+   "photos": 32,
+   "mean_area": 0.047054624858513784
+  },
+  "pavement": {
+   "photos": 30,
+   "mean_area": 0.11032809442365701
+  },
+  "logo": {
+   "photos": 29,
+   "mean_area": 0.02393711862934303
+  },
+  "railing": {
+   "photos": 29,
+   "mean_area": 0.059894472197332474
+  },
+  "mountain": {
+   "photos": 29,
+   "mean_area": 0.20520604705652265
+  },
+  "cloud": {
+   "photos": 27,
+   "mean_area": 0.08716567787585851
+  },
+  "plant": {
+   "photos": 27,
+   "mean_area": 0.05981865024458166
+  },
+  "clothing": {
+   "photos": 23,
+   "mean_area": 0.1184605815331747
+  },
+  "road": {
+   "photos": 21,
+   "mean_area": 0.13036313664277288
+  },
+  "house": {
+   "photos": 20,
+   "mean_area": 0.09942924492427484
+  },
+  "bush": {
+   "photos": 18,
+   "mean_area": 0.052140354285691595
+  },
+  "rock": {
+   "photos": 18,
+   "mean_area": 0.1220376707205116
+  },
+  "dirt": {
+   "photos": 17,
+   "mean_area": 0.10538830824345893
+  },
+  "stone": {
+   "photos": 17,
+   "mean_area": 0.30792607390973037
+  },
+  "field": {
+   "photos": 15,
+   "mean_area": 0.2320483817877819
+  },
+  "sidewalk": {
+   "photos": 14,
+   "mean_area": 0.05014365310363789
+  },
+  "pole": {
+   "photos": 14,
+   "mean_area": 0.02895893197554916
+  },
+  "floor": {
+   "photos": 13,
+   "mean_area": 0.06372412630109675
+  },
+  "door": {
+   "photos": 13,
+   "mean_area": 0.08284061632275917
+  },
+  "leaves": {
+   "photos": 12,
+   "mean_area": 0.07239381001118995
+  },
+  "hat": {
+   "photos": 12,
+   "mean_area": 0.05747586978985788
+  },
+  "column": {
+   "photos": 12,
+   "mean_area": 0.10596890986196493
+  },
+  "car": {
+   "photos": 12,
+   "mean_area": 0.23238395708633805
+  },
+  "fence": {
+   "photos": 11,
+   "mean_area": 0.1100575446381657
+  },
+  "ceiling": {
+   "photos": 11,
+   "mean_area": 0.14349773470771007
+  },
+  "hill": {
+   "photos": 10,
+   "mean_area": 0.2000276617788493
+  },
+  "chair": {
+   "photos": 10,
+   "mean_area": 0.07636688027313028
+  },
+  "ground": {
+   "photos": 10,
+   "mean_area": 0.17386866983475885
+  },
+  "statue": {
+   "photos": 10,
+   "mean_area": 0.11130353057138771
+  },
+  "sand": {
+   "photos": 9,
+   "mean_area": 0.14205442584506137
+  },
+  "animal": {
+   "photos": 9,
+   "mean_area": 0.06302769284873047
+  },
+  "road marking": {
+   "photos": 8,
+   "mean_area": 0.00801847946244498
+  },
+  "snow": {
+   "photos": 8,
+   "mean_area": 0.2542985627528038
+  },
+  "church": {
+   "photos": 8,
+   "mean_area": 0.18359371010040657
+  },
+  "tower": {
+   "photos": 8,
+   "mean_area": 0.045688037902340106
+  },
+  "cabinet": {
+   "photos": 7,
+   "mean_area": 0.11675432171011868
+  },
+  "food": {
+   "photos": 7,
+   "mean_area": 0.2774112993659402
+  },
+  "street sign": {
+   "photos": 7,
+   "mean_area": 0.026230514783910277
+  },
+  "flag": {
+   "photos": 7,
+   "mean_area": 0.03142131745448072
+  },
+  "table": {
+   "photos": 6,
+   "mean_area": 0.11079696831184926
+  },
+  "lamp": {
+   "photos": 6,
+   "mean_area": 0.03793547675038849
+  },
+  "trash can": {
+   "photos": 6,
+   "mean_area": 0.0077014690623065
+  },
+  "crowd": {
+   "photos": 6,
+   "mean_area": 0.14648921669267526
+  },
+  "platform": {
+   "photos": 6,
+   "mean_area": 0.058751512992584416
+  },
+  "storefront": {
+   "photos": 6,
+   "mean_area": 0.08858990665102118
+  },
+  "bag": {
+   "photos": 6,
+   "mean_area": 0.028561033695145528
+  },
+  "painting": {
+   "photos": 5,
+   "mean_area": 0.04533779511458083
+  },
+  "monument": {
+   "photos": 5,
+   "mean_area": 0.33827941461870037
+  },
+  "flower": {
+   "photos": 5,
+   "mean_area": 0.13389464081428368
+  },
+  "pier": {
+   "photos": 5,
+   "mean_area": 0.15823774478836933
+  },
+  "stairs": {
+   "photos": 5,
+   "mean_area": 0.04683880308880309
+  },
+  "boat": {
+   "photos": 4,
+   "mean_area": 0.08226539630260601
+  },
+  "cup": {
+   "photos": 4,
+   "mean_area": 0.08711278242528242
+  },
+  "bridge": {
+   "photos": 4,
+   "mean_area": 0.06970327310729096
+  },
+  "traffic light": {
+   "photos": 4,
+   "mean_area": 0.004505957793145513
+  },
+  "bus": {
+   "photos": 4,
+   "mean_area": 0.14577488042889827
+  },
+  "skyscraper": {
+   "photos": 3,
+   "mean_area": 0.0504538339359768
+  },
+  "banner": {
+   "photos": 3,
+   "mean_area": 0.054075172928533234
+  },
+  "van": {
+   "photos": 3,
+   "mean_area": 0.017472563975540166
+  },
+  "bench": {
+   "photos": 3,
+   "mean_area": 0.02616711098853956
+  },
+  "palm tree": {
+   "photos": 3,
+   "mean_area": 0.07055163974806831
+  },
+  "train": {
+   "photos": 3,
+   "mean_area": 0.2058644528882624
+  },
+  "railway track": {
+   "photos": 3,
+   "mean_area": 0.11620080965319061
+  },
+  "airplane": {
+   "photos": 3,
+   "mean_area": 0.3834157818532819
+  },
+  "castle": {
+   "photos": 3,
+   "mean_area": 0.2054894130786988
+  },
+  "sofa": {
+   "photos": 2,
+   "mean_area": 0.029099012915977204
+  },
+  "awning": {
+   "photos": 2,
+   "mean_area": 0.015581908439051297
+  },
+  "truck": {
+   "photos": 2,
+   "mean_area": 0.3409469737594738
+  },
+  "poster": {
+   "photos": 2,
+   "mean_area": 0.0960613669395997
+  },
+  "temple": {
+   "photos": 2,
+   "mean_area": 0.1806714239749954
+  },
+  "fountain": {
+   "photos": 2,
+   "mean_area": 0.1151871029609557
+  },
+  "street light": {
+   "photos": 2,
+   "mean_area": 0.015120815371519101
+  },
+  "bird": {
+   "photos": 2,
+   "mean_area": 0.019787354680255807
+  },
+  "palace": {
+   "photos": 2,
+   "mean_area": 0.0948519912497745
+  },
+  "ship": {
+   "photos": 1,
+   "mean_area": 0.01302067373495945
+  },
+  "tent": {
+   "photos": 1,
+   "mean_area": 0.02237601121529693
+  },
+  "parking meter": {
+   "photos": 1,
+   "mean_area": 0.043045596617025186
+  },
+  "mosque": {
+   "photos": 1,
+   "mean_area": 0.6508620689655172
+  }
+ },
+ "photos": [
+  {
+   "key": "482474082",
+   "regions": 4,
+   "other": 0.23067343491450634,
+   "names": [
+    "person",
+    "wall",
+    "floor",
+    "window"
+   ],
+   "areas": [
+    0.3932866220812649,
+    0.21477839446589447,
+    0.11184271005699577,
+    0.04941883848133848
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "1300383440",
+   "regions": 6,
+   "other": 0.18674158852730283,
+   "names": [
+    "person",
+    "wall",
+    "tree",
+    "leaves",
+    "hat",
+    "logo"
+   ],
+   "areas": [
+    0.5251080161794448,
+    0.1858007561132561,
+    0.03896913495127781,
+    0.03119110820003677,
+    0.029559374425445855,
+    0.002630021603235889
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "181848051",
+   "regions": 8,
+   "other": 0.1178094548630263,
+   "names": [
+    "fence",
+    "sky",
+    "sign",
+    "building",
+    "bush",
+    "water",
+    "road",
+    "logo"
+   ],
+   "areas": [
+    0.3623282083103512,
+    0.20709660553410553,
+    0.10208534427284427,
+    0.09601661610590181,
+    0.044596892811178526,
+    0.030139674112888398,
+    0.030563407795550654,
+    0.009363796194153336
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "logo"
+   ]
+  },
+  {
+   "key": "357006445",
+   "regions": 6,
+   "other": 0.06571705036694481,
+   "names": [
+    "hill",
+    "water",
+    "sky",
+    "railing",
+    "grass",
+    "boat"
+   ],
+   "areas": [
+    0.4139459971180591,
+    0.18159160215810463,
+    0.15994981736536978,
+    0.08359304312858148,
+    0.04779079119332462,
+    0.04741169866961563
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "253013198",
+   "regions": 8,
+   "other": 0.13869992441421014,
+   "names": [
+    "sky",
+    "building",
+    "tree",
+    "cloud",
+    "skyscraper",
+    "window",
+    "bush",
+    "sign"
+   ],
+   "areas": [
+    0.22018574697146126,
+    0.1572337643766215,
+    0.2278413617699332,
+    0.12718202896774325,
+    0.0849305938591653,
+    0.02352607709750567,
+    0.01171835100406529,
+    0.008682151539294396
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "43779838",
+   "regions": 9,
+   "other": 0.03231164838307696,
+   "names": [
+    "column",
+    "sky",
+    "railing",
+    "table",
+    "water",
+    "chair",
+    "sand",
+    "grass",
+    "floor"
+   ],
+   "areas": [
+    0.21243054278768564,
+    0.17042680435537577,
+    0.1399498988784703,
+    0.11618889297460726,
+    0.10633209740352598,
+    0.07941742763171335,
+    0.07490653919225347,
+    0.03563895528181243,
+    0.032397193111478824
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1077208489",
+   "regions": 12,
+   "other": 0.12867970010827154,
+   "names": [
+    "sky",
+    "grass",
+    "sidewalk",
+    "building",
+    "water",
+    "person",
+    "roof",
+    "railing",
+    "lamp",
+    "tree",
+    "mountain",
+    "ship"
+   ],
+   "areas": [
+    0.32252277787992073,
+    0.12192038977753264,
+    0.11197038875610305,
+    0.05873858552429981,
+    0.07581816510387938,
+    0.07148219648219649,
+    0.02271914771914772,
+    0.02364481828767543,
+    0.016793579293579292,
+    0.01793758043758044,
+    0.014751996894854038,
+    0.01302067373495945
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "227569033",
+   "regions": 6,
+   "other": 0.3197382331310903,
+   "names": [
+    "sky",
+    "mountain",
+    "ground",
+    "dirt",
+    "building",
+    "grass"
+   ],
+   "areas": [
+    0.3068211068211068,
+    0.15397591469020042,
+    0.11523372862658576,
+    0.05074117484831771,
+    0.02856453392167678,
+    0.024925307961022245
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "499408237",
+   "regions": 9,
+   "other": 0.33674363138648855,
+   "names": [
+    "clothing",
+    "wall",
+    "chair",
+    "cabinet",
+    "column",
+    "leaves",
+    "table",
+    "cup",
+    "food"
+   ],
+   "areas": [
+    0.27444408694408695,
+    0.10816173316173316,
+    0.06659210230638803,
+    0.0892474106759821,
+    0.03961997711997712,
+    0.02522548058262344,
+    0.024636881779738922,
+    0.01733876733876734,
+    0.017989928704214418
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "256718877",
+   "regions": 6,
+   "other": 0.112650621579193,
+   "names": [
+    "cabinet",
+    "wall",
+    "person",
+    "painting",
+    "plant",
+    "lamp"
+   ],
+   "areas": [
+    0.29398786541643684,
+    0.27529143154143154,
+    0.1864764096906954,
+    0.07254232254232254,
+    0.044243762993762994,
+    0.014807586236157664
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "276477189",
+   "regions": 9,
+   "other": 0.10294861187718331,
+   "names": [
+    "sky",
+    "forest",
+    "street sign",
+    "tree",
+    "pole",
+    "wall",
+    "dirt",
+    "house",
+    "bridge"
+   ],
+   "areas": [
+    0.2828798185941043,
+    0.18019677841106413,
+    0.17053533124961695,
+    0.08729520336663193,
+    0.058736031950317666,
+    0.03911181589753018,
+    0.04098741598741599,
+    0.016331382402810974,
+    0.02097761026332455
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "street sign"
+   ]
+  },
+  {
+   "key": "45242953",
+   "regions": 7,
+   "other": 0.058727094441380155,
+   "names": [
+    "sky",
+    "monument",
+    "cloud",
+    "statue",
+    "building",
+    "tree",
+    "pavement"
+   ],
+   "areas": [
+    0.26188177973892257,
+    0.3991836223979081,
+    0.18354451390165677,
+    0.03861131539702968,
+    0.02714193785622357,
+    0.015230792016506301,
+    0.015678944250372823
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "264072697",
+   "regions": 8,
+   "other": 0.025790299227799227,
+   "names": [
+    "forest",
+    "road",
+    "grass",
+    "sky",
+    "wall",
+    "pavement",
+    "bush",
+    "road marking"
+   ],
+   "areas": [
+    0.6111561178525464,
+    0.1264694222283508,
+    0.07989175399889685,
+    0.07775872173193601,
+    0.02787162162162162,
+    0.02724104844640559,
+    0.01372178939143225,
+    0.010099225501011215
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "road marking"
+   ]
+  },
+  {
+   "key": "191259820",
+   "regions": 8,
+   "other": 0.0571860125431554,
+   "names": [
+    "grass",
+    "sky",
+    "water",
+    "cloud",
+    "sand",
+    "house",
+    "fence",
+    "rock"
+   ],
+   "areas": [
+    0.2941027762456334,
+    0.19446742661028377,
+    0.21397290147290146,
+    0.08138750995893854,
+    0.08519871912729056,
+    0.033474801331944186,
+    0.026412892484321056,
+    0.013796960225531655
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "216548983",
+   "regions": 14,
+   "other": 0.08390150354436068,
+   "names": [
+    "house",
+    "sky",
+    "hill",
+    "wall",
+    "road",
+    "fence",
+    "roof",
+    "sidewalk",
+    "plant",
+    "field",
+    "cloud",
+    "window",
+    "leaves",
+    "trash can"
+   ],
+   "areas": [
+    0.08226210904782333,
+    0.17707631100488244,
+    0.20915941451655737,
+    0.13817005781291494,
+    0.057423494923494925,
+    0.04555831341545627,
+    0.0435971685971686,
+    0.03773799309513595,
+    0.02400742579314008,
+    0.035738544667116096,
+    0.026111570754427896,
+    0.018452125594982736,
+    0.014990756062184633,
+    0.005813211170354027
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "trash can"
+   ]
+  },
+  {
+   "key": "159969431",
+   "regions": 9,
+   "other": 0.051771158914016055,
+   "names": [
+    "sky",
+    "dirt",
+    "grass",
+    "mountain",
+    "wall",
+    "house",
+    "road",
+    "bridge",
+    "roof"
+   ],
+   "areas": [
+    0.4508756205184777,
+    0.09975153725153725,
+    0.13873439766296908,
+    0.09048461727033155,
+    0.06952743559886417,
+    0.053012195869338724,
+    0.018256777185348613,
+    0.015276756348184919,
+    0.012309503380931952
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "479751616",
+   "regions": 8,
+   "other": 0.06757267471553186,
+   "names": [
+    "sky",
+    "field",
+    "animal",
+    "tree",
+    "crowd",
+    "house",
+    "street sign",
+    "traffic light"
+   ],
+   "areas": [
+    0.4112760719903577,
+    0.27652524973953546,
+    0.1344724826867684,
+    0.04193989908275623,
+    0.03773416273416273,
+    0.02659036587608016,
+    0.0024667524667524665,
+    0.0014223407080549938
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "street sign",
+    "traffic light"
+   ]
+  },
+  {
+   "key": "244035501",
+   "regions": 7,
+   "other": 0.2998163980306837,
+   "names": [
+    "sky",
+    "tree",
+    "bush",
+    "snow",
+    "building",
+    "rock",
+    "cloud"
+   ],
+   "areas": [
+    0.13201722130293558,
+    0.18116969009826153,
+    0.12698412698412698,
+    0.11333016690159547,
+    0.10736629486629487,
+    0.027218545075687932,
+    0.012097556740413884
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "520721897",
+   "regions": 10,
+   "other": 0.2663087194337194,
+   "names": [
+    "house",
+    "chair",
+    "cabinet",
+    "ceiling",
+    "window",
+    "floor",
+    "table",
+    "painting",
+    "sofa",
+    "lamp"
+   ],
+   "areas": [
+    0.2786142328553043,
+    0.1345117438867439,
+    0.06339343169700312,
+    0.06337044953116382,
+    0.05203018707482993,
+    0.04629613669792241,
+    0.03891886146350432,
+    0.02112204679168965,
+    0.019543459275602134,
+    0.015890731292517005
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "1192463216",
+   "regions": 7,
+   "other": 0.07505336969622683,
+   "names": [
+    "building",
+    "sky",
+    "window",
+    "roof",
+    "railing",
+    "plant",
+    "sign"
+   ],
+   "areas": [
+    0.5235720414291842,
+    0.18343087985945128,
+    0.1286899144042001,
+    0.03575769647198219,
+    0.03262701476987191,
+    0.012024779881922739,
+    0.00884430348716063
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "247114082",
+   "regions": 5,
+   "other": 0.17062598312598312,
+   "names": [
+    "person",
+    "wall",
+    "cabinet",
+    "clothing",
+    "chair"
+   ],
+   "areas": [
+    0.23042174827889114,
+    0.2212927212927213,
+    0.1819140569140569,
+    0.1691449102163388,
+    0.026600580172008743
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "279684899",
+   "regions": 13,
+   "other": 0.10293712079426365,
+   "names": [
+    "pavement",
+    "cup",
+    "railing",
+    "wall",
+    "platform",
+    "bush",
+    "window",
+    "tree",
+    "grass",
+    "roof",
+    "person",
+    "awning",
+    "stone"
+   ],
+   "areas": [
+    0.14231450838593696,
+    0.12280775673632817,
+    0.09952043880615309,
+    0.09414899593471023,
+    0.08582945190088047,
+    0.07779846172703316,
+    0.0721039917468489,
+    0.06545959224530654,
+    0.05009473759473759,
+    0.020005975363118222,
+    0.030286664215235643,
+    0.018039723396866256,
+    0.018652581152581154
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "231068772",
+   "regions": 10,
+   "other": 0.025336561050846765,
+   "names": [
+    "building",
+    "sky",
+    "road",
+    "window",
+    "pavement",
+    "car",
+    "storefront",
+    "person",
+    "sign",
+    "street sign"
+   ],
+   "areas": [
+    0.3984852199137913,
+    0.22611769933198506,
+    0.1258056525913669,
+    0.08020775877918736,
+    0.049991317848460705,
+    0.04379507058078486,
+    0.024869257012114156,
+    0.015378899307470736,
+    0.008788124859553431,
+    0.0012244387244387245
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vehicles"
+   ],
+   "star": [
+    "sign",
+    "street sign"
+   ]
+  },
+  {
+   "key": "261517384",
+   "regions": 10,
+   "other": 0.09264494085922657,
+   "names": [
+    "crowd",
+    "tree",
+    "flag",
+    "clothing",
+    "hat",
+    "bus",
+    "pole",
+    "animal",
+    "logo",
+    "sign"
+   ],
+   "areas": [
+    0.21646646646646647,
+    0.2645515413372556,
+    0.15996864211149925,
+    0.10259877224162939,
+    0.061576883005454434,
+    0.04347842740699884,
+    0.022863424649138934,
+    0.016660793446507734,
+    0.011346805989663132,
+    0.00784330248615963
+   ],
+   "groups": [
+    "people and animals",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "flag",
+    "logo",
+    "sign"
+   ]
+  },
+  {
+   "key": "203420486",
+   "regions": 9,
+   "other": 0.024802066096708954,
+   "names": [
+    "person",
+    "forest",
+    "truck",
+    "clothing",
+    "banner",
+    "car",
+    "pole",
+    "hat",
+    "logo"
+   ],
+   "areas": [
+    0.1704817061959919,
+    0.23886370426548997,
+    0.2257681788931789,
+    0.13089636192314763,
+    0.09063448014340872,
+    0.0787598823313109,
+    0.017893052491266777,
+    0.01297774177238463,
+    0.008922825887111602
+   ],
+   "groups": [
+    "people and animals",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "banner",
+    "logo"
+   ]
+  },
+  {
+   "key": "482450631",
+   "regions": 5,
+   "other": 0.011348880768523625,
+   "names": [
+    "person",
+    "clothing",
+    "window",
+    "plant",
+    "sofa"
+   ],
+   "areas": [
+    0.45701329518293804,
+    0.28434110130538703,
+    0.1271315958815959,
+    0.08151056030520316,
+    0.03865456655635227
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "572930210",
+   "regions": 10,
+   "other": 0.06970778176135319,
+   "names": [
+    "monument",
+    "building",
+    "person",
+    "platform",
+    "tree",
+    "plant",
+    "pavement",
+    "sign",
+    "clothing",
+    "window"
+   ],
+   "areas": [
+    0.36971266547159404,
+    0.16114089216767788,
+    0.09897987911380768,
+    0.08890363577863578,
+    0.043429111509468654,
+    0.06204753861003861,
+    0.05170700036771465,
+    0.02994145293252436,
+    0.013483349420849422,
+    0.010946692866335723
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "199300245",
+   "regions": 5,
+   "other": 0.1541988416988417,
+   "names": [
+    "forest",
+    "person",
+    "poster",
+    "flag",
+    "railing"
+   ],
+   "areas": [
+    0.41146982441625296,
+    0.2016124862107005,
+    0.17808736670343814,
+    0.04085941809156095,
+    0.013772062879205736
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "poster",
+    "flag"
+   ]
+  },
+  {
+   "key": "103726410",
+   "regions": 12,
+   "other": 0.1527567107924251,
+   "names": [
+    "building",
+    "sky",
+    "sign",
+    "road",
+    "person",
+    "car",
+    "window",
+    "clothing",
+    "van",
+    "logo",
+    "road marking",
+    "street sign"
+   ],
+   "areas": [
+    0.30827271787093213,
+    0.19218692544585403,
+    0.06611250919286633,
+    0.124800342434271,
+    0.03305984555984556,
+    0.029026475455046885,
+    0.035027693509836366,
+    0.030727155727155727,
+    0.017838469847398418,
+    0.005968181191395477,
+    0.0031399384077955505,
+    0.0010830345651774223
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vehicles"
+   ],
+   "star": [
+    "sign",
+    "logo",
+    "road marking",
+    "street sign"
+   ]
+  },
+  {
+   "key": "312179336",
+   "regions": 12,
+   "other": 0.0718882147453576,
+   "names": [
+    "forest",
+    "sky",
+    "sidewalk",
+    "fence",
+    "bush",
+    "grass",
+    "house",
+    "platform",
+    "dirt",
+    "plant",
+    "roof",
+    "sign"
+   ],
+   "areas": [
+    0.3753740985883843,
+    0.14317633960491102,
+    0.1368115564544136,
+    0.08041076791076791,
+    0.047271761557475846,
+    0.03690808155093869,
+    0.020866529795101223,
+    0.028506823149680293,
+    0.028523421380564237,
+    0.012084788870503156,
+    0.012175440746869319,
+    0.006002175645032788
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "1397742163",
+   "regions": 11,
+   "other": 0.027417723846295275,
+   "names": [
+    "church",
+    "wall",
+    "lamp",
+    "ceiling",
+    "chair",
+    "floor",
+    "window",
+    "painting",
+    "door",
+    "bench",
+    "person"
+   ],
+   "areas": [
+    0.1801137872566444,
+    0.3361282200567915,
+    0.13256751649608792,
+    0.09874287552858982,
+    0.06415982308839452,
+    0.05833767440910298,
+    0.036030928888071745,
+    0.01867939367939368,
+    0.019735296521010807,
+    0.015232068803497374,
+    0.012854691426119998
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "46462453",
+   "regions": 10,
+   "other": 0.039782129067843355,
+   "names": [
+    "bridge",
+    "water",
+    "sky",
+    "tree",
+    "building",
+    "railing",
+    "roof",
+    "leaves",
+    "temple",
+    "pavement"
+   ],
+   "areas": [
+    0.2297168022614451,
+    0.2576961527854385,
+    0.22637864267328553,
+    0.10781795826438684,
+    0.02863865140650855,
+    0.03871202197095054,
+    0.017643121437764295,
+    0.025494403842618127,
+    0.015474179536679537,
+    0.01264593675307961
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "140569222",
+   "regions": 5,
+   "other": 0.28912713734142304,
+   "names": [
+    "sky",
+    "sand",
+    "tree",
+    "grass",
+    "water"
+   ],
+   "areas": [
+    0.5129332138260709,
+    0.12274056582092296,
+    0.036205529509100935,
+    0.027318613256113258,
+    0.011674940246368818
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1118479971",
+   "regions": 5,
+   "other": 0.35045361049825335,
+   "names": [
+    "food",
+    "floor",
+    "person",
+    "bag",
+    "pole"
+   ],
+   "areas": [
+    0.38459649062327633,
+    0.19981844088986947,
+    0.028858418367346938,
+    0.019803445026659313,
+    0.016469594594594593
+   ],
+   "groups": [
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "1034783376",
+   "regions": 7,
+   "other": 0.08921676778819636,
+   "names": [
+    "sky",
+    "tree",
+    "person",
+    "building",
+    "stone",
+    "window",
+    "grass"
+   ],
+   "areas": [
+    0.34619616427652145,
+    0.15231861325611326,
+    0.13863416988416988,
+    0.08397108843537415,
+    0.10747035300606729,
+    0.042417896212539066,
+    0.03977494714101857
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "271701445",
+   "regions": 5,
+   "other": 0.029679802955665024,
+   "names": [
+    "sky",
+    "forest",
+    "water",
+    "cloud",
+    "tree"
+   ],
+   "areas": [
+    0.3469167839549613,
+    0.3152181562280084,
+    0.2690270935960591,
+    0.021402181562280083,
+    0.017755981703026037
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "285040218",
+   "regions": 12,
+   "other": 0.021244458744458745,
+   "names": [
+    "building",
+    "window",
+    "pavement",
+    "sky",
+    "storefront",
+    "railing",
+    "door",
+    "tree",
+    "person",
+    "sign",
+    "roof",
+    "logo"
+   ],
+   "areas": [
+    0.5459451798737514,
+    0.09562623848338134,
+    0.07133919633919635,
+    0.038072511286797,
+    0.026355437069722785,
+    0.045300402443259585,
+    0.043331596903025474,
+    0.04384614206042777,
+    0.03671784028926886,
+    0.01625349839635554,
+    0.01404082654082654,
+    0.0019266715695287124
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "logo"
+   ]
+  },
+  {
+   "key": "219898919",
+   "regions": 7,
+   "other": 0.1353290471594043,
+   "names": [
+    "door",
+    "person",
+    "wall",
+    "plant",
+    "grass",
+    "pavement",
+    "hat"
+   ],
+   "areas": [
+    0.3731958999816143,
+    0.28740203851810997,
+    0.06761496828461114,
+    0.05686075105717963,
+    0.03008078231292517,
+    0.02610774039345468,
+    0.023408772292700865
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "415840874",
+   "regions": 13,
+   "other": 0.22153658760801617,
+   "names": [
+    "tree",
+    "sky",
+    "bush",
+    "building",
+    "wall",
+    "pavement",
+    "car",
+    "palm tree",
+    "window",
+    "mountain",
+    "house",
+    "skyscraper",
+    "sign"
+   ],
+   "areas": [
+    0.16293781025923884,
+    0.1664425905497334,
+    0.1511106131641846,
+    0.09260807363485934,
+    0.05058805616841331,
+    0.0357746138996139,
+    0.021376287001287003,
+    0.032147740853097996,
+    0.016940728994300422,
+    0.020218560397131827,
+    0.015229994024636881,
+    0.011430754734326164,
+    0.0016575887111601397
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "167345423",
+   "regions": 7,
+   "other": 0.015972605258319544,
+   "names": [
+    "sky",
+    "water",
+    "cloud",
+    "mountain",
+    "forest",
+    "boat",
+    "platform"
+   ],
+   "areas": [
+    0.3197636411922126,
+    0.22617770832056547,
+    0.1580432473289616,
+    0.12469612469612469,
+    0.0710506424792139,
+    0.06178627607199036,
+    0.022509754652611794
+   ],
+   "groups": [
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "241921396",
+   "regions": 8,
+   "other": 0.008856809511463387,
+   "names": [
+    "forest",
+    "rock",
+    "water",
+    "person",
+    "plant",
+    "tree",
+    "grass",
+    "fountain"
+   ],
+   "areas": [
+    0.6387782880847439,
+    0.1856619689618134,
+    0.04774945368346976,
+    0.04198303640875588,
+    0.024098114744990556,
+    0.028542723804585356,
+    0.01253750138894033,
+    0.011792103411237454
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "158307292",
+   "regions": 10,
+   "other": 0.08500528589814305,
+   "names": [
+    "monument",
+    "tree",
+    "sky",
+    "building",
+    "animal",
+    "person",
+    "window",
+    "sign",
+    "roof",
+    "flag"
+   ],
+   "areas": [
+    0.2175132722007722,
+    0.2671619323405038,
+    0.18619288931788933,
+    0.06430840917448061,
+    0.08775740025740025,
+    0.027855821382607098,
+    0.029730304283875714,
+    0.01501166344916345,
+    0.013062488508917081,
+    0.006400533186247472
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "flag"
+   ]
+  },
+  {
+   "key": "873010122",
+   "regions": 11,
+   "other": 0.46815437886866457,
+   "names": [
+    "sky",
+    "fence",
+    "crowd",
+    "railing",
+    "grass",
+    "ceiling",
+    "wall",
+    "ground",
+    "person",
+    "sign",
+    "logo"
+   ],
+   "areas": [
+    0.14822730894159467,
+    0.07001899859042716,
+    0.060452033666319384,
+    0.05349099099099099,
+    0.046727850299278874,
+    0.03607561643275929,
+    0.03794355580069866,
+    0.03565683029968744,
+    0.0280152601581173,
+    0.01273339666196809,
+    0.002503779289493575
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "logo"
+   ]
+  },
+  {
+   "key": "459041961",
+   "regions": 12,
+   "other": 0.2333580391616106,
+   "names": [
+    "grass",
+    "building",
+    "railing",
+    "sky",
+    "person",
+    "dirt",
+    "flower",
+    "stone",
+    "pavement",
+    "window",
+    "water",
+    "traffic light"
+   ],
+   "areas": [
+    0.3466888444567016,
+    0.07171728488692775,
+    0.07175750367714653,
+    0.06662529876815591,
+    0.046903727707299135,
+    0.042475351627137344,
+    0.030933995219709506,
+    0.03272804054054054,
+    0.02792620426548998,
+    0.010738416988416988,
+    0.010669470490899063,
+    0.007477822209965067
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "traffic light"
+   ]
+  },
+  {
+   "key": "1300123632",
+   "regions": 9,
+   "other": 0.008068176594962308,
+   "names": [
+    "grass",
+    "tree",
+    "house",
+    "fence",
+    "bush",
+    "person",
+    "clothing",
+    "sky",
+    "tent"
+   ],
+   "areas": [
+    0.4797010020224306,
+    0.1149668482257768,
+    0.10653670251884538,
+    0.09837947003125574,
+    0.08103942590549733,
+    0.03330834022798308,
+    0.02861566924066924,
+    0.02700835401728259,
+    0.02237601121529693
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "451534383",
+   "regions": 9,
+   "other": 0.19457707069314212,
+   "names": [
+    "house",
+    "person",
+    "window",
+    "table",
+    "ceiling",
+    "chair",
+    "cup",
+    "plant",
+    "logo"
+   ],
+   "areas": [
+    0.26028021005699575,
+    0.23701507630079058,
+    0.04510824600110314,
+    0.12137456333884905,
+    0.06638254964147822,
+    0.03150854936569222,
+    0.022173480878838022,
+    0.01699100248207391,
+    0.004589251241036955
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "71807788",
+   "regions": 10,
+   "other": 0.03092250413678985,
+   "names": [
+    "tree",
+    "bus",
+    "car",
+    "road",
+    "window",
+    "door",
+    "building",
+    "person",
+    "sky",
+    "sign"
+   ],
+   "areas": [
+    0.28528049733406874,
+    0.1503823657841515,
+    0.08400556168413312,
+    0.12527291321934178,
+    0.05173285530428388,
+    0.10168171998529141,
+    0.06882153199117484,
+    0.05534536449715021,
+    0.03146402141937856,
+    0.015090664644236073
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "452065902",
+   "regions": 12,
+   "other": 0.14879930951359524,
+   "names": [
+    "roof",
+    "forest",
+    "platform",
+    "train",
+    "house",
+    "tree",
+    "railway track",
+    "sidewalk",
+    "window",
+    "grass",
+    "pole",
+    "sign"
+   ],
+   "areas": [
+    0.21541184041184042,
+    0.09973110865968009,
+    0.08566985352699638,
+    0.10236639700925415,
+    0.08243958243958244,
+    0.07559600416743274,
+    0.05797506690363833,
+    0.059618291761148905,
+    0.024287042144185002,
+    0.02317240710097853,
+    0.02237058487058487,
+    0.0025625114910829195
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "880710221",
+   "regions": 4,
+   "other": 0.004906692406692407,
+   "names": [
+    "sky",
+    "water",
+    "cloud",
+    "sand"
+   ],
+   "areas": [
+    0.31952966997609855,
+    0.29077036219893365,
+    0.23155824829931973,
+    0.1532350271189557
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "167322301",
+   "regions": 5,
+   "other": 0.04373506159220445,
+   "names": [
+    "mountain",
+    "water",
+    "sky",
+    "forest",
+    "snow"
+   ],
+   "areas": [
+    0.37620017977160836,
+    0.29094145165573737,
+    0.21775857490143205,
+    0.06076101611815898,
+    0.010603715960858818
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "280982601",
+   "regions": 8,
+   "other": 0.05232911482911483,
+   "names": [
+    "water",
+    "sky",
+    "cloud",
+    "hill",
+    "tree",
+    "wall",
+    "forest",
+    "bridge"
+   ],
+   "areas": [
+    0.4360610610610611,
+    0.20170042491471063,
+    0.1749159874159874,
+    0.045851974423403,
+    0.04479862515576801,
+    0.019354813997671142,
+    0.012146074646074647,
+    0.012841923556209271
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "331989316",
+   "regions": 6,
+   "other": 0.3295822023390637,
+   "names": [
+    "sky",
+    "road",
+    "water",
+    "cloud",
+    "sidewalk",
+    "road marking"
+   ],
+   "areas": [
+    0.3462538956469287,
+    0.15185483060219163,
+    0.09879863275359405,
+    0.03426493750209443,
+    0.03143116852652391,
+    0.007814332629603566
+   ],
+   "groups": [
+    "ground and roads",
+    "sky",
+    "terrain and water"
+   ],
+   "star": [
+    "road marking"
+   ]
+  },
+  {
+   "key": "370013417",
+   "regions": 3,
+   "other": 0.005852791567077281,
+   "names": [
+    "sky",
+    "water",
+    "sand"
+   ],
+   "areas": [
+    0.506479693979694,
+    0.270756726113869,
+    0.21691078833935976
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "311344213",
+   "regions": 8,
+   "other": 0.04063620522100466,
+   "names": [
+    "sky",
+    "building",
+    "wall",
+    "tower",
+    "ground",
+    "stone",
+    "cloud",
+    "grass"
+   ],
+   "areas": [
+    0.4618456988706813,
+    0.0197882108508428,
+    0.11907694112127609,
+    0.11417177708521832,
+    0.09463280386046044,
+    0.08514292416473979,
+    0.040858215207265174,
+    0.023847223618511444
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "169956693",
+   "regions": 8,
+   "other": 0.01102425767604339,
+   "names": [
+    "table",
+    "person",
+    "pavement",
+    "cup",
+    "clothing",
+    "bench",
+    "railing",
+    "logo"
+   ],
+   "areas": [
+    0.24136445118587976,
+    0.16132905865048722,
+    0.22675353925353925,
+    0.18613112474719617,
+    0.08036432478396764,
+    0.04528061224489796,
+    0.02859843261628976,
+    0.019154198841698843
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "569280183",
+   "regions": 2,
+   "other": 0.7448045941349513,
+   "names": [
+    "water",
+    "snow"
+   ],
+   "areas": [
+    0.2238865140650855,
+    0.031308891799963226
+   ],
+   "groups": [
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "311969092",
+   "regions": 6,
+   "other": 0.08981351161154116,
+   "names": [
+    "ground",
+    "person",
+    "wall",
+    "rock",
+    "bag",
+    "animal"
+   ],
+   "areas": [
+    0.5547673502898697,
+    0.14752982473777687,
+    0.12605140578398846,
+    0.03506082235850005,
+    0.033504658020843806,
+    0.013272427197479977
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "199527863",
+   "regions": 7,
+   "other": 0.054032348675205816,
+   "names": [
+    "sky",
+    "tree",
+    "sand",
+    "stone",
+    "leaves",
+    "bush",
+    "pavement"
+   ],
+   "areas": [
+    0.28301388122816695,
+    0.16518431697003125,
+    0.20839206553492268,
+    0.14735015627872772,
+    0.09366254009111152,
+    0.026463963963963964,
+    0.021900727257870116
+   ],
+   "groups": [
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "166306401",
+   "regions": 5,
+   "other": 0.028013823772752345,
+   "names": [
+    "person",
+    "grass",
+    "forest",
+    "water",
+    "logo"
+   ],
+   "areas": [
+    0.4347866680455966,
+    0.3096846846846847,
+    0.1823936500275786,
+    0.03221812373598088,
+    0.012903049733406877
+   ],
+   "groups": [
+    "people and animals",
+    "signs and street objects",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "307499425",
+   "regions": 7,
+   "other": 0.0,
+   "names": [
+    "hill",
+    "sky",
+    "water",
+    "bush",
+    "rock",
+    "cloud",
+    "plant"
+   ],
+   "areas": [
+    0.4084696941839799,
+    0.33049886621315194,
+    0.09894077751220608,
+    0.060512042654899796,
+    0.04810933382361954,
+    0.029692958264386837,
+    0.023776327347755918
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "203382931",
+   "regions": 10,
+   "other": 0.04306139685603971,
+   "names": [
+    "car",
+    "sky",
+    "fence",
+    "tree",
+    "road",
+    "cloud",
+    "window",
+    "logo",
+    "sign",
+    "flag"
+   ],
+   "areas": [
+    0.5412300055157198,
+    0.11487204679168965,
+    0.11875746920389778,
+    0.07262795320831035,
+    0.04403670251884537,
+    0.029002056903842617,
+    0.02341020867806582,
+    0.005988290586504872,
+    0.005530083655083655,
+    0.0014837860820003676
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "logo",
+    "sign",
+    "flag"
+   ]
+  },
+  {
+   "key": "203380906",
+   "regions": 1,
+   "other": 0.24191315039529326,
+   "names": [
+    "stone"
+   ],
+   "areas": [
+    0.7580868496047067
+   ],
+   "groups": [
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "379777984",
+   "regions": 6,
+   "other": 0.05077117053718039,
+   "names": [
+    "sky",
+    "dirt",
+    "water",
+    "pier",
+    "mountain",
+    "rock"
+   ],
+   "areas": [
+    0.3993226600985222,
+    0.2698594216011528,
+    0.1129779498006099,
+    0.07085050769076104,
+    0.060874719345866427,
+    0.03534357092590731
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "497783235",
+   "regions": 4,
+   "other": 0.09560325631754203,
+   "names": [
+    "mountain",
+    "fountain",
+    "field",
+    "sky"
+   ],
+   "areas": [
+    0.414336530407959,
+    0.21858210251067395,
+    0.1671416314273457,
+    0.10433647933647934
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "34489106",
+   "regions": 6,
+   "other": 0.19782154603583174,
+   "names": [
+    "mountain",
+    "dirt",
+    "sky",
+    "grass",
+    "road",
+    "tree"
+   ],
+   "areas": [
+    0.37277200670057814,
+    0.2409577945292231,
+    0.10094277951420809,
+    0.050397336111621824,
+    0.02414021164021164,
+    0.012968325468325468
+   ],
+   "groups": [
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "123515458",
+   "regions": 14,
+   "other": 0.2265364854650569,
+   "names": [
+    "sign",
+    "building",
+    "storefront",
+    "sky",
+    "wall",
+    "pole",
+    "road",
+    "logo",
+    "tree",
+    "awning",
+    "street light",
+    "window",
+    "van",
+    "street sign"
+   ],
+   "areas": [
+    0.20162509448223734,
+    0.06873455087740803,
+    0.1352538763253049,
+    0.16379006557577985,
+    0.05169072133357848,
+    0.028506823149680293,
+    0.02803696553696554,
+    0.02468795325938183,
+    0.01749581213866928,
+    0.013124093481236339,
+    0.014036996179853323,
+    0.01176559212273498,
+    0.010934403791546648,
+    0.0037805662805662807
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign",
+    "logo",
+    "street sign"
+   ]
+  },
+  {
+   "key": "515336129",
+   "regions": 7,
+   "other": 0.08764536219893362,
+   "names": [
+    "forest",
+    "field",
+    "palm tree",
+    "person",
+    "dirt",
+    "sky",
+    "clothing"
+   ],
+   "areas": [
+    0.19063419286633573,
+    0.2974337539069682,
+    0.1543151889134032,
+    0.09862652831402831,
+    0.10059006710792424,
+    0.04006078782864497,
+    0.03069411886376172
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1182903598",
+   "regions": 4,
+   "other": 0.10652952059202059,
+   "names": [
+    "airplane",
+    "wall",
+    "floor",
+    "logo"
+   ],
+   "areas": [
+    0.7306102339584483,
+    0.1341555203162346,
+    0.025560477569406142,
+    0.003144247563890421
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "signs and street objects",
+    "vehicles"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "919126362",
+   "regions": 8,
+   "other": 0.052038805387019674,
+   "names": [
+    "sky",
+    "dirt",
+    "cloud",
+    "water",
+    "mountain",
+    "wall",
+    "sidewalk",
+    "building"
+   ],
+   "areas": [
+    0.1829552767052767,
+    0.29244806030520315,
+    0.1699502436109579,
+    0.12755532956425814,
+    0.1023970398970399,
+    0.02676129573451002,
+    0.028792344640558926,
+    0.017101604155175584
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "1353805528",
+   "regions": 10,
+   "other": 0.03475478029049458,
+   "names": [
+    "airplane",
+    "sky",
+    "pavement",
+    "forest",
+    "tower",
+    "person",
+    "railing",
+    "road marking",
+    "sign",
+    "flag"
+   ],
+   "areas": [
+    0.405154037966538,
+    0.2036636445118588,
+    0.1808811362382791,
+    0.06693268523625666,
+    0.04308437902187902,
+    0.0448037323037323,
+    0.010973984188269902,
+    0.0036771465342893914,
+    0.003421469939327082,
+    0.0026530037690751978
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "road marking",
+    "sign",
+    "flag"
+   ]
+  },
+  {
+   "key": "234270041",
+   "regions": 7,
+   "other": 0.05633311883311883,
+   "names": [
+    "person",
+    "wall",
+    "cabinet",
+    "painting",
+    "lamp",
+    "window",
+    "ceiling"
+   ],
+   "areas": [
+    0.43902703724132297,
+    0.3221333578476436,
+    0.06962830177115892,
+    0.04930185287328145,
+    0.03677401891687606,
+    0.01449280913566628,
+    0.012309503380931952
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "379001279",
+   "regions": 6,
+   "other": 0.03276538656002942,
+   "names": [
+    "temple",
+    "sky",
+    "statue",
+    "animal",
+    "clothing",
+    "bird"
+   ],
+   "areas": [
+    0.34586866841331126,
+    0.3642386008457437,
+    0.1472108268983269,
+    0.03404520592020592,
+    0.05274837975730833,
+    0.023122931605074462
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "675928519",
+   "regions": 7,
+   "other": 0.32333481440624295,
+   "names": [
+    "person",
+    "chair",
+    "bag",
+    "pole",
+    "floor",
+    "stairs",
+    "hat"
+   ],
+   "areas": [
+    0.392245561888419,
+    0.1433882862454291,
+    0.04983171947457662,
+    0.040668219239647814,
+    0.019394394394394394,
+    0.01892964392964393,
+    0.012207360421646135
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "392426226",
+   "regions": 6,
+   "other": 0.06843227155727155,
+   "names": [
+    "person",
+    "wall",
+    "floor",
+    "hat",
+    "airplane",
+    "logo"
+   ],
+   "areas": [
+    0.5339618955690384,
+    0.220345824140467,
+    0.1354626309983453,
+    0.023479155175583747,
+    0.01448307363485935,
+    0.0038351489244346387
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "vehicles"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "550674421",
+   "regions": 3,
+   "other": 0.0,
+   "names": [
+    "building",
+    "window",
+    "sky"
+   ],
+   "areas": [
+    0.5223041919470491,
+    0.3246317107924251,
+    0.15306409726052583
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "453683152",
+   "regions": 5,
+   "other": 0.3511074850360565,
+   "names": [
+    "stone",
+    "floor",
+    "rock",
+    "roof",
+    "sidewalk"
+   ],
+   "areas": [
+    0.5311753079610222,
+    0.04528891136033993,
+    0.02200670057812915,
+    0.027233866519580804,
+    0.023187728544871403
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "739128198",
+   "regions": 3,
+   "other": 0.0031574942289228003,
+   "names": [
+    "ceiling",
+    "wall",
+    "person"
+   ],
+   "areas": [
+    0.847095820310106,
+    0.13273988273988274,
+    0.017006802721088437
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "468114689",
+   "regions": 10,
+   "other": 0.14560223488794918,
+   "names": [
+    "road",
+    "sky",
+    "tree",
+    "building",
+    "wall",
+    "pavement",
+    "bush",
+    "leaves",
+    "window",
+    "fence"
+   ],
+   "areas": [
+    0.3122216604359461,
+    0.18884956384956386,
+    0.12487742844885702,
+    0.06630354844640558,
+    0.04895967395967396,
+    0.03231547874405017,
+    0.027670527670527672,
+    0.024523247737533452,
+    0.0176400890686605,
+    0.011036546750832465
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "487097733",
+   "regions": 11,
+   "other": 0.06235827664399093,
+   "names": [
+    "sky",
+    "fence",
+    "palace",
+    "roof",
+    "column",
+    "sidewalk",
+    "statue",
+    "door",
+    "window",
+    "stairs",
+    "sign"
+   ],
+   "areas": [
+    0.36861606504463645,
+    0.18900533186247473,
+    0.07951829380400809,
+    0.09917059917059917,
+    0.05203034667320382,
+    0.07120641049212478,
+    0.02637586566157995,
+    0.019322894322894323,
+    0.01627648056219485,
+    0.013321995464852607,
+    0.0027974402974402976
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "337534295",
+   "regions": 3,
+   "other": 0.11571951415701416,
+   "names": [
+    "water",
+    "sky",
+    "animal"
+   ],
+   "areas": [
+    0.5716253562235705,
+    0.15748241864313292,
+    0.1551727109762824
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "339479847",
+   "regions": 9,
+   "other": 0.018359806976977984,
+   "names": [
+    "building",
+    "sky",
+    "tower",
+    "window",
+    "pavement",
+    "roof",
+    "tree",
+    "column",
+    "sidewalk"
+   ],
+   "areas": [
+    0.36584313528367013,
+    0.30760111926544015,
+    0.12202799839147482,
+    0.057496397573807846,
+    0.036162494554472034,
+    0.03272133976743407,
+    0.029755621460406823,
+    0.016531366241077712,
+    0.01350072048523843
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "247705387",
+   "regions": 2,
+   "other": 0.29873495944924516,
+   "names": [
+    "snow",
+    "tree"
+   ],
+   "areas": [
+    0.49009085616228476,
+    0.2111741843884701
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "182032884",
+   "regions": 9,
+   "other": 0.0030323691037976754,
+   "names": [
+    "building",
+    "window",
+    "sign",
+    "painting",
+    "person",
+    "tree",
+    "door",
+    "plant",
+    "clothing"
+   ],
+   "areas": [
+    0.4977541316827031,
+    0.14734887949173664,
+    0.13042889828604115,
+    0.06504335968621683,
+    0.044061919061919065,
+    0.03422555208269494,
+    0.045530224101652673,
+    0.01835381299667014,
+    0.014220853506567791
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "149105529",
+   "regions": 6,
+   "other": 0.03061433933179183,
+   "names": [
+    "stone",
+    "field",
+    "tree",
+    "plant",
+    "dirt",
+    "water"
+   ],
+   "areas": [
+    0.6354952079353909,
+    0.18524638919607253,
+    0.074291662477799,
+    0.041164002546831543,
+    0.020780972487517174,
+    0.01240742602459703
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "415509863",
+   "regions": 3,
+   "other": 0.13429915885273028,
+   "names": [
+    "stone",
+    "dirt",
+    "plant"
+   ],
+   "areas": [
+    0.7653348501562788,
+    0.08631096019488876,
+    0.014055030796102225
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "766351079",
+   "regions": 4,
+   "other": 0.27949042792792794,
+   "names": [
+    "building",
+    "clothing",
+    "hat",
+    "sign"
+   ],
+   "areas": [
+    0.4563137755102041,
+    0.21168298400441257,
+    0.037811408347122634,
+    0.014701404210332782
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "356872603",
+   "regions": 2,
+   "other": 0.0,
+   "names": [
+    "sky",
+    "building"
+   ],
+   "areas": [
+    0.5486813343956201,
+    0.4513186656043799
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "476241859",
+   "regions": 7,
+   "other": 0.011618761618761618,
+   "names": [
+    "person",
+    "car",
+    "clothing",
+    "chair",
+    "forest",
+    "field",
+    "tree"
+   ],
+   "areas": [
+    0.35257323650180794,
+    0.15111284754141896,
+    0.1024021470450042,
+    0.1782611693325979,
+    0.09794488365916937,
+    0.09000837572266143,
+    0.016078578578578577
+   ],
+   "groups": [
+    "indoor and objects",
+    "people and animals",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "370662822",
+   "regions": 7,
+   "other": 0.07826704255275684,
+   "names": [
+    "sky",
+    "pavement",
+    "road",
+    "cloud",
+    "sidewalk",
+    "trash can",
+    "road marking"
+   ],
+   "areas": [
+    0.29340309697452555,
+    0.18165869951584238,
+    0.2148564380707238,
+    0.20623301873301872,
+    0.01773584809299095,
+    0.004759861902719046,
+    0.003085994157422729
+   ],
+   "groups": [
+    "ground and roads",
+    "signs and street objects",
+    "sky"
+   ],
+   "star": [
+    "trash can",
+    "road marking"
+   ]
+  },
+  {
+   "key": "219687801",
+   "regions": 6,
+   "other": 0.012453780310923169,
+   "names": [
+    "truck",
+    "sky",
+    "person",
+    "road",
+    "cloud",
+    "building"
+   ],
+   "areas": [
+    0.45612576862576865,
+    0.21579998365712652,
+    0.10737140201425915,
+    0.11151074543931687,
+    0.0747328961614676,
+    0.02200542379113808
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "sky",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "746791136",
+   "regions": 4,
+   "other": 0.0,
+   "names": [
+    "grass",
+    "sky",
+    "forest",
+    "tree"
+   ],
+   "areas": [
+    0.5078164899593471,
+    0.30627949377949376,
+    0.09142943964372535,
+    0.09447457661743376
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "321720530",
+   "regions": 2,
+   "other": 0.2719568317345087,
+   "names": [
+    "building",
+    "sky"
+   ],
+   "areas": [
+    0.5093568280306678,
+    0.2186863402348235
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "217552984",
+   "regions": 11,
+   "other": 0.04444878552021409,
+   "names": [
+    "sky",
+    "church",
+    "pavement",
+    "tree",
+    "column",
+    "tower",
+    "forest",
+    "wall",
+    "roof",
+    "window",
+    "bush"
+   ],
+   "areas": [
+    0.3832837939980797,
+    0.168059641273927,
+    0.14979137300565873,
+    0.07469459255173541,
+    0.06244765173336602,
+    0.023838889910318482,
+    0.02525484668341811,
+    0.023929541786684643,
+    0.019320340748912177,
+    0.011353189924618496,
+    0.013577352863067148
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "254719194",
+   "regions": 6,
+   "other": 0.0,
+   "names": [
+    "building",
+    "sky",
+    "roof",
+    "window",
+    "wall",
+    "door"
+   ],
+   "areas": [
+    0.3906350546975547,
+    0.38457494484280197,
+    0.1123037897591469,
+    0.05653756435006435,
+    0.04522746598639456,
+    0.010721180364037507
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "270426691",
+   "regions": 7,
+   "other": 0.02486798022512308,
+   "names": [
+    "hill",
+    "mountain",
+    "grass",
+    "sky",
+    "water",
+    "tree",
+    "cloud"
+   ],
+   "areas": [
+    0.03489586525300811,
+    0.28785545749831465,
+    0.27703979489693775,
+    0.18047128761414477,
+    0.09857689321975037,
+    0.0559041184041184,
+    0.04038860288860289
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "494612871",
+   "regions": 1,
+   "other": 0.057424771710485996,
+   "names": [
+    "stone"
+   ],
+   "areas": [
+    0.942575228289514
+   ],
+   "groups": [
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "71812047",
+   "regions": 9,
+   "other": 0.06442188361831219,
+   "names": [
+    "bus",
+    "forest",
+    "road",
+    "window",
+    "railing",
+    "monument",
+    "tree",
+    "chair",
+    "sign"
+   ],
+   "areas": [
+    0.3614060489060489,
+    0.19236216446037874,
+    0.20630802996874426,
+    0.08721588297481155,
+    0.014652567107924251,
+    0.019414184592756022,
+    0.02587360957896672,
+    0.020590584206655636,
+    0.007755044585401728
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "171046893",
+   "regions": 10,
+   "other": 0.0027625582252605477,
+   "names": [
+    "building",
+    "sky",
+    "window",
+    "tree",
+    "roof",
+    "railing",
+    "street light",
+    "sign",
+    "banner",
+    "traffic light"
+   ],
+   "areas": [
+    0.510382108508428,
+    0.25965324553466707,
+    0.10107109346201534,
+    0.051137696457893504,
+    0.02607570121644717,
+    0.015798314399651486,
+    0.01620463456318488,
+    0.006737793639623337,
+    0.004846519888743675,
+    0.005330334104084984
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "banner",
+    "traffic light"
+   ]
+  },
+  {
+   "key": "152574247",
+   "regions": 3,
+   "other": 0.056991639020140074,
+   "names": [
+    "forest",
+    "sky",
+    "field"
+   ],
+   "areas": [
+    0.4558514292416474,
+    0.3644147314098053,
+    0.12274220032840723
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "149075440",
+   "regions": 7,
+   "other": 0.030383859624931054,
+   "names": [
+    "sky",
+    "church",
+    "wall",
+    "tree",
+    "window",
+    "cloud",
+    "roof"
+   ],
+   "areas": [
+    0.4038627275234418,
+    0.21299296745725319,
+    0.14900774498988784,
+    0.10648211987497702,
+    0.036699646074646076,
+    0.03251401912116198,
+    0.028056915333701048
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "370717727",
+   "regions": 8,
+   "other": 0.14505577005577006,
+   "names": [
+    "pavement",
+    "sky",
+    "forest",
+    "cloud",
+    "wall",
+    "mountain",
+    "railing",
+    "person"
+   ],
+   "areas": [
+    0.30804529018814736,
+    0.15372515372515372,
+    0.1604576515290801,
+    0.1068734550877408,
+    0.051720087434373146,
+    0.044175553104124535,
+    0.014972881044309615,
+    0.014974157831300688
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "484245503",
+   "regions": 6,
+   "other": 0.10279060948703805,
+   "names": [
+    "house",
+    "person",
+    "cabinet",
+    "ceiling",
+    "floor",
+    "window"
+   ],
+   "areas": [
+    0.46814671814671815,
+    0.25499143914322486,
+    0.10143035254642398,
+    0.03758015030336459,
+    0.021924986210700496,
+    0.013135744162529876
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "280870957",
+   "regions": 5,
+   "other": 0.051952462666748384,
+   "names": [
+    "tree",
+    "sky",
+    "church",
+    "roof",
+    "logo"
+   ],
+   "areas": [
+    0.6413913913913913,
+    0.21471854507568794,
+    0.07883904312475741,
+    0.010742885742885743,
+    0.0023556719985291415
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "118159659",
+   "regions": 3,
+   "other": 0.31869513007905864,
+   "names": [
+    "food",
+    "table",
+    "pavement"
+   ],
+   "areas": [
+    0.4929272384629527,
+    0.12229815912851627,
+    0.06607947232947232
+   ],
+   "groups": [
+    "ground and roads",
+    "indoor and objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "266287734",
+   "regions": 12,
+   "other": 0.002963263007905865,
+   "names": [
+    "car",
+    "building",
+    "road",
+    "door",
+    "window",
+    "person",
+    "road marking",
+    "sky",
+    "trash can",
+    "roof",
+    "logo",
+    "sign"
+   ],
+   "areas": [
+    0.23304777992277992,
+    0.23686281945210516,
+    0.2151834551388123,
+    0.12564062787277072,
+    0.06428973616473617,
+    0.04607780612244898,
+    0.01988962814855672,
+    0.020017466446037874,
+    0.018466170251884538,
+    0.014302089078874793,
+    0.0018974650671079243,
+    0.0013616933259790402
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vehicles"
+   ],
+   "star": [
+    "road marking",
+    "trash can",
+    "logo",
+    "sign"
+   ]
+  },
+  {
+   "key": "847733166",
+   "regions": 5,
+   "other": 0.005403681742967457,
+   "names": [
+    "building",
+    "sky",
+    "column",
+    "statue",
+    "sign"
+   ],
+   "areas": [
+    0.4148395844824416,
+    0.3872739129435558,
+    0.1606740669240669,
+    0.02017546883618312,
+    0.01163328507078507
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "449901053",
+   "regions": 2,
+   "other": 0.00882004453433025,
+   "names": [
+    "tree",
+    "sky"
+   ],
+   "areas": [
+    0.9729346693632408,
+    0.01824528610242896
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "269110735",
+   "regions": 2,
+   "other": 0.0,
+   "names": [
+    "building",
+    "railing"
+   ],
+   "areas": [
+    0.9658025372311086,
+    0.03419746276889134
+   ],
+   "groups": [
+    "buildings and structures"
+   ],
+   "star": []
+  },
+  {
+   "key": "346848851",
+   "regions": 2,
+   "other": 0.19345669010847583,
+   "names": [
+    "sky",
+    "castle"
+   ],
+   "areas": [
+    0.48213567521603234,
+    0.32440763467549183
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "266488116",
+   "regions": 5,
+   "other": 0.08643879849236992,
+   "names": [
+    "storefront",
+    "wall",
+    "food",
+    "banner",
+    "logo"
+   ],
+   "areas": [
+    0.12633440200404486,
+    0.498103971318257,
+    0.2054490715205001,
+    0.06674451875344732,
+    0.01692923791138077
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "signs and street objects"
+   ],
+   "star": [
+    "banner",
+    "logo"
+   ]
+  },
+  {
+   "key": "483717602",
+   "regions": 5,
+   "other": 0.19132270025127168,
+   "names": [
+    "mountain",
+    "water",
+    "plant",
+    "person",
+    "pier"
+   ],
+   "areas": [
+    0.44792496578210866,
+    0.3027453473882045,
+    0.024672631815488958,
+    0.017351535208678066,
+    0.015982819554248125
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1000269685",
+   "regions": 8,
+   "other": 0.05520060877203734,
+   "names": [
+    "water",
+    "pier",
+    "person",
+    "wall",
+    "clothing",
+    "animal",
+    "pavement",
+    "logo"
+   ],
+   "areas": [
+    0.5997566443995015,
+    0.17464275499989787,
+    0.05909225552082695,
+    0.0569191640620212,
+    0.02550892729464158,
+    0.014151907009049867,
+    0.013439459868031297,
+    0.0012882780739923597
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "terrain and water"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "312579751",
+   "regions": 6,
+   "other": 0.3841698841698842,
+   "names": [
+    "grass",
+    "tree",
+    "rock",
+    "animal",
+    "ground",
+    "plant"
+   ],
+   "areas": [
+    0.1643483406876264,
+    0.14290454357418644,
+    0.13851782266960838,
+    0.09134261812833241,
+    0.041094985291413866,
+    0.037621805478948334
+   ],
+   "groups": [
+    "ground and roads",
+    "people and animals",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "719864111",
+   "regions": 4,
+   "other": 0.1927988256113256,
+   "names": [
+    "sky",
+    "plant",
+    "flower",
+    "tree"
+   ],
+   "areas": [
+    0.41973478580621437,
+    0.22644040724397868,
+    0.13504177008641294,
+    0.025984211252068394
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "959354055",
+   "regions": 6,
+   "other": 0.0,
+   "names": [
+    "building",
+    "tree",
+    "wall",
+    "railing",
+    "window",
+    "sign"
+   ],
+   "areas": [
+    0.2381584390512962,
+    0.3531224145063431,
+    0.1498710125942269,
+    0.17918907427836,
+    0.07795263375620519,
+    0.0017064258135686707
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "381147491",
+   "regions": 15,
+   "other": 0.24785077124978602,
+   "names": [
+    "railing",
+    "column",
+    "storefront",
+    "floor",
+    "ceiling",
+    "plant",
+    "sign",
+    "person",
+    "wall",
+    "poster",
+    "cabinet",
+    "leaves",
+    "trash can",
+    "logo",
+    "street sign"
+   ],
+   "areas": [
+    0.18433678224318617,
+    0.1505708294501398,
+    0.10562484546474694,
+    0.09684962055651711,
+    0.04835408068166689,
+    0.02835959640146832,
+    0.016732601707971168,
+    0.03529466306559902,
+    0.022116372177948533,
+    0.014035367175761265,
+    0.01767883294976891,
+    0.01391411643874698,
+    0.010885225478821538,
+    0.00501526332807121,
+    0.0023810316298001027
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "poster",
+    "trash can",
+    "logo",
+    "street sign"
+   ]
+  },
+  {
+   "key": "320631397",
+   "regions": 5,
+   "other": 0.1556380998345284,
+   "names": [
+    "person",
+    "dirt",
+    "hat",
+    "clothing",
+    "mountain"
+   ],
+   "areas": [
+    0.25152544125758414,
+    0.2462395431145431,
+    0.2151690912851627,
+    0.11181972789115646,
+    0.01960809661702519
+   ],
+   "groups": [
+    "people and animals",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "415005347",
+   "regions": 4,
+   "other": 0.014902498161426733,
+   "names": [
+    "sky",
+    "water",
+    "forest",
+    "cloud"
+   ],
+   "areas": [
+    0.48959195164552305,
+    0.4623365393454679,
+    0.01895741404669976,
+    0.014211596800882515
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "307515621",
+   "regions": 3,
+   "other": 0.024583256726113868,
+   "names": [
+    "grass",
+    "sky",
+    "forest"
+   ],
+   "areas": [
+    0.4154907458478887,
+    0.29827148577148577,
+    0.26165451165451165
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "381053059",
+   "regions": 1,
+   "other": 0.16234618847539015,
+   "names": [
+    "water"
+   ],
+   "areas": [
+    0.8376538115246098
+   ],
+   "groups": [
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "369442842",
+   "regions": 4,
+   "other": 0.013268370411227554,
+   "names": [
+    "mountain",
+    "rock",
+    "sky",
+    "hat"
+   ],
+   "areas": [
+    0.5493605850748708,
+    0.2680601519887234,
+    0.15612295969438827,
+    0.013187932830789974
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "1102966083",
+   "regions": 3,
+   "other": 0.019662679260893545,
+   "names": [
+    "building",
+    "sign",
+    "ceiling"
+   ],
+   "areas": [
+    0.5532626057179628,
+    0.2539586780658209,
+    0.17311603695532268
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "signs and street objects"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "536101198",
+   "regions": 3,
+   "other": 0.10507589860268432,
+   "names": [
+    "wall",
+    "window",
+    "door"
+   ],
+   "areas": [
+    0.6003516271373415,
+    0.1533844111969112,
+    0.14118806306306306
+   ],
+   "groups": [
+    "buildings and structures"
+   ],
+   "star": []
+  },
+  {
+   "key": "754881567",
+   "regions": 7,
+   "other": 0.014543401820187535,
+   "names": [
+    "pier",
+    "water",
+    "forest",
+    "sky",
+    "mountain",
+    "person",
+    "clothing"
+   ],
+   "areas": [
+    0.2636126241036955,
+    0.25580586964515534,
+    0.19081661380768525,
+    0.17646999678249678,
+    0.05094715250965251,
+    0.025413966262180548,
+    0.0223903750689465
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "217726612",
+   "regions": 4,
+   "other": 0.03633214369491639,
+   "names": [
+    "sky",
+    "water",
+    "mountain",
+    "boat"
+   ],
+   "areas": [
+    0.453111909788546,
+    0.30570775108072784,
+    0.1650602359170269,
+    0.03978795951878288
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "103558896",
+   "regions": 2,
+   "other": 0.0,
+   "names": [
+    "sky",
+    "building"
+   ],
+   "areas": [
+    0.559042620426549,
+    0.440957379573451
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "370018459",
+   "regions": 2,
+   "other": 0.01803333946191089,
+   "names": [
+    "sky",
+    "water"
+   ],
+   "areas": [
+    0.8970947988805131,
+    0.08487186165757594
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "266501144",
+   "regions": 12,
+   "other": 0.010746716103858961,
+   "names": [
+    "car",
+    "road",
+    "pavement",
+    "building",
+    "bus",
+    "door",
+    "parking meter",
+    "window",
+    "roof",
+    "pole",
+    "road marking",
+    "logo"
+   ],
+   "areas": [
+    0.5207465118179404,
+    0.12773487773487774,
+    0.12363256113256113,
+    0.04471563400134829,
+    0.027832679618393905,
+    0.033250086821515396,
+    0.043045596617025186,
+    0.03285939000224714,
+    0.013494361708647424,
+    0.013121539907254193,
+    0.006957212314355171,
+    0.001862832219975077
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "vehicles"
+   ],
+   "star": [
+    "road marking",
+    "logo"
+   ]
+  },
+  {
+   "key": "370720998",
+   "regions": 5,
+   "other": 0.016944240158525872,
+   "names": [
+    "sky",
+    "mountain",
+    "person",
+    "clothing",
+    "cloud"
+   ],
+   "areas": [
+    0.48711338889910316,
+    0.300101121529693,
+    0.11482656125513269,
+    0.05781036138178995,
+    0.023204326775755346
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "120317522",
+   "regions": 4,
+   "other": 0.023502137341423056,
+   "names": [
+    "wall",
+    "dirt",
+    "plant",
+    "building"
+   ],
+   "areas": [
+    0.7983817682478397,
+    0.10574238141202427,
+    0.043480821382607095,
+    0.028892891616105903
+   ],
+   "groups": [
+    "buildings and structures",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "136130181",
+   "regions": 1,
+   "other": 0.3418600956866263,
+   "names": [
+    "stone"
+   ],
+   "areas": [
+    0.6581399043133737
+   ],
+   "groups": [
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "819657413",
+   "regions": 3,
+   "other": 0.08257875222160936,
+   "names": [
+    "snow",
+    "sky",
+    "pole"
+   ],
+   "areas": [
+    0.5561492615064043,
+    0.3505597434168863,
+    0.010712242855099998
+   ],
+   "groups": [
+    "signs and street objects",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "343826237",
+   "regions": 4,
+   "other": 0.18534095319809604,
+   "names": [
+    "person",
+    "plant",
+    "wall",
+    "leaves"
+   ],
+   "areas": [
+    0.4469443933729648,
+    0.2194771301914159,
+    0.1053859982431411,
+    0.042851524994382134
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "486597679",
+   "regions": 3,
+   "other": 0.23858297072582788,
+   "names": [
+    "wall",
+    "statue",
+    "clothing"
+   ],
+   "areas": [
+    0.5015602337030909,
+    0.1450774754346183,
+    0.114779320136463
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "389869342",
+   "regions": 3,
+   "other": 0.0,
+   "names": [
+    "forest",
+    "bird",
+    "house"
+   ],
+   "areas": [
+    0.970541788143829,
+    0.01645177775543715,
+    0.013006434100733889
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "468278910",
+   "regions": 7,
+   "other": 0.20256608649465793,
+   "names": [
+    "water",
+    "sky",
+    "forest",
+    "skyscraper",
+    "roof",
+    "window",
+    "sign"
+   ],
+   "areas": [
+    0.3105031051459623,
+    0.25527440706012133,
+    0.12116325509182652,
+    0.05500015321443893,
+    0.03229888051316623,
+    0.021244458744458745,
+    0.001949653735368021
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "311937210",
+   "regions": 9,
+   "other": 0.037509215508863644,
+   "names": [
+    "mosque",
+    "sky",
+    "railing",
+    "roof",
+    "fence",
+    "person",
+    "floor",
+    "column",
+    "window"
+   ],
+   "areas": [
+    0.6508620689655172,
+    0.15045784323581649,
+    0.03090756006836232,
+    0.03016613049160551,
+    0.025596075868771155,
+    0.0219161556248115,
+    0.02007095941825006,
+    0.01818387453503569,
+    0.014330116282966389
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "415068190",
+   "regions": 4,
+   "other": 0.1515156738371024,
+   "names": [
+    "wall",
+    "rock",
+    "tree",
+    "sky"
+   ],
+   "areas": [
+    0.4088297481154624,
+    0.2776159450266593,
+    0.12406204035668321,
+    0.037976592664092666
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "271702330",
+   "regions": 7,
+   "other": 0.05932661857846587,
+   "names": [
+    "pier",
+    "sky",
+    "boat",
+    "sidewalk",
+    "forest",
+    "railing",
+    "pole"
+   ],
+   "areas": [
+    0.2661000175932442,
+    0.33066062631949333,
+    0.1800756509500352,
+    0.08895804011259677,
+    0.04221498944405348,
+    0.020190446868402535,
+    0.012473610133708657
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "1319266947",
+   "regions": 5,
+   "other": 0.014976711405282834,
+   "names": [
+    "building",
+    "sky",
+    "wall",
+    "window",
+    "railing"
+   ],
+   "areas": [
+    0.2659202569916856,
+    0.3328111274539846,
+    0.23433637719352005,
+    0.09795509795509795,
+    0.054000429000429
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky"
+   ],
+   "star": []
+  },
+  {
+   "key": "294552061",
+   "regions": 6,
+   "other": 0.07838209175295734,
+   "names": [
+    "field",
+    "sky",
+    "fence",
+    "rock",
+    "pole",
+    "house"
+   ],
+   "areas": [
+    0.3422409604235783,
+    0.34676074863442913,
+    0.18312891659126704,
+    0.017496900237927684,
+    0.017117807714218693,
+    0.014872574645621795
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "359583512",
+   "regions": 3,
+   "other": 0.2887875120017977,
+   "names": [
+    "grass",
+    "stone",
+    "flower"
+   ],
+   "areas": [
+    0.448862127433556,
+    0.2119517476660334,
+    0.0503986128986129
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "237534811",
+   "regions": 14,
+   "other": 0.056444325379054444,
+   "names": [
+    "palace",
+    "person",
+    "pavement",
+    "sky",
+    "roof",
+    "crowd",
+    "mountain",
+    "stone",
+    "wall",
+    "bag",
+    "column",
+    "road marking",
+    "logo",
+    "sign"
+   ],
+   "areas": [
+    0.1101856886955409,
+    0.13842884332416353,
+    0.15398886827458255,
+    0.16877718955920926,
+    0.13037993410530357,
+    0.10200483014522424,
+    0.04032251615379694,
+    0.025048381421534132,
+    0.02436464397671294,
+    0.018115043823171903,
+    0.01821500543791184,
+    0.009484358006525494,
+    0.0029248768472906403,
+    0.0013154948499776086
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "terrain and water"
+   ],
+   "star": [
+    "road marking",
+    "logo",
+    "sign"
+   ]
+  },
+  {
+   "key": "267752659",
+   "regions": 2,
+   "other": 0.0,
+   "names": [
+    "tree",
+    "sky"
+   ],
+   "areas": [
+    0.9196491404443551,
+    0.08035085955564492
+   ],
+   "groups": [
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "417810588",
+   "regions": 5,
+   "other": 0.023448991082919653,
+   "names": [
+    "sky",
+    "water",
+    "sand",
+    "house",
+    "roof"
+   ],
+   "areas": [
+    0.44026073267144694,
+    0.2856309753631182,
+    0.21819699163449163,
+    0.01571405589262732,
+    0.016748253355396214
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "487157243",
+   "regions": 11,
+   "other": 0.07525382525382525,
+   "names": [
+    "building",
+    "crowd",
+    "storefront",
+    "ceiling",
+    "window",
+    "road",
+    "railing",
+    "sign",
+    "plant",
+    "sidewalk",
+    "bag"
+   ],
+   "areas": [
+    0.13799769156912015,
+    0.23383076954505527,
+    0.11310162203019346,
+    0.1683073379501951,
+    0.09176523462237748,
+    0.06301582194439337,
+    0.03392039999182856,
+    0.02560851667994525,
+    0.022396120610406325,
+    0.024292149292149293,
+    0.010510510510510511
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "109040743",
+   "regions": 4,
+   "other": 0.009905313476742048,
+   "names": [
+    "statue",
+    "sky",
+    "leaves",
+    "plant"
+   ],
+   "areas": [
+    0.4805455966170252,
+    0.33529399935649934,
+    0.15304398786541643,
+    0.02121110268431697
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "346949135",
+   "regions": 4,
+   "other": 0.0650025025025025,
+   "names": [
+    "rock",
+    "field",
+    "ground",
+    "tree"
+   ],
+   "areas": [
+    0.5583006475863619,
+    0.23518161018161018,
+    0.12525918775918776,
+    0.016256051970337686
+   ],
+   "groups": [
+    "ground and roads",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "758114922",
+   "regions": 3,
+   "other": 0.1417374006659721,
+   "names": [
+    "person",
+    "clothing",
+    "hat"
+   ],
+   "areas": [
+    0.4006302220587935,
+    0.2807156646442361,
+    0.17691671263099834
+   ],
+   "groups": [
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "427116407",
+   "regions": 5,
+   "other": 0.03694255479969766,
+   "names": [
+    "building",
+    "sky",
+    "statue",
+    "railing",
+    "sign"
+   ],
+   "areas": [
+    0.6374576106718964,
+    0.2401904455475884,
+    0.05103572960715818,
+    0.024701997916283632,
+    0.009671661457375743
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "1342605412",
+   "regions": 6,
+   "other": 0.02290460102960103,
+   "names": [
+    "water",
+    "forest",
+    "grass",
+    "bush",
+    "tree",
+    "hill"
+   ],
+   "areas": [
+    0.4260706816510388,
+    0.40914000735429307,
+    0.052310282220996505,
+    0.04288184868542012,
+    0.030883721731936018,
+    0.01580885732671447
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "166869956",
+   "regions": 8,
+   "other": 0.004373793436293436,
+   "names": [
+    "building",
+    "sky",
+    "window",
+    "railing",
+    "column",
+    "statue",
+    "person",
+    "sign"
+   ],
+   "areas": [
+    0.45116577036219896,
+    0.20620604660783232,
+    0.14617950220628792,
+    0.08722306490163632,
+    0.06207195716124288,
+    0.026140777256848685,
+    0.015339159312373597,
+    0.0012999287552858982
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals",
+    "signs and street objects",
+    "sky"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "380730771",
+   "regions": 5,
+   "other": 0.2028010153010153,
+   "names": [
+    "sky",
+    "mountain",
+    "cloud",
+    "rock",
+    "grass"
+   ],
+   "areas": [
+    0.2887096279953423,
+    0.1646774325345754,
+    0.147548058262344,
+    0.1465279054564769,
+    0.04973596045024616
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "494842008",
+   "regions": 6,
+   "other": 0.06626013768870911,
+   "names": [
+    "train",
+    "sky",
+    "field",
+    "tree",
+    "cloud",
+    "logo"
+   ],
+   "areas": [
+    0.4427271659414517,
+    0.23365329615329616,
+    0.22176640926640925,
+    0.02363971113971114,
+    0.010799064370492942,
+    0.0011542154399297256
+   ],
+   "groups": [
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "104419192",
+   "regions": 5,
+   "other": 0.029533359890502747,
+   "names": [
+    "church",
+    "column",
+    "chair",
+    "window",
+    "bench"
+   ],
+   "areas": [
+    0.7424388674388674,
+    0.1754969254969255,
+    0.018638536495679352,
+    0.015903658760801617,
+    0.017988651917223347
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "signs and street objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "199802332",
+   "regions": 8,
+   "other": 0.16743784600927458,
+   "names": [
+    "snow",
+    "sky",
+    "field",
+    "stone",
+    "platform",
+    "forest",
+    "dirt",
+    "sign"
+   ],
+   "areas": [
+    0.3141189659046802,
+    0.28946931625503053,
+    0.061118516475659336,
+    0.06959382852239995,
+    0.041089558946701805,
+    0.024799033727605155,
+    0.023771220199791627,
+    0.008601713958856816
+   ],
+   "groups": [
+    "ground and roads",
+    "signs and street objects",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "69997478",
+   "regions": 8,
+   "other": 0.16524335736158396,
+   "names": [
+    "sign",
+    "building",
+    "tree",
+    "sky",
+    "pole",
+    "window",
+    "railing",
+    "lamp"
+   ],
+   "areas": [
+    0.2729187667611313,
+    0.2007555585141792,
+    0.1427335146546969,
+    0.12920454761587766,
+    0.0490007512790764,
+    0.018406337371854615,
+    0.010957738174486942,
+    0.010779428267112996
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "334797817",
+   "regions": 2,
+   "other": 0.41777124701231844,
+   "names": [
+    "flower",
+    "leaves"
+   ],
+   "areas": [
+    0.2989433949255378,
+    0.2832853580621438
+   ],
+   "groups": [
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "269676409",
+   "regions": 3,
+   "other": 0.018378550744622173,
+   "names": [
+    "sign",
+    "logo",
+    "tree"
+   ],
+   "areas": [
+    0.5221935902739474,
+    0.24029003493289208,
+    0.21913782404853832
+   ],
+   "groups": [
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": [
+    "sign",
+    "logo"
+   ]
+  },
+  {
+   "key": "1296438631",
+   "regions": 0,
+   "other": 1.0,
+   "names": [],
+   "areas": [],
+   "groups": [],
+   "star": []
+  },
+  {
+   "key": "297636665",
+   "regions": 2,
+   "other": 0.0038929235357806785,
+   "names": [
+    "water",
+    "animal"
+   ],
+   "areas": [
+    0.9757333864476722,
+    0.02037369001654716
+   ],
+   "groups": [
+    "people and animals",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "35954677",
+   "regions": 6,
+   "other": 0.6233542215685073,
+   "names": [
+    "person",
+    "wall",
+    "floor",
+    "food",
+    "window",
+    "logo"
+   ],
+   "areas": [
+    0.20212942534371106,
+    0.12933852219566505,
+    0.015169506240934813,
+    0.014391942963371535,
+    0.013033441604870176,
+    0.002582940082940083
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "754780171",
+   "regions": 5,
+   "other": 0.01190292333149476,
+   "names": [
+    "water",
+    "forest",
+    "mountain",
+    "sky",
+    "tower"
+   ],
+   "areas": [
+    0.6726227247655819,
+    0.12930777716492003,
+    0.12393546607832322,
+    0.046993932708218424,
+    0.015237175951461665
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "234333488",
+   "regions": 10,
+   "other": 0.02296939796939797,
+   "names": [
+    "house",
+    "sky",
+    "railing",
+    "cloud",
+    "roof",
+    "wall",
+    "plant",
+    "stairs",
+    "window",
+    "mountain"
+   ],
+   "areas": [
+    0.3304107679107679,
+    0.26733749055177625,
+    0.05210440031868603,
+    0.07550535229106657,
+    0.053501205286919574,
+    0.06031414067128353,
+    0.04579324222181365,
+    0.04152366652366652,
+    0.035847071561357274,
+    0.014693264693264693
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "446976495",
+   "regions": 7,
+   "other": 0.017918428632714346,
+   "names": [
+    "wall",
+    "forest",
+    "rock",
+    "door",
+    "bush",
+    "plant",
+    "grass"
+   ],
+   "areas": [
+    0.5055514698371841,
+    0.09785040142182999,
+    0.14590355661784232,
+    0.0883868562439991,
+    0.06997303425874854,
+    0.03699490306633164,
+    0.03742134992134992
+   ],
+   "groups": [
+    "buildings and structures",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "397259728",
+   "regions": 6,
+   "other": 0.15573721042471042,
+   "names": [
+    "forest",
+    "field",
+    "tree",
+    "dirt",
+    "bush",
+    "road"
+   ],
+   "areas": [
+    0.39552163770913773,
+    0.2656020178341607,
+    0.03482516317337746,
+    0.05460706241956242,
+    0.04394046469939327,
+    0.04976644373965802
+   ],
+   "groups": [
+    "ground and roads",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1434280462",
+   "regions": 2,
+   "other": 0.008066740209597353,
+   "names": [
+    "wall",
+    "person"
+   ],
+   "areas": [
+    0.71328088292374,
+    0.27865237686666255
+   ],
+   "groups": [
+    "buildings and structures",
+    "people and animals"
+   ],
+   "star": []
+  },
+  {
+   "key": "197508182",
+   "regions": 6,
+   "other": 0.012508043758043758,
+   "names": [
+    "sky",
+    "pavement",
+    "grass",
+    "tree",
+    "bush",
+    "church"
+   ],
+   "areas": [
+    0.5016992438867439,
+    0.3418352983085126,
+    0.04841193234050377,
+    0.035386789851075566,
+    0.03660484464055892,
+    0.0235538472145615
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "103457638",
+   "regions": 3,
+   "other": 0.0,
+   "names": [
+    "mountain",
+    "sky",
+    "snow"
+   ],
+   "areas": [
+    0.4795011848583277,
+    0.2810080488651917,
+    0.23949076627648055
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "307411664",
+   "regions": 10,
+   "other": 0.06493355600498457,
+   "names": [
+    "wall",
+    "sky",
+    "pavement",
+    "building",
+    "tree",
+    "church",
+    "roof",
+    "railing",
+    "person",
+    "sign"
+   ],
+   "areas": [
+    0.37816898531184245,
+    0.199564360278646,
+    0.17175976997405568,
+    0.0477416191701906,
+    0.051840105411533985,
+    0.019966394966394966,
+    0.023915497129782845,
+    0.021995209495209497,
+    0.016671007742436315,
+    0.0034434945149230864
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "407599611",
+   "regions": 12,
+   "other": 0.26240781597924456,
+   "names": [
+    "road",
+    "train",
+    "railway track",
+    "roof",
+    "sidewalk",
+    "bush",
+    "van",
+    "grass",
+    "window",
+    "sign",
+    "traffic light",
+    "street sign"
+   ],
+   "areas": [
+    0.40807899736471165,
+    0.07249979571408142,
+    0.0863286756143899,
+    0.045592786664215235,
+    0.02818507282792997,
+    0.025789820432677576,
+    0.02364481828767543,
+    0.02185603971318257,
+    0.017458785315928173,
+    0.002221609364466507,
+    0.003793334150477008,
+    0.0021424485710199994
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "sign",
+    "traffic light",
+    "street sign"
+   ]
+  },
+  {
+   "key": "1434291853",
+   "regions": 4,
+   "other": 0.0016330105615819902,
+   "names": [
+    "plant",
+    "ground",
+    "flower",
+    "leaves"
+   ],
+   "areas": [
+    0.43861080468223324,
+    0.26386207636207637,
+    0.15415543094114523,
+    0.14173867745296317
+   ],
+   "groups": [
+    "ground and roads",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "369043327",
+   "regions": 6,
+   "other": 0.12583629547915262,
+   "names": [
+    "sky",
+    "mountain",
+    "field",
+    "hill",
+    "tree",
+    "cloud"
+   ],
+   "areas": [
+    0.30580835937978795,
+    0.19983886948172663,
+    0.23237778594921452,
+    0.06071122142550714,
+    0.05715920001634287,
+    0.01826826826826827
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1055535547",
+   "regions": 4,
+   "other": 0.23551740516026232,
+   "names": [
+    "column",
+    "pavement",
+    "stone",
+    "trash can"
+   ],
+   "areas": [
+    0.3033543747829462,
+    0.3758133133133133,
+    0.08032905354333926,
+    0.004985853200138914
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects",
+    "terrain and water"
+   ],
+   "star": [
+    "trash can"
+   ]
+  },
+  {
+   "key": "499393661",
+   "regions": 4,
+   "other": 0.25110059038630467,
+   "names": [
+    "snow",
+    "sky",
+    "person",
+    "forest"
+   ],
+   "areas": [
+    0.2792958775101632,
+    0.2608590733590734,
+    0.13509683152540294,
+    0.0736476272190558
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "446978329",
+   "regions": 8,
+   "other": 0.06366315294886724,
+   "names": [
+    "hill",
+    "wall",
+    "grass",
+    "sky",
+    "forest",
+    "rock",
+    "dirt",
+    "plant"
+   ],
+   "areas": [
+    0.16935558006986579,
+    0.2518704929419215,
+    0.14923980102551532,
+    0.12827751220608363,
+    0.10338527302813016,
+    0.10321418357132643,
+    0.019837439480296624,
+    0.0111565647279933
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "1297522299",
+   "regions": 5,
+   "other": 0.007009560580989152,
+   "names": [
+    "forest",
+    "grass",
+    "water",
+    "rock",
+    "tree"
+   ],
+   "areas": [
+    0.4723136720904578,
+    0.24585602822209965,
+    0.18977954357418644,
+    0.050556455690384264,
+    0.034484739841882696
+   ],
+   "groups": [
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "447991928",
+   "regions": 8,
+   "other": 0.02952442238156524,
+   "names": [
+    "sky",
+    "castle",
+    "grass",
+    "stairs",
+    "forest",
+    "tree",
+    "pavement",
+    "tower"
+   ],
+   "areas": [
+    0.4493996547567976,
+    0.15670006741435313,
+    0.16718121182406898,
+    0.07370125227268085,
+    0.0523444362730077,
+    0.03233718412289841,
+    0.02221992400563829,
+    0.016591846948989807
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "227971154",
+   "regions": 3,
+   "other": 0.0,
+   "names": [
+    "car",
+    "railing",
+    "logo"
+   ],
+   "areas": [
+    0.42451252272680845,
+    0.3016141141141141,
+    0.27387336315907745
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "vehicles"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "876438778",
+   "regions": 5,
+   "other": 0.7249902964188678,
+   "names": [
+    "railway track",
+    "bag",
+    "wall",
+    "house",
+    "logo"
+   ],
+   "areas": [
+    0.2042986864415436,
+    0.03960082531511103,
+    0.01686252579109722,
+    0.010971430614287757,
+    0.003276235419092562
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "indoor and objects",
+    "signs and street objects"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "148132071",
+   "regions": 11,
+   "other": 0.12885206635206636,
+   "names": [
+    "sky",
+    "building",
+    "roof",
+    "ground",
+    "church",
+    "sidewalk",
+    "mountain",
+    "plant",
+    "tower",
+    "window",
+    "leaves"
+   ],
+   "areas": [
+    0.3621823353966211,
+    0.12112878184306755,
+    0.12848307491164634,
+    0.08855922248779392,
+    0.04278513207084635,
+    0.028583430369144656,
+    0.023888684602970316,
+    0.01495117566546138,
+    0.019945966374537803,
+    0.021835611121325406,
+    0.018804518804518805
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "172547950",
+   "regions": 5,
+   "other": 0.0011333080529509101,
+   "names": [
+    "water",
+    "sky",
+    "person",
+    "mountain",
+    "clothing"
+   ],
+   "areas": [
+    0.6215986394557823,
+    0.2782034266409266,
+    0.04236474995403567,
+    0.03188200956058099,
+    0.024817866335723478
+   ],
+   "groups": [
+    "people and animals",
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "357019239",
+   "regions": 7,
+   "other": 0.008107553366174056,
+   "names": [
+    "field",
+    "house",
+    "mountain",
+    "wall",
+    "roof",
+    "tree",
+    "water"
+   ],
+   "areas": [
+    0.7128845380516738,
+    0.016816209242317616,
+    0.09698904192218759,
+    0.061840253342716395,
+    0.04376319493314567,
+    0.04358097918970544,
+    0.016018229952079355
+   ],
+   "groups": [
+    "buildings and structures",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "244685754",
+   "regions": 5,
+   "other": 0.26355098689722195,
+   "names": [
+    "sky",
+    "hill",
+    "sand",
+    "rock",
+    "water"
+   ],
+   "areas": [
+    0.2834229751013706,
+    0.18176962903387955,
+    0.15273030394423778,
+    0.08609379712476123,
+    0.03243230789852887
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "199528247",
+   "regions": 6,
+   "other": 0.3256968703397275,
+   "names": [
+    "mountain",
+    "sky",
+    "grass",
+    "tree",
+    "dirt",
+    "bush"
+   ],
+   "areas": [
+    0.28586111621825905,
+    0.10754632183203612,
+    0.10353976425404997,
+    0.07250745643602786,
+    0.0679774161917019,
+    0.036871054728197586
+   ],
+   "groups": [
+    "sky",
+    "terrain and water",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "561996222",
+   "regions": 9,
+   "other": 0.1491327105166391,
+   "names": [
+    "crowd",
+    "clothing",
+    "sky",
+    "hat",
+    "building",
+    "tree",
+    "pavement",
+    "logo",
+    "flag"
+   ],
+   "areas": [
+    0.22844703759882332,
+    0.3048699209413495,
+    0.14069394649751793,
+    0.07015018845375988,
+    0.04742800836550837,
+    0.04182466905681191,
+    0.011618921217135503,
+    0.003792057363485935,
+    0.0020425399889685606
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "logo",
+    "flag"
+   ]
+  },
+  {
+   "key": "497978640",
+   "regions": 9,
+   "other": 0.05166901595473024,
+   "names": [
+    "person",
+    "house",
+    "clothing",
+    "stone",
+    "door",
+    "window",
+    "ceiling",
+    "hat",
+    "logo"
+   ],
+   "areas": [
+    0.3054559661702519,
+    0.12909720945435232,
+    0.25551699658842514,
+    0.10844262629976915,
+    0.06352525995383138,
+    0.04484969663541092,
+    0.027140661069232498,
+    0.013265816837245408,
+    0.0010367510367510367
+   ],
+   "groups": [
+    "buildings and structures",
+    "indoor and objects",
+    "people and animals",
+    "signs and street objects",
+    "terrain and water"
+   ],
+   "star": [
+    "logo"
+   ]
+  },
+  {
+   "key": "149866866",
+   "regions": 2,
+   "other": 0.391049646459569,
+   "names": [
+    "food",
+    "sign"
+   ],
+   "areas": [
+    0.5494935658992661,
+    0.05945678764116484
+   ],
+   "groups": [
+    "indoor and objects",
+    "signs and street objects"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "379167304",
+   "regions": 7,
+   "other": 0.15202414904255712,
+   "names": [
+    "person",
+    "building",
+    "pavement",
+    "tree",
+    "pole",
+    "roof",
+    "railing"
+   ],
+   "areas": [
+    0.4945599837031001,
+    0.08424849068484018,
+    0.08836438386606911,
+    0.07815798733286418,
+    0.062458331790066296,
+    0.025950035186488387,
+    0.014236638394014593
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "446721345",
+   "regions": 5,
+   "other": 0.16868015975158832,
+   "names": [
+    "sky",
+    "water",
+    "cloud",
+    "sand",
+    "rock"
+   ],
+   "areas": [
+    0.37655129619415334,
+    0.27974275295703865,
+    0.09165415415415415,
+    0.046178831893117604,
+    0.03719280504994791
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "668488293",
+   "regions": 4,
+   "other": 0.13017512410369553,
+   "names": [
+    "sky",
+    "tree",
+    "cloud",
+    "statue"
+   ],
+   "areas": [
+    0.24146718146718146,
+    0.2961334804191947,
+    0.1915292333149476,
+    0.14069498069498068
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "203414504",
+   "regions": 7,
+   "other": 0.02198100523993381,
+   "names": [
+    "car",
+    "road",
+    "person",
+    "roof",
+    "forest",
+    "logo",
+    "flag"
+   ],
+   "areas": [
+    0.6395304743519029,
+    0.17228867898510755,
+    0.08199318578782865,
+    0.029178732303732302,
+    0.029553628883986025,
+    0.018932995495495496,
+    0.006541298952013237
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": [
+    "logo",
+    "flag"
+   ]
+  },
+  {
+   "key": "370937781",
+   "regions": 7,
+   "other": 0.018899295685009972,
+   "names": [
+    "sky",
+    "castle",
+    "field",
+    "forest",
+    "stairs",
+    "wall",
+    "palm tree"
+   ],
+   "areas": [
+    0.3777419491705206,
+    0.13536053714625143,
+    0.23471774364631506,
+    0.06606267766982053,
+    0.08671745725317154,
+    0.05530834995120709,
+    0.025191989477703763
+   ],
+   "groups": [
+    "buildings and structures",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  },
+  {
+   "key": "224260045",
+   "regions": 2,
+   "other": 0.017273651202222632,
+   "names": [
+    "mountain",
+    "sky"
+   ],
+   "areas": [
+    0.8936449204306347,
+    0.08908142836714265
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "271517794",
+   "regions": 6,
+   "other": 0.16199107270535842,
+   "names": [
+    "sky",
+    "tree",
+    "grass",
+    "building",
+    "pole",
+    "car"
+   ],
+   "areas": [
+    0.5229936569222283,
+    0.12521322342750915,
+    0.10096193131907417,
+    0.03434301648587363,
+    0.03303303303303303,
+    0.02146406610692325
+   ],
+   "groups": [
+    "buildings and structures",
+    "signs and street objects",
+    "sky",
+    "vegetation",
+    "vehicles"
+   ],
+   "star": []
+  },
+  {
+   "key": "331988145",
+   "regions": 3,
+   "other": 0.01218960490600181,
+   "names": [
+    "sky",
+    "hill",
+    "stone"
+   ],
+   "areas": [
+    0.4702757950470829,
+    0.46030838443751887,
+    0.05722621560939647
+   ],
+   "groups": [
+    "sky",
+    "terrain and water"
+   ],
+   "star": []
+  },
+  {
+   "key": "285479812",
+   "regions": 7,
+   "other": 0.32071612428755286,
+   "names": [
+    "building",
+    "ground",
+    "roof",
+    "house",
+    "window",
+    "tower",
+    "sign"
+   ],
+   "areas": [
+    0.24377470582827726,
+    0.24176663908806767,
+    0.1556251723662438,
+    0.013911392259606546,
+    0.011547101948887663,
+    0.010606269534840963,
+    0.002052594686523258
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "signs and street objects"
+   ],
+   "star": [
+    "sign"
+   ]
+  },
+  {
+   "key": "517839578",
+   "regions": 7,
+   "other": 0.009083062654491226,
+   "names": [
+    "monument",
+    "sky",
+    "statue",
+    "person",
+    "pavement",
+    "tree",
+    "trash can"
+   ],
+   "areas": [
+    0.6855733284304713,
+    0.18542649792649793,
+    0.037167269310126455,
+    0.036392259606545324,
+    0.029833404833404832,
+    0.01522568486854201,
+    0.0012984923699209414
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "people and animals",
+    "signs and street objects",
+    "sky",
+    "vegetation"
+   ],
+   "star": [
+    "trash can"
+   ]
+  },
+  {
+   "key": "1108114251",
+   "regions": 2,
+   "other": 0.40994693673265103,
+   "names": [
+    "pavement",
+    "food"
+   ],
+   "areas": [
+    0.31302220587934876,
+    0.27703085738800026
+   ],
+   "groups": [
+    "ground and roads",
+    "indoor and objects"
+   ],
+   "star": []
+  },
+  {
+   "key": "453636890",
+   "regions": 6,
+   "other": 0.004186584543727401,
+   "names": [
+    "wall",
+    "sky",
+    "ground",
+    "tree",
+    "plant",
+    "door"
+   ],
+   "areas": [
+    0.4576476987191273,
+    0.3205182223039366,
+    0.1778538742824457,
+    0.015655962084533515,
+    0.012719352005066291,
+    0.011418306061163204
+   ],
+   "groups": [
+    "buildings and structures",
+    "ground and roads",
+    "sky",
+    "vegetation"
+   ],
+   "star": []
+  }
+ ]
+}

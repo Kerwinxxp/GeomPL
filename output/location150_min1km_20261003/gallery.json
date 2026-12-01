@@ -1,0 +1,2402 @@
+[
+  {
+    "location_id": "loc_0001",
+    "gps": [
+      56.1496278,
+      10.2134046
+    ],
+    "display_name": "Aarhus, Denmark",
+    "origin": "legacy_representative",
+    "source_image_id": "203380906_c7f7ea7d75_64_85417391@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\203380906_c7f7ea7d75_64_85417391@N00.jpg",
+    "source_image_gps": [
+      56.157023,
+      10.208787
+    ],
+    "source_image_distance_km": 0.8706181248192447
+  },
+  {
+    "location_id": "loc_0002",
+    "gps": [
+      5.5571096,
+      -0.2012376
+    ],
+    "display_name": "Accra, Ghana",
+    "origin": "legacy_representative",
+    "source_image_id": "417810588_98d2542c95_126_90672364@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\417810588_98d2542c95_126_90672364@N00.jpg",
+    "source_image_gps": [
+      5.548842,
+      -0.187625
+    ],
+    "source_image_distance_km": 1.764887939664995
+  },
+  {
+    "location_id": "loc_0003",
+    "gps": [
+      27.1752554,
+      78.0098161
+    ],
+    "display_name": "Agra, India",
+    "origin": "legacy_representative",
+    "source_image_id": "197508182_721f559e6a_60_35468147630@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\197508182_721f559e6a_60_35468147630@N01.jpg",
+    "source_image_gps": [
+      27.203342,
+      77.983703
+    ],
+    "source_image_distance_km": 4.052716739750205
+  },
+  {
+    "location_id": "loc_0004",
+    "gps": [
+      31.1991806,
+      29.8951716
+    ],
+    "display_name": "Alexandria, Egypt",
+    "origin": "legacy_representative",
+    "source_image_id": "339479847_8d444a33ea_138_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\339479847_8d444a33ea_138_63163416@N00.jpg",
+    "source_image_gps": [
+      31.213021,
+      29.946069
+    ],
+    "source_image_distance_km": 5.079405072732419
+  },
+  {
+    "location_id": "loc_0005",
+    "gps": [
+      38.8051095,
+      -77.0470229
+    ],
+    "display_name": "Alexandria, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "550674421_f1d748d428_199_50435419@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\550674421_f1d748d428_199_50435419@N00.jpg",
+    "source_image_gps": [
+      31.312554,
+      -92.447183
+    ],
+    "source_image_distance_km": 1627.2898350367038
+  },
+  {
+    "location_id": "loc_0006",
+    "gps": [
+      52.3730796,
+      4.8924534
+    ],
+    "display_name": "Amsterdam, Netherlands",
+    "origin": "legacy_representative",
+    "source_image_id": "182032884_4d2e269a5c_54_77392231@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\182032884_4d2e269a5c_54_77392231@N00.jpg",
+    "source_image_gps": [
+      52.370883,
+      4.889259
+    ],
+    "source_image_distance_km": 0.3266305052990702
+  },
+  {
+    "location_id": "loc_0007",
+    "gps": [
+      33.8347516,
+      -117.911732
+    ],
+    "display_name": "Anaheim, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "279684899_63d5dc5c9d_89_25304693@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\279684899_63d5dc5c9d_89_25304693@N00.jpg",
+    "source_image_gps": [
+      33.812047,
+      -117.918748
+    ],
+    "source_image_distance_km": 2.6064986226413054
+  },
+  {
+    "location_id": "loc_0008",
+    "gps": [
+      46.1535797,
+      7.5921899
+    ],
+    "display_name": "Anniviers, Switzerland",
+    "origin": "legacy_representative",
+    "source_image_id": "234333488_744cb7ae38_91_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\234333488_744cb7ae38_91_73293249@N00.jpg",
+    "source_image_gps": [
+      46.138316,
+      7.57388
+    ],
+    "source_image_distance_km": 2.206885410603743
+  },
+  {
+    "location_id": "loc_0009",
+    "gps": [
+      35.214632,
+      -109.4786676
+    ],
+    "display_name": "Apache County, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "346949135_b0b1d403a7_164_97332629@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\346949135_b0b1d403a7_164_97332629@N00.jpg",
+    "source_image_gps": [
+      36.153053,
+      -109.526309
+    ],
+    "source_image_distance_km": 104.43632787281912
+  },
+  {
+    "location_id": "loc_0010",
+    "gps": [
+      51.613834,
+      -117.2375192
+    ],
+    "display_name": "Area A (Kicking Horse/Kinbasket Lake), Canada",
+    "origin": "legacy_representative",
+    "source_image_id": "167345423_ba2914f302_59_79954435@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\167345423_ba2914f302_59_79954435@N00.jpg",
+    "source_image_gps": [
+      51.440312,
+      -116.541595
+    ],
+    "source_image_distance_km": 51.86583179796271
+  },
+  {
+    "location_id": "loc_0011",
+    "gps": [
+      43.5171442,
+      11.7639282
+    ],
+    "display_name": "Arezzo, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "536101198_9259f93e31_1276_50994135@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\536101198_9259f93e31_1276_50994135@N00.jpg",
+    "source_image_gps": [
+      43.464787,
+      11.884267
+    ],
+    "source_image_distance_km": 11.319630664052948
+  },
+  {
+    "location_id": "loc_0012",
+    "gps": [
+      56.4603494,
+      -5.8618419
+    ],
+    "display_name": "Argyll and Bute, United Kingdom",
+    "origin": "legacy_representative",
+    "source_image_id": "1342605412_be16a333a3_1259_50994135@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1342605412_be16a333a3_1259_50994135@N00.jpg",
+    "source_image_gps": [
+      56.413569,
+      -5.443983
+    ],
+    "source_image_distance_km": 26.209038398905836
+  },
+  {
+    "location_id": "loc_0013",
+    "gps": [
+      40.7887367,
+      -82.2360391
+    ],
+    "display_name": "Ashland, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1296438631_17517c359d_1035_43935788@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1296438631_17517c359d_1035_43935788@N00.jpg",
+    "source_image_gps": [
+      38.461519,
+      -82.645082
+    ],
+    "source_image_distance_km": 261.1344197582733
+  },
+  {
+    "location_id": "loc_0014",
+    "gps": [
+      12.649319,
+      -8.000337
+    ],
+    "display_name": "Bamako, Mali",
+    "origin": "legacy_representative",
+    "source_image_id": "343826237_57941e9a77_166_59398218@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\343826237_57941e9a77_166_59398218@N00.jpg",
+    "source_image_gps": [
+      12.653068,
+      -7.987232
+    ],
+    "source_image_distance_km": 1.4816823752600288
+  },
+  {
+    "location_id": "loc_0015",
+    "gps": [
+      13.7524938,
+      100.4935089
+    ],
+    "display_name": "Bangkok, Thailand",
+    "origin": "legacy_representative",
+    "source_image_id": "123515458_4aa6de7f6b_41_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\123515458_4aa6de7f6b_41_18684820@N00.jpg",
+    "source_image_gps": [
+      13.735383,
+      100.500183
+    ],
+    "source_image_distance_km": 2.034620417148078
+  },
+  {
+    "location_id": "loc_0016",
+    "gps": [
+      41.3825802,
+      2.177073
+    ],
+    "display_name": "Barcelona, Spain",
+    "origin": "legacy_representative",
+    "source_image_id": "346848851_e2ac3b09e3_139_78225438@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\346848851_e2ac3b09e3_139_78225438@N00.jpg",
+    "source_image_gps": [
+      41.403491,
+      2.173345
+    ],
+    "source_image_distance_km": 2.3458787216707826
+  },
+  {
+    "location_id": "loc_0017",
+    "gps": [
+      50.5068014,
+      16.7402729
+    ],
+    "display_name": "Bardo, Poland",
+    "origin": "legacy_representative",
+    "source_image_id": "452065902_0daa6bd4bd_219_15632944@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\452065902_0daa6bd4bd_219_15632944@N00.jpg",
+    "source_image_gps": [
+      50.506262,
+      16.749386
+    ],
+    "source_image_distance_km": 0.6472532952137993
+  },
+  {
+    "location_id": "loc_0018",
+    "gps": [
+      60.3943055,
+      5.3259192
+    ],
+    "display_name": "Bergen, Norway",
+    "origin": "legacy_representative",
+    "source_image_id": "1434280462_b424fafbcd_1033_97522422@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1434280462_b424fafbcd_1033_97522422@N00.jpg",
+    "source_image_gps": [
+      60.394798,
+      5.322682
+    ],
+    "source_image_distance_km": 0.18607057546486952
+  },
+  {
+    "location_id": "loc_0019",
+    "gps": [
+      32.3040273,
+      -64.7563086
+    ],
+    "display_name": "Bermuda",
+    "origin": "legacy_representative",
+    "source_image_id": "1000269685_e60e9cdfb4_1125_78841376@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1000269685_e60e9cdfb4_1125_78841376@N00.jpg",
+    "source_image_gps": [
+      32.325436,
+      -64.764404
+    ],
+    "source_image_distance_km": 2.499142034071873
+  },
+  {
+    "location_id": "loc_0020",
+    "gps": [
+      49.7075344,
+      6.3569557
+    ],
+    "display_name": "Biwer, Luxembourg",
+    "origin": "legacy_representative",
+    "source_image_id": "266287734_114d6cc260_94_40829484@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\266287734_114d6cc260_94_40829484@N00.jpg",
+    "source_image_gps": [
+      49.69917,
+      6.391296
+    ],
+    "source_image_distance_km": 2.638910346301217
+  },
+  {
+    "location_id": "loc_0021",
+    "gps": [
+      40.102555,
+      -105.3632079
+    ],
+    "display_name": "Boulder County, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "758114922_f369e388f5_1324_41894169878@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\758114922_f369e388f5_1324_41894169878@N01.jpg",
+    "source_image_gps": [
+      39.990667,
+      -105.293784
+    ],
+    "source_image_distance_km": 13.77352970801764
+  },
+  {
+    "location_id": "loc_0022",
+    "gps": [
+      41.7425538,
+      -71.0856545
+    ],
+    "display_name": "Bristol, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "166306401_d24beeb1b6_65_23601949@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\166306401_d24beeb1b6_65_23601949@N00.jpg",
+    "source_image_gps": [
+      43.904857,
+      -69.508041
+    ],
+    "source_image_distance_km": 272.6844384885379
+  },
+  {
+    "location_id": "loc_0023",
+    "gps": [
+      47.4813896,
+      19.1457723
+    ],
+    "display_name": "Budapest, Hungary",
+    "origin": "legacy_representative",
+    "source_image_id": "312179336_340ace22c6_104_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\312179336_340ace22c6_104_36093984@N00.jpg",
+    "source_image_gps": [
+      47.494893,
+      19.092178
+    ],
+    "source_image_distance_km": 4.297849511995661
+  },
+  {
+    "location_id": "loc_0024",
+    "gps": [
+      -34.6095579,
+      -58.3887904
+    ],
+    "display_name": "Buenos Aires, Argentina",
+    "origin": "legacy_representative",
+    "source_image_id": "484245503_2c1739bf8b_213_50435419@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\484245503_2c1739bf8b_213_50435419@N00.jpg",
+    "source_image_gps": [
+      -34.609758,
+      -58.411216
+    ],
+    "source_image_distance_km": 2.052465396597005
+  },
+  {
+    "location_id": "loc_0025",
+    "gps": [
+      9.7384806,
+      -82.8407626
+    ],
+    "display_name": "Cahuita, Costa Rica",
+    "origin": "legacy_representative",
+    "source_image_id": "449901053_f0d3dbb166_164_55126705@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\449901053_f0d3dbb166_164_55126705@N00.jpg",
+    "source_image_gps": [
+      9.738497,
+      -82.84069
+    ],
+    "source_image_distance_km": 0.008162731496158713
+  },
+  {
+    "location_id": "loc_0026",
+    "gps": [
+      42.3656347,
+      -71.1040018
+    ],
+    "display_name": "Cambridge, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "381147491_751c8c119c_181_57253263@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\381147491_751c8c119c_181_57253263@N00.jpg",
+    "source_image_gps": [
+      42.367803,
+      -71.076221
+    ],
+    "source_image_distance_km": 2.2950596635131566
+  },
+  {
+    "location_id": "loc_0027",
+    "gps": [
+      16.9497897,
+      -88.8940646
+    ],
+    "display_name": "Cayo, Belize",
+    "origin": "legacy_representative",
+    "source_image_id": "370937781_bb00b8afd3_183_13527886@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\370937781_bb00b8afd3_183_13527886@N00.jpg",
+    "source_image_gps": [
+      17.334908,
+      -88.643188
+    ],
+    "source_image_distance_km": 50.44219289818263
+  },
+  {
+    "location_id": "loc_0028",
+    "gps": [
+      -32.361265,
+      18.8761109
+    ],
+    "display_name": "Cederberg Local Municipality, South Africa",
+    "origin": "legacy_representative",
+    "source_image_id": "320631397_d6abc1ed08_129_82927779@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\320631397_d6abc1ed08_129_82927779@N00.jpg",
+    "source_image_gps": [
+      -32.514127,
+      19.31323
+    ],
+    "source_image_distance_km": 44.403780815425264
+  },
+  {
+    "location_id": "loc_0029",
+    "gps": [
+      20.4652687,
+      -88.5759317
+    ],
+    "display_name": "Chankom, Mexico",
+    "origin": "legacy_representative",
+    "source_image_id": "415068190_31002b539d_185_7132415@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\415068190_31002b539d_185_7132415@N03.jpg",
+    "source_image_gps": [
+      20.597436,
+      -88.555812
+    ],
+    "source_image_distance_km": 14.844920343382714
+  },
+  {
+    "location_id": "loc_0030",
+    "gps": [
+      39.9204498,
+      116.4369109
+    ],
+    "display_name": "Chaoyang District, China",
+    "origin": "legacy_representative",
+    "source_image_id": "321720530_f2a31b2549_128_81421684@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\321720530_f2a31b2549_128_81421684@N00.jpg",
+    "source_image_gps": [
+      39.91306,
+      116.45688
+    ],
+    "source_image_distance_km": 1.8909168581819
+  },
+  {
+    "location_id": "loc_0031",
+    "gps": [
+      41.8755616,
+      -87.6244212
+    ],
+    "display_name": "Chicago, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "169956693_5edea53724_78_70323761@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\169956693_5edea53724_78_70323761@N00.jpg",
+    "source_image_gps": [
+      41.947577,
+      -87.656264
+    ],
+    "source_image_distance_km": 8.430122718574315
+  },
+  {
+    "location_id": "loc_0032",
+    "gps": [
+      45.2905912,
+      19.8274486
+    ],
+    "display_name": "City of Novi Sad, Serbia",
+    "origin": "legacy_representative",
+    "source_image_id": "280982601_991aab2b9e_105_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\280982601_991aab2b9e_105_36093984@N00.jpg",
+    "source_image_gps": [
+      45.257247,
+      19.853668
+    ],
+    "source_image_distance_km": 4.23750073449383
+  },
+  {
+    "location_id": "loc_0033",
+    "gps": [
+      51.4973206,
+      -0.137149
+    ],
+    "display_name": "City of Westminster, United Kingdom",
+    "origin": "legacy_representative",
+    "source_image_id": "307515621_3ef10398a0_116_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\307515621_3ef10398a0_116_73293249@N00.jpg",
+    "source_image_gps": [
+      51.501821,
+      -0.140655
+    ],
+    "source_image_distance_km": 0.5561653513510223
+  },
+  {
+    "location_id": "loc_0034",
+    "gps": [
+      37.6766821,
+      -122.459603
+    ],
+    "display_name": "Colma, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "253013198_0869efe061_109_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\253013198_0869efe061_109_36093984@N00.jpg",
+    "source_image_gps": [
+      37.682733,
+      -122.443313
+    ],
+    "source_image_distance_km": 1.5836260277542316
+  },
+  {
+    "location_id": "loc_0035",
+    "gps": [
+      10.654717,
+      -83.6717193
+    ],
+    "display_name": "Colorado, Costa Rica",
+    "origin": "legacy_representative",
+    "source_image_id": "297636665_27042e8d0d_109_41894169878@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\297636665_27042e8d0d_109_41894169878@N01.jpg",
+    "source_image_gps": [
+      10.53853,
+      -83.505277
+    ],
+    "source_image_distance_km": 22.312702010008298
+  },
+  {
+    "location_id": "loc_0036",
+    "gps": [
+      23.0131338,
+      -80.8328748
+    ],
+    "display_name": "Cuba",
+    "origin": "legacy_representative",
+    "source_image_id": "370720998_98607ebc90_128_13527886@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\370720998_98607ebc90_128_13527886@N00.jpg",
+    "source_image_gps": [
+      21.953235,
+      -78.728027
+    ],
+    "source_image_distance_km": 246.2822945253445
+  },
+  {
+    "location_id": "loc_0037",
+    "gps": [
+      37.8275892,
+      29.2389539
+    ],
+    "display_name": "Denizli, Turkey",
+    "origin": "legacy_representative",
+    "source_image_id": "199802332_27a09191e6_64_85971448@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\199802332_27a09191e6_64_85971448@N00.jpg",
+    "source_image_gps": [
+      37.921654,
+      29.124755
+    ],
+    "source_image_distance_km": 14.486974465392326
+  },
+  {
+    "location_id": "loc_0038",
+    "gps": [
+      -13.311953,
+      48.2533986
+    ],
+    "display_name": "District de Nosy Be, Madagascar",
+    "origin": "legacy_representative",
+    "source_image_id": "1118479971_9ad6008b4f_1327_82927779@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1118479971_9ad6008b4f_1327_82927779@N00.jpg",
+    "source_image_gps": [
+      -13.400983,
+      48.270638
+    ],
+    "source_image_distance_km": 10.07384172032083
+  },
+  {
+    "location_id": "loc_0039",
+    "gps": [
+      -13.497514,
+      -71.9855203
+    ],
+    "display_name": "Distrito de Cusco, Peru",
+    "origin": "legacy_representative",
+    "source_image_id": "446978329_01eaba3123_207_55126705@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\446978329_01eaba3123_207_55126705@N00.jpg",
+    "source_image_gps": [
+      -13.494135,
+      -71.989974
+    ],
+    "source_image_distance_km": 0.61079094733186
+  },
+  {
+    "location_id": "loc_0040",
+    "gps": [
+      39.9269012,
+      116.4100395
+    ],
+    "display_name": "Dongcheng District, China",
+    "origin": "legacy_representative",
+    "source_image_id": "487097733_05b162ed49_197_8159033@N04.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\487097733_05b162ed49_197_8159033@N04.jpg",
+    "source_image_gps": [
+      39.923165,
+      116.402549
+    ],
+    "source_image_distance_km": 0.7619632336212309
+  },
+  {
+    "location_id": "loc_0041",
+    "gps": [
+      41.9418011,
+      -72.7275015
+    ],
+    "display_name": "East Granby, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1182903598_51bdaa7836_1385_15376845@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1182903598_51bdaa7836_1385_15376845@N00.jpg",
+    "source_image_gps": [
+      41.947553,
+      -72.691576
+    ],
+    "source_image_distance_km": 3.0393028588038176
+  },
+  {
+    "location_id": "loc_0042",
+    "gps": [
+      45.9909131,
+      7.2257498
+    ],
+    "display_name": "Entremont, Switzerland",
+    "origin": "legacy_representative",
+    "source_image_id": "307499425_ed6d8712bd_111_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\307499425_ed6d8712bd_111_73293249@N00.jpg",
+    "source_image_gps": [
+      45.990555,
+      7.245458
+    ],
+    "source_image_distance_km": 1.5230858799498959
+  },
+  {
+    "location_id": "loc_0043",
+    "gps": [
+      43.7697955,
+      11.2556404
+    ],
+    "display_name": "Florence, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "739128198_9df33d6371_1248_78841376@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\739128198_9df33d6371_1248_78841376@N00.jpg",
+    "source_image_gps": [
+      43.771744,
+      11.26252
+    ],
+    "source_image_distance_km": 0.5933704315576308
+  },
+  {
+    "location_id": "loc_0044",
+    "gps": [
+      -33.9597212,
+      22.4587148
+    ],
+    "display_name": "George, South Africa",
+    "origin": "legacy_representative",
+    "source_image_id": "219898919_220c455b81_78_82927779@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\219898919_220c455b81_78_82927779@N00.jpg",
+    "source_image_gps": [
+      -34.39919,
+      21.326351
+    ],
+    "source_image_distance_km": 115.05737876747271
+  },
+  {
+    "location_id": "loc_0045",
+    "gps": [
+      55.861155,
+      -4.2501687
+    ],
+    "display_name": "Glasgow, United Kingdom",
+    "origin": "legacy_representative",
+    "source_image_id": "459041961_711d8ad90a_187_50994135@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\459041961_711d8ad90a_187_50994135@N00.jpg",
+    "source_image_gps": [
+      55.857021,
+      -4.274325
+    ],
+    "source_image_distance_km": 1.5760240302110267
+  },
+  {
+    "location_id": "loc_0046",
+    "gps": [
+      37.4452288,
+      -76.5594479
+    ],
+    "display_name": "Gloucester, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "370013417_a565c9df1f_138_51162504@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\370013417_a565c9df1f_138_51162504@N00.jpg",
+    "source_image_gps": [
+      42.660481,
+      -70.679694
+    ],
+    "source_image_distance_km": 765.5817973189746
+  },
+  {
+    "location_id": "loc_0047",
+    "gps": [
+      45.2271961,
+      13.5957333
+    ],
+    "display_name": "Grad Poreč, Croatia",
+    "origin": "legacy_representative",
+    "source_image_id": "269676409_df3ef47234_100_97522422@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\269676409_df3ef47234_100_97522422@N00.jpg",
+    "source_image_gps": [
+      45.229085,
+      13.605537
+    ],
+    "source_image_distance_km": 0.7959686152959536
+  },
+  {
+    "location_id": "loc_0048",
+    "gps": [
+      48.4394645,
+      15.7301541
+    ],
+    "display_name": "Grafenegg, Austria",
+    "origin": "legacy_representative",
+    "source_image_id": "668488293_1b39338210_1369_81421684@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\668488293_1b39338210_1369_81421684@N00.jpg",
+    "source_image_gps": [
+      48.431193,
+      15.746669
+    ],
+    "source_image_distance_km": 1.5265521793838024
+  },
+  {
+    "location_id": "loc_0049",
+    "gps": [
+      39.9580718,
+      116.292405
+    ],
+    "display_name": "Haidian District, China",
+    "origin": "legacy_representative",
+    "source_image_id": "379167304_8d37503114_186_81421684@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\379167304_8d37503114_186_81421684@N00.jpg",
+    "source_image_gps": [
+      39.994654,
+      116.259341
+    ],
+    "source_image_distance_km": 4.948154226655997
+  },
+  {
+    "location_id": "loc_0050",
+    "gps": [
+      41.3836233,
+      -72.9020069
+    ],
+    "display_name": "Hamden, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1434291853_faa298e88a_1080_15376845@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1434291853_faa298e88a_1080_15376845@N00.jpg",
+    "source_image_gps": [
+      41.334931,
+      -72.90243
+    ],
+    "source_image_distance_km": 5.414451878541134
+  },
+  {
+    "location_id": "loc_0051",
+    "gps": [
+      32.6239104,
+      34.9853969
+    ],
+    "display_name": "Hof HaCarmel Regional Council, Israel",
+    "origin": "legacy_representative",
+    "source_image_id": "494612871_db624a92e7_216_62126383@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\494612871_db624a92e7_216_62126383@N00.jpg",
+    "source_image_gps": [
+      32.501871,
+      34.892749
+    ],
+    "source_image_distance_km": 16.110100796399955
+  },
+  {
+    "location_id": "loc_0052",
+    "gps": [
+      22.2818333,
+      114.1582831
+    ],
+    "display_name": "Hong Kong, China",
+    "origin": "legacy_representative",
+    "source_image_id": "356872603_fc07a113a8_133_99437479@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\356872603_fc07a113a8_133_99437479@N00.jpg",
+    "source_image_gps": [
+      22.275118,
+      114.165973
+    ],
+    "source_image_distance_km": 1.0879547196801755
+  },
+  {
+    "location_id": "loc_0053",
+    "gps": [
+      58.4763867,
+      7.2289212
+    ],
+    "display_name": "Hægebostad, Norway",
+    "origin": "legacy_representative",
+    "source_image_id": "149105529_b3a4e8192e_50_90833046@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\149105529_b3a4e8192e_50_90833046@N00.jpg",
+    "source_image_gps": [
+      58.476824,
+      7.209606
+    ],
+    "source_image_distance_km": 1.1239973910889283
+  },
+  {
+    "location_id": "loc_0054",
+    "gps": [
+      31.4114403,
+      -7.6741315
+    ],
+    "display_name": "Iguerferouane, Morocco",
+    "origin": "legacy_representative",
+    "source_image_id": "369442842_a63c6a6790_159_13527886@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\369442842_a63c6a6790_159_13527886@N00.jpg",
+    "source_image_gps": [
+      31.39819,
+      -7.635498
+    ],
+    "source_image_distance_km": 3.9514938948150746
+  },
+  {
+    "location_id": "loc_0055",
+    "gps": [
+      51.4881335,
+      -115.9380498
+    ],
+    "display_name": "Improvement District No. 9, Canada",
+    "origin": "legacy_representative",
+    "source_image_id": "167322301_5d0c781dd5_45_79954435@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\167322301_5d0c781dd5_45_79954435@N00.jpg",
+    "source_image_gps": [
+      51.327876,
+      -116.182651
+    ],
+    "source_image_distance_km": 24.60437092184092
+  },
+  {
+    "location_id": "loc_0056",
+    "gps": [
+      55.9,
+      -4.75
+    ],
+    "display_name": "Inverclyde, United Kingdom",
+    "origin": "legacy_representative",
+    "source_image_id": "256718877_67e9b4f39b_83_50994135@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\256718877_67e9b4f39b_83_50994135@N00.jpg",
+    "source_image_gps": [
+      55.939298,
+      -4.766693
+    ],
+    "source_image_distance_km": 4.491821153899728
+  },
+  {
+    "location_id": "loc_0057",
+    "gps": [
+      41.006381,
+      28.9758715
+    ],
+    "display_name": "Istanbul, Turkey",
+    "origin": "legacy_representative",
+    "source_image_id": "149866866_e6a46a330b_52_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\149866866_e6a46a330b_52_63163416@N00.jpg",
+    "source_image_gps": [
+      41.023297,
+      28.990259
+    ],
+    "source_image_distance_km": 2.234997188417486
+  },
+  {
+    "location_id": "loc_0058",
+    "gps": [
+      42.6384261,
+      12.674297
+    ],
+    "display_name": "Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "483717602_2445d0d4ae_206_40425693@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\483717602_2445d0d4ae_206_40425693@N00.jpg",
+    "source_image_gps": [
+      40.542112,
+      14.252185
+    ],
+    "source_image_distance_km": 267.48455819713126
+  },
+  {
+    "location_id": "loc_0059",
+    "gps": [
+      26.896945,
+      75.8021251
+    ],
+    "display_name": "Jaipur Municipal Corporation, India",
+    "origin": "legacy_representative",
+    "source_image_id": "311969092_71d58e54a7_104_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\311969092_71d58e54a7_104_63163416@N00.jpg",
+    "source_image_gps": [
+      26.911967,
+      75.788755
+    ],
+    "source_image_distance_km": 2.1325588481953024
+  },
+  {
+    "location_id": "loc_0060",
+    "gps": [
+      29.834772,
+      -94.1704496
+    ],
+    "display_name": "Jefferson County, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "880710221_64f0fdd8f2_1137_85417391@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\880710221_64f0fdd8f2_1137_85417391@N00.jpg",
+    "source_image_gps": [
+      47.655212,
+      -124.387207
+    ],
+    "source_image_distance_km": 3250.730372408058
+  },
+  {
+    "location_id": "loc_0061",
+    "gps": [
+      26.2163449,
+      50.5407172
+    ],
+    "display_name": "Jid Hafs, Bahrain",
+    "origin": "legacy_representative",
+    "source_image_id": "35954677_c4bc439d83_25_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\35954677_c4bc439d83_25_63163416@N00.jpg",
+    "source_image_gps": [
+      26.210278,
+      50.579767
+    ],
+    "source_image_distance_km": 3.953556130274699
+  },
+  {
+    "location_id": "loc_0062",
+    "gps": [
+      47.4463585,
+      12.3911473
+    ],
+    "display_name": "Kitzbühel, Austria",
+    "origin": "legacy_representative",
+    "source_image_id": "497978640_a7130ed235_201_8255645@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\497978640_a7130ed235_201_8255645@N03.jpg",
+    "source_image_gps": [
+      47.451076,
+      12.386913
+    ],
+    "source_image_distance_km": 0.6136320184746047
+  },
+  {
+    "location_id": "loc_0063",
+    "gps": [
+      35.6727747,
+      139.8169621
+    ],
+    "display_name": "Koto, Japan",
+    "origin": "legacy_representative",
+    "source_image_id": "675928519_1f97d85c9f_1211_8159033@N04.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\675928519_1f97d85c9f_1211_8159033@N04.jpg",
+    "source_image_gps": [
+      35.630651,
+      139.785146
+    ],
+    "source_image_distance_km": 5.495754544691103
+  },
+  {
+    "location_id": "loc_0064",
+    "gps": [
+      3.1516964,
+      101.6942371
+    ],
+    "display_name": "Kuala Lumpur, Malaysia",
+    "origin": "legacy_representative",
+    "source_image_id": "227971154_bee07fe5ca_63_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\227971154_bee07fe5ca_63_18684820@N00.jpg",
+    "source_image_gps": [
+      3.162455,
+      101.686706
+    ],
+    "source_image_distance_km": 1.4595489947665
+  },
+  {
+    "location_id": "loc_0065",
+    "gps": [
+      50.178595,
+      30.4924884
+    ],
+    "display_name": "Kyiv Oblast, Ukraine",
+    "origin": "legacy_representative",
+    "source_image_id": "959354055_bc102ce3fe_1372_97522422@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\959354055_bc102ce3fe_1372_97522422@N00.jpg",
+    "source_image_gps": [
+      51.276736,
+      30.23652
+    ],
+    "source_image_distance_km": 123.42951828675456
+  },
+  {
+    "location_id": "loc_0066",
+    "gps": [
+      35.0115754,
+      135.7681441
+    ],
+    "display_name": "Kyoto, Japan",
+    "origin": "legacy_representative",
+    "source_image_id": "241921396_742fe1f0fd_90_82981539@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\241921396_742fe1f0fd_90_82981539@N00.jpg",
+    "source_image_gps": [
+      35.012283,
+      135.749473
+    ],
+    "source_image_distance_km": 1.7022388635533392
+  },
+  {
+    "location_id": "loc_0067",
+    "gps": [
+      45.5685467,
+      6.6946573
+    ],
+    "display_name": "La Plagne-Tarentaise, France",
+    "origin": "legacy_representative",
+    "source_image_id": "819657413_fdcd20c2fe_1304_7885919@N07.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\819657413_fdcd20c2fe_1304_7885919@N07.jpg",
+    "source_image_gps": [
+      45.495157,
+      6.675138
+    ],
+    "source_image_distance_km": 8.300992113504412
+  },
+  {
+    "location_id": "loc_0068",
+    "gps": [
+      34.1642029,
+      77.5848133
+    ],
+    "display_name": "Leh, India",
+    "origin": "legacy_representative",
+    "source_image_id": "227569033_4e625d93c3_74_48637819@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\227569033_4e625d93c3_74_48637819@N00.jpg",
+    "source_image_gps": [
+      34.147612,
+      77.571716
+    ],
+    "source_image_distance_km": 2.2035799239431633
+  },
+  {
+    "location_id": "loc_0069",
+    "gps": [
+      37.3790629,
+      -122.116578
+    ],
+    "display_name": "Los Altos, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "136130181_62907d33f2_50_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\136130181_62907d33f2_50_18684820@N00.jpg",
+    "source_image_gps": [
+      37.377898,
+      -122.117757
+    ],
+    "source_image_distance_km": 0.16622593254031212
+  },
+  {
+    "location_id": "loc_0070",
+    "gps": [
+      36.8522547,
+      28.2742661
+    ],
+    "display_name": "Marmaris, Turkey",
+    "origin": "legacy_representative",
+    "source_image_id": "217726612_48fdd833cd_57_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\217726612_48fdd833cd_57_63163416@N00.jpg",
+    "source_image_gps": [
+      36.85387,
+      28.265504
+    ],
+    "source_image_distance_km": 0.8000354215099038
+  },
+  {
+    "location_id": "loc_0071",
+    "gps": [
+      40.7042378,
+      17.3399908
+    ],
+    "display_name": "Martina Franca, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "1319266947_876ba5b28e_1380_79039156@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1319266947_876ba5b28e_1380_79039156@N00.jpg",
+    "source_image_gps": [
+      40.706148,
+      17.33591
+    ],
+    "source_image_distance_km": 0.40428090956112184
+  },
+  {
+    "location_id": "loc_0072",
+    "gps": [
+      23.6585116,
+      -102.0077097
+    ],
+    "display_name": "Mexico",
+    "origin": "legacy_representative",
+    "source_image_id": "468278910_539810ce41_193_64825499@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\468278910_539810ce41_193_64825499@N00.jpg",
+    "source_image_gps": [
+      20.481959,
+      -86.975508
+    ],
+    "source_image_distance_km": 1587.8796714222794
+  },
+  {
+    "location_id": "loc_0073",
+    "gps": [
+      25.6364246,
+      -80.4989467
+    ],
+    "display_name": "Miami-Dade County, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "312579751_048cb85e3c_108_43935788@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\312579751_048cb85e3c_108_43935788@N00.jpg",
+    "source_image_gps": [
+      25.611035,
+      -80.39679
+    ],
+    "source_image_distance_km": 10.624134504192874
+  },
+  {
+    "location_id": "loc_0074",
+    "gps": [
+      44.9772995,
+      -93.2654692
+    ],
+    "display_name": "Minneapolis, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "264072697_0bb27f33c4_95_90833046@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\264072697_0bb27f33c4_95_90833046@N00.jpg",
+    "source_image_gps": [
+      44.968039,
+      -93.232448
+    ],
+    "source_image_distance_km": 2.7942398011185294
+  },
+  {
+    "location_id": "loc_0075",
+    "gps": [
+      45.5749966,
+      2.8094117
+    ],
+    "display_name": "Mont Dore, France",
+    "origin": "legacy_representative",
+    "source_image_id": "415005347_2f1a541aef_183_7132415@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\415005347_2f1a541aef_183_7132415@N03.jpg",
+    "source_image_gps": [
+      -22.437686,
+      166.788253
+    ],
+    "source_image_distance_km": 17061.325764890986
+  },
+  {
+    "location_id": "loc_0076",
+    "gps": [
+      28.3347722,
+      -10.3713379
+    ],
+    "display_name": "Morocco",
+    "origin": "legacy_representative",
+    "source_image_id": "172547950_fa21b898b5_58_40279823@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\172547950_fa21b898b5_58_40279823@N00.jpg",
+    "source_image_gps": [
+      31.509007,
+      -9.770665
+    ],
+    "source_image_distance_km": 357.6720857794377
+  },
+  {
+    "location_id": "loc_0077",
+    "gps": [
+      -23.5769014,
+      -65.393396
+    ],
+    "display_name": "Municipio de Tilcara, Argentina",
+    "origin": "legacy_representative",
+    "source_image_id": "34489106_b6bb027a4c_23_49503208420@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\34489106_b6bb027a4c_23_49503208420@N01.jpg",
+    "source_image_gps": [
+      -23.546363,
+      -65.398178
+    ],
+    "source_image_distance_km": 3.4305165518125302
+  },
+  {
+    "location_id": "loc_0078",
+    "gps": [
+      28.6138954,
+      77.2090057
+    ],
+    "display_name": "New Delhi, India",
+    "origin": "legacy_representative",
+    "source_image_id": "311344213_4b003f4ab1_114_63163416@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\311344213_4b003f4ab1_114_63163416@N00.jpg",
+    "source_image_gps": [
+      28.597936,
+      77.19552
+    ],
+    "source_image_distance_km": 2.2096123384939808
+  },
+  {
+    "location_id": "loc_0079",
+    "gps": [
+      41.5119761,
+      -87.9656098
+    ],
+    "display_name": "New Lenox, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "476241859_f1bc705fe0_191_41894169878@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\476241859_f1bc705fe0_191_41894169878@N01.jpg",
+    "source_image_gps": [
+      41.512369,
+      -87.966156
+    ],
+    "source_image_distance_km": 0.06306366426398458
+  },
+  {
+    "location_id": "loc_0080",
+    "gps": [
+      40.7127281,
+      -74.0060152
+    ],
+    "display_name": "New York, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "103726410_49bcd2e470_33_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\103726410_49bcd2e470_33_73293249@N00.jpg",
+    "source_image_gps": [
+      40.711492,
+      -74.01206
+    ],
+    "source_image_distance_km": 0.5277027206242129
+  },
+  {
+    "location_id": "loc_0081",
+    "gps": [
+      36.9775016,
+      -76.42977
+    ],
+    "display_name": "Newport News, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "219687801_ab67a8f5ca_70_88483799@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\219687801_ab67a8f5ca_70_88483799@N00.jpg",
+    "source_image_gps": [
+      37.15156,
+      -76.582088
+    ],
+    "source_image_distance_km": 23.60609703615462
+  },
+  {
+    "location_id": "loc_0082",
+    "gps": [
+      34.9548784,
+      137.1728226
+    ],
+    "display_name": "Okazaki, Japan",
+    "origin": "legacy_representative",
+    "source_image_id": "261517384_292417efcc_117_60558526@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\261517384_292417efcc_117_60558526@N00.jpg",
+    "source_image_gps": [
+      34.954337,
+      137.162418
+    ],
+    "source_image_distance_km": 0.9501432380782999
+  },
+  {
+    "location_id": "loc_0083",
+    "gps": [
+      41.2587459,
+      -95.9383758
+    ],
+    "display_name": "Omaha, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "247114082_803e9a566f_98_41894169878@N01.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\247114082_803e9a566f_98_41894169878@N01.jpg",
+    "source_image_gps": [
+      41.292177,
+      -96.100684
+    ],
+    "source_image_distance_km": 14.063977690277683
+  },
+  {
+    "location_id": "loc_0084",
+    "gps": [
+      34.3663773,
+      -89.5187664
+    ],
+    "display_name": "Oxford, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1353805528_ef062711aa_1115_15376845@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1353805528_ef062711aa_1115_15376845@N00.jpg",
+    "source_image_gps": [
+      41.482605,
+      -73.137016
+    ],
+    "source_image_distance_km": 1636.4478127965508
+  },
+  {
+    "location_id": "loc_0085",
+    "gps": [
+      17.453161,
+      -91.8121241
+    ],
+    "display_name": "Palenque, Mexico",
+    "origin": "legacy_representative",
+    "source_image_id": "447991928_895301f964_251_55126705@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\447991928_895301f964_251_55126705@N00.jpg",
+    "source_image_gps": [
+      17.481426,
+      -91.994533
+    ],
+    "source_image_distance_km": 19.601278672001545
+  },
+  {
+    "location_id": "loc_0086",
+    "gps": [
+      27.9946969,
+      -80.6366144
+    ],
+    "display_name": "Palm Bay, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "451534383_24746ed49b_237_7571568@N05.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\451534383_24746ed49b_237_7571568@N05.jpg",
+    "source_image_gps": [
+      28.032026,
+      -80.687042
+    ],
+    "source_image_distance_km": 6.460261653308464
+  },
+  {
+    "location_id": "loc_0087",
+    "gps": [
+      48.8588897,
+      2.320041
+    ],
+    "display_name": "Paris, France",
+    "origin": "legacy_representative",
+    "source_image_id": "1397742163_1a6b87eb5a_1164_7885919@N07.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1397742163_1a6b87eb5a_1164_7885919@N07.jpg",
+    "source_image_gps": [
+      48.862195,
+      2.317262
+    ],
+    "source_image_distance_km": 0.42001141751504906
+  },
+  {
+    "location_id": "loc_0088",
+    "gps": [
+      30.2768572,
+      35.4756005
+    ],
+    "display_name": "Petra Sub-District, Jordan",
+    "origin": "legacy_representative",
+    "source_image_id": "415509863_2bc4e21172_131_7132415@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\415509863_2bc4e21172_131_7132415@N03.jpg",
+    "source_image_gps": [
+      30.312727,
+      35.431251
+    ],
+    "source_image_distance_km": 5.834302745375817
+  },
+  {
+    "location_id": "loc_0089",
+    "gps": [
+      49.7477415,
+      13.3775249
+    ],
+    "display_name": "Pilsen, Czechia",
+    "origin": "legacy_representative",
+    "source_image_id": "231068772_1acbfb9b54_91_96155869@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\231068772_1acbfb9b54_91_96155869@N00.jpg",
+    "source_image_gps": [
+      49.750218,
+      13.373794
+    ],
+    "source_image_distance_km": 0.3842972043031176
+  },
+  {
+    "location_id": "loc_0090",
+    "gps": [
+      64.145981,
+      -21.9422367
+    ],
+    "display_name": "Reykjavik, Iceland",
+    "origin": "legacy_representative",
+    "source_image_id": "497783235_1abb3ea03a_194_8255645@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\497783235_1abb3ea03a_194_8255645@N03.jpg",
+    "source_image_gps": [
+      64.131581,
+      -21.913604
+    ],
+    "source_image_distance_km": 2.119553086050346
+  },
+  {
+    "location_id": "loc_0091",
+    "gps": [
+      15.7486448,
+      103.7013017
+    ],
+    "display_name": "Roi Et, Thailand",
+    "origin": "legacy_representative",
+    "source_image_id": "109040743_ad2fafd7e9_51_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\109040743_ad2fafd7e9_51_18684820@N00.jpg",
+    "source_image_gps": [
+      16.056371,
+      103.646392
+    ],
+    "source_image_distance_km": 34.717776921986186
+  },
+  {
+    "location_id": "loc_0092",
+    "gps": [
+      41.8933203,
+      12.4829321
+    ],
+    "display_name": "Rome, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "217552984_53e8b16fed_71_84498284@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\217552984_53e8b16fed_71_84498284@N00.jpg",
+    "source_image_gps": [
+      41.888237,
+      12.484288
+    ],
+    "source_image_distance_km": 0.5762723814974102
+  },
+  {
+    "location_id": "loc_0093",
+    "gps": [
+      47.3724977,
+      12.5936777
+    ],
+    "display_name": "Saalbach-Hinterglemm, Austria",
+    "origin": "legacy_representative",
+    "source_image_id": "499393661_a7da0fd73e_206_8255645@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\499393661_a7da0fd73e_206_8255645@N03.jpg",
+    "source_image_gps": [
+      47.393236,
+      12.638053
+    ],
+    "source_image_distance_km": 4.059543266762106
+  },
+  {
+    "location_id": "loc_0094",
+    "gps": [
+      48.9312511,
+      2.0912611
+    ],
+    "display_name": "Saint-Germain-en-Laye, France",
+    "origin": "legacy_representative",
+    "source_image_id": "746791136_8007013877_1266_7885919@N07.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\746791136_8007013877_1266_7885919@N07.jpg",
+    "source_image_gps": [
+      48.900809,
+      2.097916
+    ],
+    "source_image_distance_km": 3.4197597131727675
+  },
+  {
+    "location_id": "loc_0095",
+    "gps": [
+      48.911729,
+      2.334267
+    ],
+    "display_name": "Saint-Ouen-sur-Seine, France",
+    "origin": "legacy_representative",
+    "source_image_id": "69997478_868eb06f34_12_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\69997478_868eb06f34_12_18684820@N00.jpg",
+    "source_image_gps": [
+      48.912572,
+      2.334594
+    ],
+    "source_image_distance_km": 0.09673543667978352
+  },
+  {
+    "location_id": "loc_0096",
+    "gps": [
+      32.7174202,
+      -117.162772
+    ],
+    "display_name": "San Diego, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "191259820_05864d024a_56_91062007@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\191259820_05864d024a_56_91062007@N00.jpg",
+    "source_image_gps": [
+      32.849271,
+      -117.275598
+    ],
+    "source_image_distance_km": 18.06094361195484
+  },
+  {
+    "location_id": "loc_0097",
+    "gps": [
+      37.7879363,
+      -122.4075201
+    ],
+    "display_name": "San Francisco, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "266501144_9cf5ecfa8a_106_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\266501144_9cf5ecfa8a_106_18684820@N00.jpg",
+    "source_image_gps": [
+      37.77891,
+      -122.393156
+    ],
+    "source_image_distance_km": 1.612715016442266
+  },
+  {
+    "location_id": "loc_0098",
+    "gps": [
+      37.3361663,
+      -121.890591
+    ],
+    "display_name": "San Jose, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "334797817_910e96579f_137_65367662@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\334797817_910e96579f_137_65367662@N00.jpg",
+    "source_image_gps": [
+      37.300163,
+      -121.77647
+    ],
+    "source_image_distance_km": 10.856921885578139
+  },
+  {
+    "location_id": "loc_0099",
+    "gps": [
+      56.7861112,
+      -4.1140518
+    ],
+    "display_name": "Scotland, United Kingdom",
+    "origin": "legacy_representative",
+    "source_image_id": "331988145_2303e98396_151_77235581@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\331988145_2303e98396_151_77235581@N00.jpg",
+    "source_image_gps": [
+      58.189098,
+      -6.376533
+    ],
+    "source_image_distance_km": 206.4269195371807
+  },
+  {
+    "location_id": "loc_0100",
+    "gps": [
+      47.6038321,
+      -122.330062
+    ],
+    "display_name": "Seattle, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "561996222_774334f886_1323_7132415@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\561996222_774334f886_1323_7132415@N03.jpg",
+    "source_image_gps": [
+      47.649879,
+      -122.349951
+    ],
+    "source_image_distance_km": 5.332712769957034
+  },
+  {
+    "location_id": "loc_0101",
+    "gps": [
+      37.5666791,
+      126.9782914
+    ],
+    "display_name": "Seoul, South Korea",
+    "origin": "legacy_representative",
+    "source_image_id": "237534811_baaa86ac76_89_82981539@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\237534811_baaa86ac76_89_82981539@N00.jpg",
+    "source_image_gps": [
+      37.567031,
+      126.980667
+    ],
+    "source_image_distance_km": 0.21300513909270521
+  },
+  {
+    "location_id": "loc_0102",
+    "gps": [
+      50.6152381,
+      5.5089437
+    ],
+    "display_name": "Seraing, Belgium",
+    "origin": "legacy_representative",
+    "source_image_id": "276477189_7baf796f9d_83_12814307@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\276477189_7baf796f9d_83_12814307@N00.jpg",
+    "source_image_gps": [
+      50.609783,
+      5.527088
+    ],
+    "source_image_distance_km": 1.416690230842561
+  },
+  {
+    "location_id": "loc_0103",
+    "gps": [
+      37.3886303,
+      -5.9953403
+    ],
+    "display_name": "Seville, Spain",
+    "origin": "legacy_representative",
+    "source_image_id": "486597679_e1a557718f_198_51162504@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\486597679_e1a557718f_198_51162504@N00.jpg",
+    "source_image_gps": [
+      37.389024,
+      -5.994071
+    ],
+    "source_image_distance_km": 0.12038223553930326
+  },
+  {
+    "location_id": "loc_0104",
+    "gps": [
+      31.2312707,
+      121.4700152
+    ],
+    "display_name": "Shanghai, China",
+    "origin": "legacy_representative",
+    "source_image_id": "487157243_e18d20f05c_211_8159033@N04.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\487157243_e18d20f05c_211_8159033@N04.jpg",
+    "source_image_gps": [
+      31.235701,
+      121.46862
+    ],
+    "source_image_distance_km": 0.5101746740583772
+  },
+  {
+    "location_id": "loc_0105",
+    "gps": [
+      45.7973912,
+      24.1519202
+    ],
+    "display_name": "Sibiu, Romania",
+    "origin": "legacy_representative",
+    "source_image_id": "148132071_d34756b6a1_52_96155869@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\148132071_d34756b6a1_52_96155869@N00.jpg",
+    "source_image_gps": [
+      45.793262,
+      24.150695
+    ],
+    "source_image_distance_km": 0.46886848586462654
+  },
+  {
+    "location_id": "loc_0106",
+    "gps": [
+      43.1672059,
+      11.467561
+    ],
+    "display_name": "Siena, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "1055535547_d8ebd9b0ff_1005_52057668@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1055535547_d8ebd9b0ff_1005_52057668@N00.jpg",
+    "source_image_gps": [
+      43.345154,
+      11.293945
+    ],
+    "source_image_distance_km": 24.27351488107229
+  },
+  {
+    "location_id": "loc_0107",
+    "gps": [
+      1.2899175,
+      103.8519072
+    ],
+    "display_name": "Singapore, Singapore",
+    "origin": "legacy_representative",
+    "source_image_id": "379001279_fa81cf9ee0_155_87409164@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\379001279_fa81cf9ee0_155_87409164@N00.jpg",
+    "source_image_gps": [
+      1.318414,
+      103.842687
+    ],
+    "source_image_distance_km": 3.3303178670283673
+  },
+  {
+    "location_id": "loc_0108",
+    "gps": [
+      46.1199444,
+      14.8153333
+    ],
+    "display_name": "Slovenia",
+    "origin": "legacy_representative",
+    "source_image_id": "754780171_13ffd51dec_1229_78247883@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\754780171_13ffd51dec_1229_78247883@N00.jpg",
+    "source_image_gps": [
+      46.373701,
+      14.145069
+    ],
+    "source_image_distance_km": 58.75929021356185
+  },
+  {
+    "location_id": "loc_0109",
+    "gps": [
+      53.2732604,
+      -6.4070767
+    ],
+    "display_name": "South Dublin, Ireland",
+    "origin": "legacy_representative",
+    "source_image_id": "392426226_fde8ad65f3_166_32377115@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\392426226_fde8ad65f3_166_32377115@N00.jpg",
+    "source_image_gps": [
+      53.306339,
+      -6.441485
+    ],
+    "source_image_distance_km": 4.331243761327809
+  },
+  {
+    "location_id": "loc_0110",
+    "gps": [
+      50.4920654,
+      5.8627569
+    ],
+    "display_name": "Spa, Belgium",
+    "origin": "legacy_representative",
+    "source_image_id": "203382931_becf34eb9c_73_40829484@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\203382931_becf34eb9c_73_40829484@N00.jpg",
+    "source_image_gps": [
+      50.484599,
+      5.890045
+    ],
+    "source_image_distance_km": 2.101478623246598
+  },
+  {
+    "location_id": "loc_0111",
+    "gps": [
+      46.1002058,
+      19.6653273
+    ],
+    "display_name": "Subotica, Serbia",
+    "origin": "legacy_representative",
+    "source_image_id": "280870957_b4e009f8da_102_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\280870957_b4e009f8da_102_36093984@N00.jpg",
+    "source_image_gps": [
+      46.101328,
+      19.670333
+    ],
+    "source_image_distance_km": 0.4056187861731324
+  },
+  {
+    "location_id": "loc_0112",
+    "gps": [
+      36.9096897,
+      -77.2741121
+    ],
+    "display_name": "Sussex County, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "43779838_1ef2e1f024_30_88483799@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\43779838_1ef2e1f024_30_88483799@N00.jpg",
+    "source_image_gps": [
+      38.5605,
+      -75.0571
+    ],
+    "source_image_distance_km": 267.7598787612629
+  },
+  {
+    "location_id": "loc_0113",
+    "gps": [
+      47.1910169,
+      18.410811
+    ],
+    "display_name": "Székesfehérvár, Hungary",
+    "origin": "legacy_representative",
+    "source_image_id": "307411664_69c7675ea8_116_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\307411664_69c7675ea8_116_36093984@N00.jpg",
+    "source_image_gps": [
+      47.190879,
+      18.409309
+    ],
+    "source_image_distance_km": 0.11452724251382132
+  },
+  {
+    "location_id": "loc_0114",
+    "gps": [
+      47.5183601,
+      15.2197291
+    ],
+    "display_name": "Thörl, Austria",
+    "origin": "legacy_representative",
+    "source_image_id": "380730771_e8d0feea19_167_75452460@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\380730771_e8d0feea19_167_75452460@N00.jpg",
+    "source_image_gps": [
+      47.615074,
+      15.179328
+    ],
+    "source_image_distance_km": 11.173114400681873
+  },
+  {
+    "location_id": "loc_0115",
+    "gps": [
+      20.7412144,
+      -88.4437373
+    ],
+    "display_name": "Tinum, Mexico",
+    "origin": "legacy_representative",
+    "source_image_id": "453636890_c425e657ab_239_55126705@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\453636890_c425e657ab_239_55126705@N00.jpg",
+    "source_image_gps": [
+      20.681453,
+      -88.569545
+    ],
+    "source_image_distance_km": 14.675776142487653
+  },
+  {
+    "location_id": "loc_0116",
+    "gps": [
+      43.6534817,
+      -79.3839347
+    ],
+    "display_name": "Toronto, Canada",
+    "origin": "legacy_representative",
+    "source_image_id": "103558896_55f8059bc9_35_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\103558896_55f8059bc9_35_73293249@N00.jpg",
+    "source_image_gps": [
+      43.642423,
+      -79.387153
+    ],
+    "source_image_distance_km": 1.2566399070897152
+  },
+  {
+    "location_id": "loc_0117",
+    "gps": [
+      41.7905458,
+      -73.9363166
+    ],
+    "display_name": "Town of Hyde Park, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "520721897_11b0c68892_243_70323761@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\520721897_11b0c68892_243_70323761@N00.jpg",
+    "source_image_gps": [
+      41.767238,
+      -73.935332
+    ],
+    "source_image_distance_km": 2.5929947500300994
+  },
+  {
+    "location_id": "loc_0118",
+    "gps": [
+      20.429647,
+      -87.6529306
+    ],
+    "display_name": "Tulum, Mexico",
+    "origin": "legacy_representative",
+    "source_image_id": "446721345_98e39554dc_201_55126705@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\446721345_98e39554dc_201_55126705@N00.jpg",
+    "source_image_gps": [
+      20.215247,
+      -87.430572
+    ],
+    "source_image_distance_km": 33.255798428536934
+  },
+  {
+    "location_id": "loc_0119",
+    "gps": [
+      -8.5170195,
+      115.2550507
+    ],
+    "display_name": "Ubud District, Indonesia",
+    "origin": "legacy_representative",
+    "source_image_id": "515336129_772a6aeee1_203_77392231@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\515336129_772a6aeee1_203_77392231@N00.jpg",
+    "source_image_gps": [
+      -8.522286,
+      115.264606
+    ],
+    "source_image_distance_km": 1.202941250315569
+  },
+  {
+    "location_id": "loc_0120",
+    "gps": [
+      47.9184676,
+      106.9177016
+    ],
+    "display_name": "Ulaanbaatar, Mongolia",
+    "origin": "legacy_representative",
+    "source_image_id": "159969431_2246ec6548_54_14542551@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\159969431_2246ec6548_54_14542551@N00.jpg",
+    "source_image_gps": [
+      47.91939,
+      106.917057
+    ],
+    "source_image_distance_km": 0.11325763426477009
+  },
+  {
+    "location_id": "loc_0121",
+    "gps": [
+      60.0757598,
+      6.9349823
+    ],
+    "display_name": "Ullensvang, Norway",
+    "origin": "legacy_representative",
+    "source_image_id": "216548983_a3eddb2676_92_90833046@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\216548983_a3eddb2676_92_90833046@N00.jpg",
+    "source_image_gps": [
+      60.377302,
+      6.720371
+    ],
+    "source_image_distance_km": 35.562318045824625
+  },
+  {
+    "location_id": "loc_0122",
+    "gps": [
+      63.4174311,
+      -157.671865
+    ],
+    "display_name": "Unorganized Borough, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "569280183_8e650bd68d_1164_48264126@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\569280183_8e650bd68d_1164_48264126@N00.jpg",
+    "source_image_gps": [
+      59.041525,
+      -137.048435
+    ],
+    "source_image_distance_km": 1199.3478896097529
+  },
+  {
+    "location_id": "loc_0123",
+    "gps": [
+      46.0099005,
+      7.3064757
+    ],
+    "display_name": "Val de Bagnes, Switzerland",
+    "origin": "legacy_representative",
+    "source_image_id": "103457638_224c119b11_30_73293249@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\103457638_224c119b11_30_73293249@N00.jpg",
+    "source_image_gps": [
+      45.999982,
+      7.298584
+    ],
+    "source_image_distance_km": 1.2601088074197775
+  },
+  {
+    "location_id": "loc_0124",
+    "gps": [
+      38.1040864,
+      -122.2566367
+    ],
+    "display_name": "Vallejo, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "337534295_8a12d1be27_145_65367662@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\337534295_8a12d1be27_145_65367662@N00.jpg",
+    "source_image_gps": [
+      38.13896,
+      -122.23405
+    ],
+    "source_image_distance_km": 4.352122164123829
+  },
+  {
+    "location_id": "loc_0125",
+    "gps": [
+      45.4046171,
+      12.3105232
+    ],
+    "display_name": "Venice, Italy",
+    "origin": "legacy_representative",
+    "source_image_id": "847733166_0573338bfb_1321_89904893@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\847733166_0573338bfb_1321_89904893@N00.jpg",
+    "source_image_gps": [
+      45.429197,
+      12.327432
+    ],
+    "source_image_distance_km": 3.0351223604771804
+  },
+  {
+    "location_id": "loc_0126",
+    "gps": [
+      37.8639924,
+      -94.3800151
+    ],
+    "display_name": "Vernon, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1297522299_1d487977b3_1008_85417391@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1297522299_1d487977b3_1008_85417391@N00.jpg",
+    "source_image_gps": [
+      41.823005,
+      -72.443321
+    ],
+    "source_image_distance_km": 1918.160606489756
+  },
+  {
+    "location_id": "loc_0127",
+    "gps": [
+      48.8035403,
+      2.1266886
+    ],
+    "display_name": "Versailles, France",
+    "origin": "legacy_representative",
+    "source_image_id": "719864111_79743ec39e_1210_7132415@N03.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\719864111_79743ec39e_1210_7132415@N03.jpg",
+    "source_image_gps": [
+      48.809124,
+      2.110576
+    ],
+    "source_image_distance_km": 1.3333624488422318
+  },
+  {
+    "location_id": "loc_0128",
+    "gps": [
+      48.2083537,
+      16.3725042
+    ],
+    "display_name": "Vienna, Austria",
+    "origin": "legacy_representative",
+    "source_image_id": "267752659_e415cbfd32_81_81421684@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\267752659_e415cbfd32_81_81421684@N00.jpg",
+    "source_image_gps": [
+      48.242167,
+      16.42559
+    ],
+    "source_image_distance_km": 5.4407054538774355
+  },
+  {
+    "location_id": "loc_0129",
+    "gps": [
+      5.6619877,
+      -73.5283801
+    ],
+    "display_name": "Villa de Leyva, Colombia",
+    "origin": "legacy_representative",
+    "source_image_id": "766351079_af0294281f_1240_16836474@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\766351079_af0294281f_1240_16836474@N00.jpg",
+    "source_image_gps": [
+      5.63435,
+      -73.569173
+    ],
+    "source_image_distance_km": 5.460774068148606
+  },
+  {
+    "location_id": "loc_0130",
+    "gps": [
+      43.1150678,
+      131.8855768
+    ],
+    "display_name": "Vladivostok, Russia",
+    "origin": "legacy_representative",
+    "source_image_id": "1077208489_d307c44d40_1355_93455345@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1077208489_d307c44d40_1355_93455345@N00.jpg",
+    "source_image_gps": [
+      43.137069,
+      131.929321
+    ],
+    "source_image_distance_km": 4.311397252488619
+  },
+  {
+    "location_id": "loc_0131",
+    "gps": [
+      38.8950982,
+      -77.0363849
+    ],
+    "display_name": "Washington, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "389869342_8c120b15eb_185_62126383@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\389869342_8c120b15eb_185_62126383@N00.jpg",
+    "source_image_gps": [
+      38.930103,
+      -77.050552
+    ],
+    "source_image_distance_km": 4.0807983334121625
+  },
+  {
+    "location_id": "loc_0132",
+    "gps": [
+      43.0622536,
+      -88.3123889
+    ],
+    "display_name": "Waukesha, United States",
+    "origin": "legacy_representative",
+    "source_image_id": "1300383440_e445726635_1185_50435419@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\1300383440_e445726635_1185_50435419@N00.jpg",
+    "source_image_gps": [
+      43.036713,
+      -88.241887
+    ],
+    "source_image_distance_km": 6.394105879503151
+  },
+  {
+    "location_id": "loc_0133",
+    "gps": [
+      52.11725,
+      16.1126622
+    ],
+    "display_name": "Wolsztyn, Poland",
+    "origin": "legacy_representative",
+    "source_image_id": "479751616_1402e5dee7_224_15632944@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\479751616_1402e5dee7_224_15632944@N00.jpg",
+    "source_image_gps": [
+      52.108771,
+      16.111192
+    ],
+    "source_image_distance_km": 0.9481517437931385
+  },
+  {
+    "location_id": "loc_0134",
+    "gps": [
+      51.1263106,
+      16.9781963
+    ],
+    "display_name": "Wrocław, Poland",
+    "origin": "legacy_representative",
+    "source_image_id": "876438778_7c0cef320a_1036_15632944@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\876438778_7c0cef320a_1036_15632944@N00.jpg",
+    "source_image_gps": [
+      51.107024,
+      16.959285
+    ],
+    "source_image_distance_km": 2.518267012770197
+  },
+  {
+    "location_id": "loc_0135",
+    "gps": [
+      39.9108672,
+      116.3599221
+    ],
+    "display_name": "Xicheng District, China",
+    "origin": "legacy_representative",
+    "source_image_id": "254719194_273ce9fc3d_97_79267922@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\254719194_273ce9fc3d_97_79267922@N00.jpg",
+    "source_image_gps": [
+      39.94133,
+      116.383666
+    ],
+    "source_image_distance_km": 3.9462977103928902
+  },
+  {
+    "location_id": "loc_0136",
+    "gps": [
+      5.0234748,
+      -74.0039818
+    ],
+    "display_name": "Zipaquirá, Colombia",
+    "origin": "legacy_representative",
+    "source_image_id": "397259728_b03b741e94_125_16836474@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\397259728_b03b741e94_125_16836474@N00.jpg",
+    "source_image_gps": [
+      5.0181,
+      -73.991546
+    ],
+    "source_image_distance_km": 1.501556048036731
+  },
+  {
+    "location_id": "loc_0137",
+    "gps": [
+      38.6781315,
+      34.8413926
+    ],
+    "display_name": "Çavuşin Köyü, Turkey",
+    "origin": "legacy_representative",
+    "source_image_id": "199528247_66da61f266_70_85971448@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\199528247_66da61f266_70_85971448@N00.jpg",
+    "source_image_gps": [
+      38.671304,
+      34.839363
+    ],
+    "source_image_distance_km": 0.7793603479045381
+  },
+  {
+    "location_id": "loc_0138",
+    "gps": [
+      40.735364,
+      -73.990779
+    ],
+    "display_name": "New York, United States",
+    "origin": "added_photo_gps",
+    "source_image_id": "158307292_d73d7226ef_73_70323761@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\158307292_d73d7226ef_73_70323761@N00.jpg",
+    "source_image_gps": [
+      40.735364,
+      -73.990779
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0139",
+    "gps": [
+      40.698096,
+      -73.997163
+    ],
+    "display_name": "New York, United States",
+    "origin": "added_photo_gps",
+    "source_image_id": "181848051_3f34be1b5d_68_70323761@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\181848051_3f34be1b5d_68_70323761@N00.jpg",
+    "source_image_gps": [
+      40.698096,
+      -73.997163
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0140",
+    "gps": [
+      48.874341,
+      2.293943
+    ],
+    "display_name": "Paris, France",
+    "origin": "added_photo_gps",
+    "source_image_id": "45242953_221e7fcc35_33_98908999@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\45242953_221e7fcc35_33_98908999@N00.jpg",
+    "source_image_gps": [
+      48.874341,
+      2.293943
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0141",
+    "gps": [
+      37.781298,
+      -122.424774
+    ],
+    "display_name": "San Francisco, United States",
+    "origin": "added_photo_gps",
+    "source_image_id": "149075440_b0db725148_53_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\149075440_b0db725148_53_18684820@N00.jpg",
+    "source_image_gps": [
+      37.781298,
+      -122.424774
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0142",
+    "gps": [
+      -34.609758,
+      -58.411216
+    ],
+    "display_name": "Buenos Aires, Argentina",
+    "origin": "added_photo_gps",
+    "source_image_id": "482474082_48e542db42_184_50435419@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\482474082_48e542db42_184_50435419@N00.jpg",
+    "source_image_gps": [
+      -34.609758,
+      -58.411216
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0143",
+    "gps": [
+      50.484599,
+      5.890045
+    ],
+    "display_name": "Spa, Belgium",
+    "origin": "added_photo_gps",
+    "source_image_id": "203420486_c21ed696cc_65_40829484@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\203420486_c21ed696cc_65_40829484@N00.jpg",
+    "source_image_gps": [
+      50.484599,
+      5.890045
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0144",
+    "gps": [
+      51.508168,
+      -0.076035
+    ],
+    "display_name": "Greater London, United Kingdom",
+    "origin": "added_photo_gps",
+    "source_image_id": "104419192_8551684362_41_64825499@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\104419192_8551684362_41_64825499@N00.jpg",
+    "source_image_gps": [
+      51.508168,
+      -0.076035
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0145",
+    "gps": [
+      45.439658,
+      12.325973
+    ],
+    "display_name": "Venice, Italy",
+    "origin": "added_photo_gps",
+    "source_image_id": "285479812_4961ee8b04_112_55085284@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\285479812_4961ee8b04_112_55085284@N00.jpg",
+    "source_image_gps": [
+      45.439658,
+      12.325973
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0146",
+    "gps": [
+      13.735383,
+      100.500183
+    ],
+    "display_name": "Bangkok, Thailand",
+    "origin": "added_photo_gps",
+    "source_image_id": "120317522_749fbcec2e_34_18684820@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\120317522_749fbcec2e_34_18684820@N00.jpg",
+    "source_image_gps": [
+      13.735383,
+      100.500183
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0147",
+    "gps": [
+      41.401149,
+      2.163276
+    ],
+    "display_name": "Barcelona, Spain",
+    "origin": "added_photo_gps",
+    "source_image_id": "427116407_e64c8f1e4c_173_84752760@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\427116407_e64c8f1e4c_173_84752760@N00.jpg",
+    "source_image_gps": [
+      41.401149,
+      2.163276
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0148",
+    "gps": [
+      41.994137,
+      -87.812004
+    ],
+    "display_name": "Chicago, United States",
+    "origin": "added_photo_gps",
+    "source_image_id": "234270041_a4787189dd_82_50994135@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\234270041_a4787189dd_82_50994135@N00.jpg",
+    "source_image_gps": [
+      41.994137,
+      -87.812004
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0150",
+    "gps": [
+      39.993429,
+      116.262817
+    ],
+    "display_name": "Haidian District, China",
+    "origin": "added_photo_gps",
+    "source_image_id": "46462453_5cbc3a3aec_33_97522422@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\46462453_5cbc3a3aec_33_97522422@N00.jpg",
+    "source_image_gps": [
+      39.993429,
+      116.262817
+    ],
+    "source_image_distance_km": 0.0
+  },
+  {
+    "location_id": "loc_0151",
+    "gps": [
+      47.50433,
+      19.059133
+    ],
+    "display_name": "Budapest, Hungary",
+    "origin": "added_photo_gps",
+    "source_image_id": "285040218_3e6db163b9_108_36093984@N00.jpg",
+    "source_image_path": "C:\\Users\\phdwf\\OneDrive\\Desktop\\GeoBayes\\data\\sample_images\\285040218_3e6db163b9_108_36093984@N00.jpg",
+    "source_image_gps": [
+      47.50433,
+      19.059133
+    ],
+    "source_image_distance_km": 0.0
+  }
+]
