@@ -86,6 +86,7 @@ python check_setup.py        # 1. 体检：只读，不改任何东西。全是 
 - `pip install lpips==0.1.4 --no-deps --target experiments/image_utility/lpips_pilot/_deps`
 - 模型从本机 Hugging Face 缓存离线读取，清单见 `check_setup.py` 的输出。`facebook/sam3` 需要用自己的账号申请访问。
 - 现有结果在 RTX 5080（16 GB）上跑出。同一时间只跑一个 GPU 脚本。
+- 不通过 `.sh` 而是直接运行某个 Python 脚本时，先执行 `export PYTHONIOENCODING=utf-8`，否则打印特殊字符会报 `UnicodeEncodeError`。
 
 ## 6 数据
 
