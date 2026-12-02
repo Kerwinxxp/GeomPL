@@ -21,9 +21,8 @@ Current scale: 222 photos processed, 200 with sensitive regions (459 regions), 9
 | [experiments/attacker_first_20261011](experiments/attacker_first_20261011/README.md) | The main line, steps 1 to 3. Entry point `run_mainline.sh` |
 | [experiments/utility_tasks_20261019](experiments/utility_tasks_20261019/README.md) | Downstream-task utility of the releases |
 | [experiments/cue_composition_20261021](experiments/cue_composition_20261021/README.md) | How leakage composes over several cues |
-| [experiments/README.md](experiments/README.md) | Index of all 25 experiment folders with their status |
+| [experiments/README.md](experiments/README.md) | What each folder under `experiments/` is for |
 | `scripts/check_setup.py` | Read-only check of the environment, the data and how far each stage has run |
-| `paper/overleaf_20261013_revised/` | The manuscript |
 | `D:/GeoBayes_runs/<experiment>/` | Renders, scores and logs (not in the repository; set `GEOBAYES_RUNS` to move it) |
 
 ## Quick start
@@ -39,9 +38,9 @@ cd experiments/attacker_first_20261011
 
 The first command changes nothing. The other two rebuild the result tables and figures of the main line from the stored GeoCLIP scores, on the CPU.
 
-## Older material
+## What is in this repository
 
-`belief_elicit/`, `cue_extract/`, `experiments/pixel_laplace_pilot/` and the September documents under `docs/research/` describe the previous approach (GPT-4o cue descriptions, GeoRanker attacker, pixel-level Laplace noise). They are kept because the main line still uses their virtual environments and a few helpers. They do not describe the current method.
+Only the current main line: the three experiment folders above and the few shared modules and data files they import. `cue_extract/`, `belief_elicit/` and three small folders under `experiments/` keep their historical names; they now hold only those shared pieces and the locations of the two virtual environments. Earlier approaches and closed explorations are not part of this repository.
 
 ## Data rules
 

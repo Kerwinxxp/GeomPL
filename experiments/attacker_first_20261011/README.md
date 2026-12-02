@@ -70,21 +70,13 @@
 | `plot_walkthrough_a.py` | py | `fig_a_walk_1_cues` … `fig_a_walk_5_mpl`（一张照片走完整流程 + mPL 曲线） |
 | `viz.py` | py | `fig_partition_*.png`，`fig_star_hits.png`（只看分割） |
 
-## 不属于当前主线的文件
+## 辅助文件
 
-留作记录，结论都写在各自的 `ANALYSIS_*.md` 里。新人不需要运行它们。
-
-| 文件 | 是什么 | 为什么不用 |
-|---|---|---|
-| `protect_render.py`，`protect_score.py`，`protect_analyze.py`，`protect_model_read.py`，`plot_protect.py`，`plot_walkthrough.py`，`chain_protect.sh` | mechanism A 之前的保护机制 | 从攻击模型读出的 mPL 不随 ε 变化 |
-| `learned_attacker.py` | 对每个 ε 学一个信任系数的攻击者 | 违反"攻击模型只有一个且冻结" |
-| `fixed_attacker.py`，`check_fixed_by_decoy.py` | 训练一次后冻结的可学习攻击者 | 零结果：mPL 不随 ε 动 |
-| `check_floor.py`，`check_residual.py` | 事后检查：旧机制的 mPL 为什么是平的 | 已得出结论并导出了 mechanism A |
-| `analyze_vocab.py`，`probe_gap.py`，`VOCAB_REPORT.md` | 词表从 89 词补到 100 词的过程 | 词表已定 |
-| `plot_compare_corpus.py` | 全库与 loc200 在 10 张试点照片上的对比 | 已决定采用 loc200 |
-| `chain.sh`，`chain_extend.sh`，`chain_extend200.sh`，`chain_topup.sh`，`seg_extend.sh`，`run_loc200.sh`，`run_captions_loc200.sh` | 每批照片当时的运行脚本 | 由 `run_mainline.sh` 取代，保留作运行记录 |
-| `results_48/`，`results_100/`，`results_200/` | 每次扩充照片前的结果快照 | 备份，不要删 |
-| 带 `_v1` 的文件 | 第一版划分规则下的结果 | 被清理细碎边缘后的划分取代 |
+| 文件 | 作用 |
+|---|---|
+| `analyze_vocab.py` | 词表掩膜的工具函数，`partition.py` 导入 |
+| `protect_model_read.py` | mPL 读出的工具函数，`protect_a_analyze.py` 导入 |
+| `protect_a.sh` | `protect` 阶段调用的脚本（渲染 + 打分） |
 
 ## 关键设定（改动前请想清楚）
 
@@ -101,9 +93,11 @@
 
 | 路径 | 用到什么 |
 |---|---|
-| `../cue_scale_pilot_20261005/common.py` | 公共定义：候选集、距离、环境激活。几乎每个脚本都 `import common as C` |
-| `../mpl_eps_expmech/runtime.py` | 环境激活的实现 |
-| `../attacker_geoclip/adapter.py` | GeoCLIP 的离线推理封装 |
-| `../image_utility/lpips_pilot/_deps/` | lpips 包 |
+| `../cue_scale_pilot_20261005/common.py`，`analyze.py` | 公共定义：候选集、距离、环境激活、证据场。几乎每个脚本都 `import common as C` |
+| `../mpl_eps_expmech/runtime.py`，`render.py`，`descriptors.json` | 环境激活的实现；SD 1.5 重绘封装 |
+| `../attacker_geoclip/adapter.py`，`score.py` | GeoCLIP 的离线推理封装 |
+| `../../cue_extract/sam3_seg.py`，`imaging.py`，`results_sam3/` | SAM 3 调用封装；照片的画幅尺寸 |
+| `../../belief_elicit/plotstyle.py` | 画图样式 |
+| `../image_utility/lpips_pilot/_deps/`（不在 git 里） | lpips 包 |
 | `RUNS/../cue_scale_pilot_20261005/` | 前 48 张照片的名单和原图 |
 | `RUNS/../gps_control_pilot_20261004/emb.npz` | 公开照片库的图像特征和 GPS |

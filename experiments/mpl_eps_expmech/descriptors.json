@@ -1,0 +1,687 @@
+{
+ "Aarhus, Denmark": {
+  "environment": "Lush green parks, cobblestone streets, overcast skies, and serene waterfronts.",
+  "architecture": "Red brick buildings, gabled roofs, large windows, and pastel facades.",
+  "commercial": "Danish signs, cozy cafes, boutique shops, and vibrant outdoor markets."
+ },
+ "Accra, Ghana": {
+  "environment": "Lush tropical vegetation, humid climate, partly cloudy sky, red earth, occasional rain showers.",
+  "architecture": "Colorful colonial buildings, corrugated metal roofs, wooden shutters, vibrant facades.",
+  "commercial": "Bustling market stalls, vibrant textiles, fresh produce, signs in English and Akan."
+ },
+ "Agra, India": {
+  "environment": "Lush gardens, tropical trees, clear blue sky, warm climate, dusty pathways.",
+  "architecture": "Red sandstone buildings, intricate carvings, domed roofs, arched windows, vibrant colors.",
+  "commercial": "Bustling bazaars, colorful textiles, Hindi signage, street vendors, traditional Indian attire."
+ },
+ "Alexandria, Egypt": {
+  "environment": "Mediterranean coastline, sandy beaches, clear blue skies, palm trees, warm climate",
+  "architecture": "Beige stone buildings, flat roofs, arched windows, vibrant blue accents",
+  "commercial": "Arabic script signs, bustling markets, colorful textiles, spices, traditional clothing"
+ },
+ "Alexandria, United States": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear blue sky, paved walkways.",
+  "architecture": "Colonial-style brick buildings, gabled roofs, white trim, large windows, muted colors.",
+  "commercial": "English signage, quaint boutiques, vintage storefronts, local crafts, casual clothing."
+ },
+ "Amsterdam, Netherlands": {
+  "environment": "Canals lined with trees, cobblestone streets, overcast sky, and gentle waterways.",
+  "architecture": "Narrow brick buildings, gabled roofs, large windows, and muted earth tones.",
+  "commercial": "Dutch signs, cozy cafes, flower stalls, bicycles, and traditional cheese shops."
+ },
+ "Anaheim, United States": {
+  "environment": "Sunny skies, palm trees, manicured lawns, and suburban streets with clear sidewalks.",
+  "architecture": "Modern suburban homes, stucco walls, red-tiled roofs, large windows, pastel colors.",
+  "commercial": "English signage, colorful storefronts, casual clothing stores, outdoor cafes, and souvenir shops."
+ },
+ "Anniviers, Switzerland": {
+  "environment": "Alpine landscape with lush green meadows, snow-capped peaks, and clear blue skies.",
+  "architecture": "Chalets with wooden facades, sloped roofs, and large windows, in earthy tones.",
+  "commercial": "Rustic shopfronts with wooden signs in French, selling local crafts and cheeses."
+ },
+ "Apache County, United States": {
+  "environment": "Arid desert landscape with red rock formations, sparse vegetation, and clear blue skies.",
+  "architecture": "Adobe-style buildings with flat roofs, earth-toned walls, and small wooden windows.",
+  "commercial": "Rustic storefronts with wooden signs, selling Native American crafts and Western apparel."
+ },
+ "Area A (Kicking Horse/Kinbasket Lake), Canada": {
+  "environment": "Dense coniferous forests, rugged mountains, clear blue lakes, overcast skies, rocky terrain.",
+  "architecture": "Wooden cabins with sloped roofs, large windows, natural wood tones, rustic style.",
+  "commercial": "English signs, outdoor gear shops, rustic wooden storefronts, casual outdoor clothing."
+ },
+ "Arezzo, Italy": {
+  "environment": "Rolling hills with olive groves, cypress trees, and a clear blue sky.",
+  "architecture": "Medieval stone buildings with terracotta roofs, arched windows, and warm earth tones.",
+  "commercial": "Italian shopfronts with rustic wooden signs, vibrant market stalls, and Italian language signage."
+ },
+ "Argyll and Bute, United Kingdom": {
+  "environment": "Lush green hills, rugged coastline, overcast skies, scattered lochs, rocky shores.",
+  "architecture": "Stone cottages, slate roofs, small windows, muted earth tones, rustic charm.",
+  "commercial": "English signs, quaint shopfronts, local crafts, woolen goods, traditional market stalls."
+ },
+ "Ashland, United States": {
+  "environment": "Lush deciduous forests, rolling hills, clear blue skies, and fertile farmland.",
+  "architecture": "Brick buildings with gabled roofs, large windows, and muted earth tones.",
+  "commercial": "English signs, quaint storefronts, local crafts, rustic decor, and casual clothing."
+ },
+ "Bamako, Mali": {
+  "environment": "Savanna landscape with scattered trees, dusty red soil, and a clear blue sky.",
+  "architecture": "Flat-roofed buildings with mud bricks, wooden shutters, and earthy tones.",
+  "commercial": "Vibrant market stalls with colorful fabrics, French and Bambara signage."
+ },
+ "Bangkok, Thailand": {
+  "environment": "Lush tropical vegetation, humid climate, partly cloudy sky, Chao Phraya River, bustling streets.",
+  "architecture": "Traditional Thai architecture, ornate roofs, wooden structures, vibrant colors, intricate carvings.",
+  "commercial": "Bustling street markets, colorful stalls, Thai script signage, traditional clothing, exotic fruits."
+ },
+ "Barcelona, Spain": {
+  "environment": "Mediterranean climate, palm trees, clear blue sky, sandy beaches, vibrant cityscape",
+  "architecture": "Modernist buildings, colorful facades, wrought iron balconies, terracotta roofs",
+  "commercial": "Lively markets, Catalan signage, artisanal goods, vibrant street art, bustling cafes"
+ },
+ "Bardo, Poland": {
+  "environment": "Lush green hills, dense forests, clear blue skies, and meandering rivers.",
+  "architecture": "Traditional Polish houses, red-tiled roofs, wooden accents, pastel-colored facades.",
+  "commercial": "Charming shopfronts, Polish signage, local crafts, vibrant market stalls, rustic decor."
+ },
+ "Bergen, Norway": {
+  "environment": "Lush green hills, fjords, overcast sky, frequent rain, rocky terrain, clear waters.",
+  "architecture": "Wooden houses, colorful facades, steep roofs, large windows, Scandinavian style.",
+  "commercial": "Norwegian signs, cozy cafes, seafood markets, woolen clothing, rustic shopfronts."
+ },
+ "Bermuda": {
+  "environment": "Tropical beaches, turquoise waters, lush palm trees, clear blue skies, coral reefs.",
+  "architecture": "Colorful pastel houses, white limestone roofs, colonial style, wooden shutters.",
+  "commercial": "Vibrant shopfronts, English signage, local crafts, beachwear, open-air market stalls."
+ },
+ "Biwer, Luxembourg": {
+  "environment": "Rolling hills with lush green fields, deciduous forests, and a clear blue sky.",
+  "architecture": "Traditional Luxembourgish houses with stone facades, red-tiled roofs, and wooden shutters.",
+  "commercial": "Charming village shops with French signage, rustic wooden stalls, and local produce."
+ },
+ "Boulder County, United States": {
+  "environment": "Rocky terrain with pine forests, clear blue skies, and mountain streams.",
+  "architecture": "Rustic wooden cabins with stone foundations, gabled roofs, and large windows.",
+  "commercial": "Boutique shops with wooden facades, English signage, outdoor gear and local crafts."
+ },
+ "Bristol, United States": {
+  "environment": "Lush green forests, rolling hills, clear blue skies, serene lakes, rocky soil",
+  "architecture": "Colonial-style houses, wooden structures, gabled roofs, white clapboard, large windows",
+  "commercial": "Quaint shopfronts, English signage, local crafts, rustic decor, cozy cafes"
+ },
+ "Budapest, Hungary": {
+  "environment": "Lush green parks, rolling hills, Danube River, clear blue skies, temperate climate",
+  "architecture": "Neoclassical buildings, ornate facades, red tile roofs, large windows, pastel colors",
+  "commercial": "Boutiques with Hungarian signs, vibrant markets, traditional crafts, European-style street signage"
+ },
+ "Buenos Aires, Argentina": {
+  "environment": "Lush urban parks, jacaranda trees, temperate climate, clear blue sky, paved streets",
+  "architecture": "Neoclassical buildings, ornate facades, red-tiled roofs, large windows, pastel colors",
+  "commercial": "Colorful shopfronts, street markets, leather goods, Spanish signage, vibrant clothing"
+ },
+ "Cahuita, Costa Rica": {
+  "environment": "Lush tropical rainforest, palm trees, sandy beaches, clear blue ocean, vibrant green foliage.",
+  "architecture": "Colorful wooden houses, tin roofs, open verandas, large windows, bright pastel colors.",
+  "commercial": "Rustic market stalls, fresh fruits, handmade crafts, Spanish signage, vibrant textiles."
+ },
+ "Cambridge, United States": {
+  "environment": "Lush green parks, deciduous trees, clear blue sky, urban riverbanks, paved walkways",
+  "architecture": "Red brick buildings, colonial style, gabled roofs, large windows, white trim",
+  "commercial": "English signs, cozy cafes, bookstores, eclectic boutiques, vibrant street art, casual attire"
+ },
+ "Cayo, Belize": {
+  "environment": "Lush tropical rainforest, dense greenery, clear rivers, humid climate, vibrant blue sky.",
+  "architecture": "Colorful wooden houses, thatched roofs, open windows, pastel hues, rustic charm.",
+  "commercial": "Vibrant market stalls, handmade crafts, colorful textiles, English and Spanish signage."
+ },
+ "Cederberg Local Municipality, South Africa": {
+  "environment": "Rugged mountains, sparse vegetation, arid climate, clear blue skies, rocky terrain.",
+  "architecture": "Rustic stone buildings, thatched roofs, small windows, earthy tones, simple design.",
+  "commercial": "Colorful market stalls, handmade crafts, Afrikaans signage, vibrant textiles, local produce."
+ },
+ "Chankom, Mexico": {
+  "environment": "Lush tropical vegetation, flat terrain, clear blue sky, warm climate, earthy ground.",
+  "architecture": "Traditional Mayan-style buildings, thatched roofs, stone walls, vibrant colors.",
+  "commercial": "Colorful market stalls, handmade crafts, Spanish signage, traditional clothing."
+ },
+ "Chaoyang District, China": {
+  "environment": "Urban greenery with manicured parks, clear skies, and paved streets.",
+  "architecture": "Modern high-rises with glass facades, sleek lines, and minimalist design.",
+  "commercial": "Bustling streets with Chinese script signs, vibrant market stalls, and trendy boutiques."
+ },
+ "Chicago, United States": {
+  "environment": "Urban skyline with skyscrapers, Lake Michigan, clear skies, and bustling city streets.",
+  "architecture": "Modern high-rise buildings, glass facades, flat roofs, large windows, neutral colors.",
+  "commercial": "English signage, diverse storefronts, vibrant street markets, casual clothing, eclectic goods."
+ },
+ "City of Novi Sad, Serbia": {
+  "environment": "Lush greenery, flat terrain, temperate climate, clear skies, Danube River flowing nearby.",
+  "architecture": "Neoclassical and Baroque buildings, red-tiled roofs, arched windows, pastel colors.",
+  "commercial": "Cyrillic script signs, vibrant market stalls, local crafts, traditional Serbian clothing."
+ },
+ "City of Westminster, United Kingdom": {
+  "environment": "Urban park with manicured lawns, deciduous trees, overcast sky, and paved walkways.",
+  "architecture": "Victorian terraced houses, red brick, slate roofs, sash windows, white trim.",
+  "commercial": "Boutique shops, English signage, elegant storefronts, traditional pub signs, classic British style."
+ },
+ "Colma, United States": {
+  "environment": "Gently rolling hills with sparse trees, overcast skies, and well-maintained grassy areas.",
+  "architecture": "Simple, low-rise buildings with stucco exteriors, flat roofs, and large glass windows.",
+  "commercial": "Modest storefronts with English signage, displaying flowers, memorials, and funeral services."
+ },
+ "Colorado, Costa Rica": {
+  "environment": "Lush tropical rainforest, dense greenery, humid climate, overcast sky, muddy trails",
+  "architecture": "Simple wooden houses, tin roofs, open windows, vibrant colors, rustic charm",
+  "commercial": "Colorful market stalls, fresh produce, Spanish signage, casual clothing, lively atmosphere"
+ },
+ "Cuba": {
+  "environment": "Tropical vegetation, sandy beaches, clear blue skies, turquoise waters, lush palm trees.",
+  "architecture": "Colorful colonial buildings, red-tiled roofs, wooden shutters, pastel facades, Spanish influence.",
+  "commercial": "Vibrant market stalls, handmade crafts, vintage clothing, Spanish signage, lively street scenes."
+ },
+ "Denizli, Turkey": {
+  "environment": "Rolling hills with sparse vegetation, clear blue skies, and dry, rocky terrain.",
+  "architecture": "Stone buildings with red-tiled roofs, arched windows, and earth-toned facades.",
+  "commercial": "Bustling market stalls with Turkish signage, vibrant textiles, and traditional pottery."
+ },
+ "District de Nosy Be, Madagascar": {
+  "environment": "Lush tropical vegetation, sandy beaches, clear blue waters, and vibrant coral reefs.",
+  "architecture": "Traditional wooden houses with thatched roofs, open verandas, and bright pastel colors.",
+  "commercial": "Vibrant market stalls with local crafts, Malagasy script signs, colorful fabrics and spices."
+ },
+ "Distrito de Cusco, Peru": {
+  "environment": "Andean mountains, lush green valleys, clear blue skies, terraced landscapes, scattered clouds",
+  "architecture": "Colonial-style buildings, red-tiled roofs, adobe walls, wooden balconies, vibrant colors",
+  "commercial": "Colorful market stalls, traditional Peruvian textiles, Spanish signage, alpaca wool clothing"
+ },
+ "Dongcheng District, China": {
+  "environment": "Urban landscape with sparse trees, clear skies, and paved streets.",
+  "architecture": "Traditional Chinese architecture with tiled roofs, red and gold accents.",
+  "commercial": "Bustling street markets, Chinese script signs, vibrant clothing, and diverse goods."
+ },
+ "East Granby, United States": {
+  "environment": "Lush deciduous forests, rolling hills, clear blue skies, and serene rivers.",
+  "architecture": "Colonial-style homes with brick facades, gabled roofs, and white-trimmed windows.",
+  "commercial": "Quaint storefronts with wooden signs, English language, and rustic New England charm."
+ },
+ "Entremont, Switzerland": {
+  "environment": "Alpine landscape with lush green meadows, snow-capped peaks, and clear blue skies.",
+  "architecture": "Chalet-style buildings with wooden facades, sloped roofs, and large windows.",
+  "commercial": "Small shops with wooden signs in French, selling local cheeses and handmade crafts."
+ },
+ "Florence, Italy": {
+  "environment": "Rolling hills with cypress trees, clear blue sky, warm Mediterranean climate",
+  "architecture": "Renaissance buildings with terracotta roofs, arched windows, pastel colors",
+  "commercial": "Italian shopfronts with wooden signs, outdoor cafes, market stalls with fresh produce"
+ },
+ "George, South Africa": {
+  "environment": "Lush green landscapes, rolling hills, clear blue skies, and scattered clouds.",
+  "architecture": "Cape Dutch style, whitewashed walls, thatched roofs, large wooden windows.",
+  "commercial": "Colorful shopfronts, Afrikaans signage, local crafts, vibrant street markets."
+ },
+ "Glasgow, United Kingdom": {
+  "environment": "Lush green parks, overcast skies, frequent rain, cobblestone streets, and the River Clyde.",
+  "architecture": "Victorian sandstone buildings, slate roofs, bay windows, and red brick facades.",
+  "commercial": "English signs, bustling markets, tartan clothing, traditional pubs, and vintage shopfronts."
+ },
+ "Gloucester, United States": {
+  "environment": "Lush green forests, rolling hills, temperate climate, clear blue skies, serene rivers",
+  "architecture": "Colonial-style buildings, red brick, gabled roofs, white-trimmed windows, muted colors",
+  "commercial": "Small-town shopfronts, wooden signs, English script, local crafts, casual clothing"
+ },
+ "Grad Poreč, Croatia": {
+  "environment": "Mediterranean coastline with rocky shores, clear blue waters, and lush green vegetation.",
+  "architecture": "Stone buildings with terracotta roofs, arched windows, and pastel-colored facades.",
+  "commercial": "Charming market stalls with Croatian signage, selling local crafts and fresh produce."
+ },
+ "Grafenegg, Austria": {
+  "environment": "Lush green meadows, rolling hills, temperate climate, clear blue sky, scattered trees.",
+  "architecture": "Historic stone buildings, steep gabled roofs, arched windows, earthy tones.",
+  "commercial": "German script signs, quaint shopfronts, local crafts, traditional Austrian clothing."
+ },
+ "Haidian District, China": {
+  "environment": "Lush green parks, urban skyline, clear skies, temperate climate, paved walkways.",
+  "architecture": "Modern high-rise buildings, glass facades, flat roofs, large windows, neutral colors.",
+  "commercial": "Bustling street markets, Chinese script signs, colorful stalls, traditional clothing, diverse goods."
+ },
+ "Hamden, United States": {
+  "environment": "Lush deciduous forests, rolling hills, temperate climate, clear blue skies, grassy terrain.",
+  "architecture": "Colonial-style houses, brick and wood materials, gabled roofs, white-framed windows, muted colors.",
+  "commercial": "Quaint shopfronts, English signage, local boutiques, rustic market stalls, casual American clothing."
+ },
+ "Hof HaCarmel Regional Council, Israel": {
+  "environment": "Mediterranean coastline, sandy beaches, rocky cliffs, lush greenery, clear blue skies.",
+  "architecture": "Modern Israeli style, white stone buildings, flat roofs, large windows, earthy tones.",
+  "commercial": "Hebrew signage, open-air markets, colorful produce, casual clothing, vibrant street stalls."
+ },
+ "Hong Kong, China": {
+  "environment": "Dense urban skyline, lush green hills, humid subtropical climate, cloudy skies.",
+  "architecture": "Modern skyscrapers, glass facades, concrete structures, vibrant colors, large windows.",
+  "commercial": "Bustling street markets, neon signs, Chinese characters, diverse goods, colorful clothing."
+ },
+ "Hægebostad, Norway": {
+  "environment": "Lush green forests, rolling hills, clear blue skies, serene lakes, rocky terrain.",
+  "architecture": "Traditional wooden houses, steep gabled roofs, white and red facades, large windows.",
+  "commercial": "Norwegian signs, rustic wooden shopfronts, local crafts, woolen clothing, simple market stalls."
+ },
+ "Iguerferouane, Morocco": {
+  "environment": "Arid desert landscape with rocky terrain, sparse vegetation, and clear blue skies.",
+  "architecture": "Traditional adobe buildings with flat roofs, small windows, and earthy tones.",
+  "commercial": "Vibrant market stalls with colorful textiles, Arabic script signage, and local pottery."
+ },
+ "Improvement District No. 9, Canada": {
+  "environment": "Dense coniferous forests, rugged mountains, clear blue skies, glacial lakes, rocky terrain.",
+  "architecture": "Rustic wooden cabins, sloped roofs, large windows, natural wood tones, stone accents.",
+  "commercial": "Wooden storefronts, outdoor gear shops, English signage, cozy cafes, mountain-themed decor."
+ },
+ "Inverclyde, United Kingdom": {
+  "environment": "Rolling green hills, scattered trees, overcast sky, and the River Clyde flowing nearby.",
+  "architecture": "Stone buildings with slate roofs, sash windows, and muted earth-tone colors.",
+  "commercial": "Traditional British shopfronts, English signage, local produce markets, and cozy cafes."
+ },
+ "Istanbul, Turkey": {
+  "environment": "Bosporus strait with bustling waters, clear skies, and lush green hills.",
+  "architecture": "Ottoman-style buildings with red-tiled roofs, arched windows, and pastel colors.",
+  "commercial": "Bustling bazaars with Turkish script signs, vibrant textiles, and aromatic spices."
+ },
+ "Italy": {
+  "environment": "Rolling hills with olive groves, cypress trees, and a clear blue sky.",
+  "architecture": "Stone farmhouses with terracotta roofs, arched windows, and warm earth tones.",
+  "commercial": "Rustic market stalls with Italian signs, fresh produce, and artisanal goods."
+ },
+ "Jaipur Municipal Corporation, India": {
+  "environment": "Arid landscape with sparse vegetation, clear blue skies, and dusty ground.",
+  "architecture": "Pink sandstone buildings, ornate facades, arched windows, and flat roofs.",
+  "commercial": "Bustling market stalls, colorful textiles, Hindi script signs, and traditional attire."
+ },
+ "Jefferson County, United States": {
+  "environment": "Flat terrain with marshy wetlands, tall grasses, and humid subtropical climate under a clear sky.",
+  "architecture": "Single-story wooden houses with gabled roofs, large windows, and pastel colors.",
+  "commercial": "Simple storefronts with English signage, selling local produce and fishing gear."
+ },
+ "Jid Hafs, Bahrain": {
+  "environment": "Arid landscape with sparse vegetation, clear blue skies, and sandy terrain.",
+  "architecture": "Modern buildings with flat roofs, beige concrete, large windows, and minimalistic design.",
+  "commercial": "Arabic script signs, colorful market stalls, traditional clothing, and vibrant street displays."
+ },
+ "Kitzbühel, Austria": {
+  "environment": "Alpine landscape with lush green meadows, snow-capped peaks, and clear blue skies.",
+  "architecture": "Chalet-style buildings with wooden facades, sloped roofs, and flower-adorned balconies.",
+  "commercial": "Charming boutiques with German signage, traditional Austrian clothing, and rustic wooden signage."
+ },
+ "Koto, Japan": {
+  "environment": "Urban landscape with lush parks, cherry blossoms, and clear blue skies.",
+  "architecture": "Modern buildings with glass facades, minimalist design, and neutral colors.",
+  "commercial": "Japanese signs, vibrant shopfronts, traditional clothing, and bustling street markets."
+ },
+ "Kuala Lumpur, Malaysia": {
+  "environment": "Lush tropical vegetation, humid climate, partly cloudy sky, urban greenery.",
+  "architecture": "Modern skyscrapers, glass facades, steel structures, vibrant colors, contemporary design.",
+  "commercial": "Bustling street markets, colorful textiles, Malay and English signage, diverse street food."
+ },
+ "Kyiv Oblast, Ukraine": {
+  "environment": "Lush green fields, deciduous forests, temperate climate, clear blue sky, fertile soil.",
+  "architecture": "Soviet-era apartment blocks, brick and concrete, flat roofs, large windows, muted colors.",
+  "commercial": "Cyrillic signs, small kiosks, fresh produce stalls, traditional clothing, vibrant street markets."
+ },
+ "Kyoto, Japan": {
+  "environment": "Lush green gardens, cherry blossoms, serene ponds, and traditional stone pathways.",
+  "architecture": "Wooden structures with curved tiled roofs, sliding paper doors, and earthy tones.",
+  "commercial": "Japanese kanji signs, vibrant kimonos, bustling market stalls with traditional crafts."
+ },
+ "La Plagne-Tarentaise, France": {
+  "environment": "Snow-covered alpine terrain, pine forests, clear blue skies, and rugged mountain peaks.",
+  "architecture": "Chalet-style buildings with wooden facades, sloped roofs, and large windows.",
+  "commercial": "French signage, cozy cafes, ski rental shops, and outdoor gear stores."
+ },
+ "Leh, India": {
+  "environment": "Barren mountainous terrain, sparse vegetation, clear blue skies, cold desert climate.",
+  "architecture": "Traditional Ladakhi houses, mud-brick walls, flat roofs, small windows, earthy tones.",
+  "commercial": "Colorful market stalls, Tibetan script signs, woolen clothing, prayer flags, local handicrafts."
+ },
+ "Los Altos, United States": {
+  "environment": "Rolling hills with oak trees, clear blue skies, and dry golden grass.",
+  "architecture": "Modern suburban homes with stucco walls, red-tiled roofs, and large glass windows.",
+  "commercial": "Boutique shops with English signage, colorful awnings, and outdoor seating areas."
+ },
+ "Marmaris, Turkey": {
+  "environment": "Mediterranean coastline, pine-covered hills, clear blue sea, sunny skies, rocky beaches",
+  "architecture": "Whitewashed buildings, terracotta roofs, wooden balconies, arched windows, vibrant facades",
+  "commercial": "Bustling bazaars, Turkish script signs, colorful textiles, spices, handcrafted ceramics"
+ },
+ "Martina Franca, Italy": {
+  "environment": "Rolling hills with olive groves, Mediterranean climate, clear blue skies.",
+  "architecture": "Baroque buildings with whitewashed walls, ornate balconies, and terracotta roofs.",
+  "commercial": "Italian shopfronts with colorful awnings, local produce markets, signs in Italian."
+ },
+ "Mexico": {
+  "environment": "Arid desert landscape with sparse cacti, rocky terrain, and clear blue skies.",
+  "architecture": "Adobe buildings with flat roofs, wooden beams, and earth-toned colors.",
+  "commercial": "Colorful market stalls with handmade crafts, Spanish signage, and vibrant textiles."
+ },
+ "Miami-Dade County, United States": {
+  "environment": "Lush tropical vegetation, flat terrain, sunny skies, palm trees, sandy beaches, turquoise waters.",
+  "architecture": "Art Deco buildings, pastel colors, flat roofs, large windows, stucco facades.",
+  "commercial": "Colorful shopfronts, Spanish and English signs, beachwear, souvenir stalls, vibrant street markets."
+ },
+ "Minneapolis, United States": {
+  "environment": "Lush green parks, deciduous trees, clear blue skies, urban lakes, paved pathways.",
+  "architecture": "Brick buildings, modern glass facades, flat roofs, large windows, neutral colors.",
+  "commercial": "English signs, eclectic boutiques, vibrant murals, casual clothing, diverse eateries."
+ },
+ "Mont Dore, France": {
+  "environment": "Lush green hills, dense forests, clear blue skies, and rocky volcanic terrain.",
+  "architecture": "Charming stone houses, steep slate roofs, wooden shutters, and pastel colors.",
+  "commercial": "French signs, rustic market stalls, local produce, cozy cafes, and traditional clothing."
+ },
+ "Morocco": {
+  "environment": "Arid desert landscape, sparse vegetation, clear blue sky, sandy dunes, rocky terrain",
+  "architecture": "Traditional adobe buildings, flat roofs, small windows, earthy tones, Berber style",
+  "commercial": "Colorful market stalls, Arabic script signs, traditional textiles, pottery, spices"
+ },
+ "Municipio de Tilcara, Argentina": {
+  "environment": "Arid landscape with rugged mountains, sparse vegetation, clear blue skies.",
+  "architecture": "Adobe buildings with flat roofs, earthy tones, small wooden windows.",
+  "commercial": "Colorful market stalls, handmade crafts, Spanish signage, traditional Andean clothing."
+ },
+ "New Delhi, India": {
+  "environment": "Lush green parks, tropical trees, clear blue sky, warm and humid climate.",
+  "architecture": "Colonial and Mughal styles, red sandstone, domes, arched windows, vibrant colors.",
+  "commercial": "Bustling markets, colorful textiles, Hindi script signs, street vendors with spices."
+ },
+ "New Lenox, United States": {
+  "environment": "Flat terrain with lush green lawns, deciduous trees, and clear blue skies.",
+  "architecture": "Suburban homes with brick facades, gabled roofs, large windows, and neutral colors.",
+  "commercial": "American-style shopfronts with English signage, casual clothing stores, and local diners."
+ },
+ "New York, United States": {
+  "environment": "Urban skyline with skyscrapers, concrete jungle, bustling streets, clear blue sky.",
+  "architecture": "Modern high-rise buildings, glass facades, flat roofs, large windows, steel structures.",
+  "commercial": "Busy streets with neon signs, English language, diverse storefronts, vibrant clothing displays."
+ },
+ "Newport News, United States": {
+  "environment": "Lush greenery, flat terrain, humid climate, partly cloudy skies, nearby waterways",
+  "architecture": "Brick buildings, colonial style, gabled roofs, large windows, muted earth tones",
+  "commercial": "English signage, strip malls, casual clothing stores, diverse eateries, simple storefronts"
+ },
+ "Okazaki, Japan": {
+  "environment": "Lush greenery, rolling hills, temperate climate, clear blue skies, serene rivers",
+  "architecture": "Traditional Japanese houses, wooden structures, tiled roofs, sliding shoji windows, earthy tones",
+  "commercial": "Japanese kanji signs, vibrant market stalls, kimonos, local crafts, paper lanterns"
+ },
+ "Omaha, United States": {
+  "environment": "Rolling plains with lush green grass, scattered trees, and a clear blue sky.",
+  "architecture": "Brick buildings with gabled roofs, large windows, and neutral earth tones.",
+  "commercial": "English signs on storefronts, casual clothing, and diverse local goods on display."
+ },
+ "Oxford, United States": {
+  "environment": "Lush green trees, rolling hills, clear blue skies, and serene lakes.",
+  "architecture": "Red brick buildings, gabled roofs, large windows, and white trim accents.",
+  "commercial": "English signs, quaint boutiques, rustic market stalls, and casual Southern attire."
+ },
+ "Palenque, Mexico": {
+  "environment": "Lush tropical rainforest, dense greenery, humid climate, clear blue sky, rich brown earth",
+  "architecture": "Ancient Mayan stone structures, stepped pyramids, stucco facades, intricate carvings, earthy tones",
+  "commercial": "Colorful market stalls, handmade crafts, traditional textiles, Spanish signage, vibrant street scenes"
+ },
+ "Palm Bay, United States": {
+  "environment": "Lush palm trees, sandy beaches, clear blue skies, and warm coastal climate.",
+  "architecture": "Single-story homes, stucco walls, red-tiled roofs, large windows, pastel colors.",
+  "commercial": "Strip malls with English signage, surf shops, casual beachwear, and seafood restaurants."
+ },
+ "Paris, France": {
+  "environment": "Lush green parks, temperate climate, clear blue skies, cobblestone streets.",
+  "architecture": "Haussmannian buildings, limestone facades, wrought iron balconies, slate roofs.",
+  "commercial": "Chic boutiques, French signage, outdoor cafes, elegant window displays, stylish clothing."
+ },
+ "Petra Sub-District, Jordan": {
+  "environment": "Arid desert terrain, rocky cliffs, sparse vegetation, clear blue sky, sandy ground.",
+  "architecture": "Ancient stone structures, carved facades, reddish sandstone, arched doorways, minimal windows.",
+  "commercial": "Open-air market stalls, Arabic script signs, traditional garments, pottery and textiles on display."
+ },
+ "Pilsen, Czechia": {
+  "environment": "Lush green parks, rolling hills, temperate climate, clear blue skies, cobblestone paths.",
+  "architecture": "Baroque and Gothic buildings, red-tiled roofs, ornate facades, pastel colors, arched windows.",
+  "commercial": "Czech-language signs, quaint cafes, traditional bakeries, colorful market stalls, local crafts."
+ },
+ "Reykjavik, Iceland": {
+  "environment": "Volcanic terrain with moss-covered lava fields, overcast skies, and cold coastal waters.",
+  "architecture": "Colorful corrugated metal buildings, steep roofs, large windows, minimalist design.",
+  "commercial": "Icelandic signs, cozy cafes, woolen goods, Nordic design shops, simple storefronts."
+ },
+ "Roi Et, Thailand": {
+  "environment": "Lush rice paddies, tropical greenery, clear blue skies, and flat terrain.",
+  "architecture": "Traditional Thai houses, wooden structures, steep gabled roofs, vibrant colors.",
+  "commercial": "Bustling street markets, Thai script signs, colorful textiles, fresh produce stalls."
+ },
+ "Rome, Italy": {
+  "environment": "Mediterranean climate, cobblestone streets, clear blue skies, scattered cypress trees",
+  "architecture": "Renaissance and Baroque buildings, terracotta roofs, arched windows, warm earth tones",
+  "commercial": "Italian shopfronts, open-air markets, fresh produce, Italian language signage"
+ },
+ "Saalbach-Hinterglemm, Austria": {
+  "environment": "Alpine landscape with lush green meadows, dense forests, and snow-capped mountains under clear skies.",
+  "architecture": "Chalet-style buildings with wooden facades, sloped roofs, large windows, and earthy tones.",
+  "commercial": "German-language signs, cozy cafes, ski shops, and outdoor gear stores with rustic wooden decor."
+ },
+ "Saint-Germain-en-Laye, France": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear blue sky, cobblestone paths.",
+  "architecture": "Elegant French townhouses, stone facades, slate roofs, tall windows, pastel colors.",
+  "commercial": "Charming boutiques, French signage, outdoor cafes, fresh produce markets, stylish clothing displays."
+ },
+ "Saint-Ouen-sur-Seine, France": {
+  "environment": "Urban landscape with tree-lined streets, overcast skies, and paved sidewalks.",
+  "architecture": "Modern and traditional buildings, brick facades, slate roofs, large windows, neutral colors.",
+  "commercial": "French shopfronts, colorful awnings, French language signs, bustling street markets."
+ },
+ "San Diego, United States": {
+  "environment": "Sunny coastal city with palm trees, sandy beaches, and clear blue skies.",
+  "architecture": "Spanish Colonial Revival style, stucco walls, red-tiled roofs, arched windows.",
+  "commercial": "Colorful shopfronts, English signage, surf shops, casual beachwear, outdoor cafes."
+ },
+ "San Francisco, United States": {
+  "environment": "Hilly terrain with foggy skies, coastal breeze, and scattered eucalyptus trees.",
+  "architecture": "Victorian-style houses with ornate details, pastel colors, and bay windows.",
+  "commercial": "Eclectic shopfronts with English signage, vibrant murals, and diverse street vendors."
+ },
+ "San Jose, United States": {
+  "environment": "Rolling hills, oak trees, clear blue sky, dry grass, urban parks",
+  "architecture": "Modern glass buildings, stucco houses, red-tiled roofs, large windows, neutral colors",
+  "commercial": "English signs, tech stores, cafes, casual clothing, clean and organized shopfronts"
+ },
+ "Scotland, United Kingdom": {
+  "environment": "Rolling green hills, heather-covered moorlands, overcast skies, and misty lochs.",
+  "architecture": "Stone cottages with slate roofs, small windows, and muted earth tones.",
+  "commercial": "Traditional shopfronts with Gaelic signage, woolen goods, and tartan patterns."
+ },
+ "Seattle, United States": {
+  "environment": "Lush evergreen trees, overcast sky, frequent rain, and reflective water bodies.",
+  "architecture": "Modern buildings with glass facades, brick structures, and flat roofs.",
+  "commercial": "English signs, coffee shops, seafood markets, casual clothing, and vibrant street art."
+ },
+ "Seoul, South Korea": {
+  "environment": "Lush green parks, hilly terrain, clear skies, Han River flowing through the city",
+  "architecture": "Modern skyscrapers, traditional hanok houses, tiled roofs, wooden beams, neutral colors",
+  "commercial": "Vibrant street markets, Korean script signs, colorful clothing, diverse food stalls"
+ },
+ "Seraing, Belgium": {
+  "environment": "Lush green forests, rolling hills, temperate climate, overcast skies, cobblestone paths.",
+  "architecture": "Red brick buildings, slate roofs, arched windows, muted earth tones.",
+  "commercial": "French signage, small boutiques, local produce markets, casual European clothing."
+ },
+ "Seville, Spain": {
+  "environment": "Mediterranean climate, orange trees, blue skies, cobblestone streets, sunlit plazas",
+  "architecture": "Moorish style, whitewashed walls, terracotta roofs, wrought iron balconies, colorful tiles",
+  "commercial": "Spanish signs, vibrant market stalls, flamenco dresses, ceramic goods, tapas bars"
+ },
+ "Shanghai, China": {
+  "environment": "Lush urban parks, deciduous trees, humid climate, overcast skies, bustling city streets.",
+  "architecture": "Modern skyscrapers, glass facades, traditional shikumen houses, red brick, tiled roofs.",
+  "commercial": "Vibrant street markets, Chinese script signs, colorful clothing, diverse food stalls."
+ },
+ "Sibiu, Romania": {
+  "environment": "Rolling hills with lush greenery, clear blue skies, and cobblestone streets.",
+  "architecture": "Medieval buildings with pastel facades, red-tiled roofs, and arched windows.",
+  "commercial": "Colorful shopfronts with Romanian signage, traditional crafts, and vibrant market stalls."
+ },
+ "Siena, Italy": {
+  "environment": "Rolling hills with cypress trees, warm Mediterranean climate, clear blue skies.",
+  "architecture": "Medieval brick buildings, terracotta roofs, arched windows, earthy tones.",
+  "commercial": "Italian shopfronts, rustic market stalls, fresh produce, Italian signage."
+ },
+ "Singapore, Singapore": {
+  "environment": "Tropical greenery, humid climate, clear skies, lush parks, and waterfront views.",
+  "architecture": "Modern skyscrapers, glass facades, sleek designs, vibrant colors, and green rooftops.",
+  "commercial": "Bustling markets, diverse goods, colorful signage in English and Chinese, vibrant street life."
+ },
+ "Slovenia": {
+  "environment": "Lush green forests, rolling hills, clear blue skies, and serene lakes.",
+  "architecture": "Charming Alpine-style houses, wooden facades, steep red-tiled roofs, small windows.",
+  "commercial": "Colorful market stalls, Slovenian language signs, traditional crafts, local produce, rustic charm."
+ },
+ "South Dublin, Ireland": {
+  "environment": "Lush green fields, rolling hills, overcast sky, scattered trees, damp ground",
+  "architecture": "Red-brick houses, slate roofs, sash windows, pastel colors, Georgian style",
+  "commercial": "English signs, cozy pubs, small boutiques, traditional shopfronts, local produce"
+ },
+ "Spa, Belgium": {
+  "environment": "Lush green forests, rolling hills, overcast skies, serene lakes, and damp ground.",
+  "architecture": "Charming stone buildings, slate roofs, arched windows, muted earth tones.",
+  "commercial": "French signage, quaint boutiques, artisanal goods, cozy cafes, rustic market stalls."
+ },
+ "Subotica, Serbia": {
+  "environment": "Flat terrain with lush greenery, deciduous trees, and clear blue skies.",
+  "architecture": "Art Nouveau buildings with ornate facades, pastel colors, and decorative windows.",
+  "commercial": "Colorful shopfronts with Cyrillic signs, local produce markets, and traditional Serbian clothing."
+ },
+ "Sussex County, United States": {
+  "environment": "Lush green forests, rolling hills, clear blue skies, and serene rivers.",
+  "architecture": "Red brick buildings, gabled roofs, white-framed windows, and colonial style.",
+  "commercial": "English script signs, rustic storefronts, local crafts, and vintage clothing displays."
+ },
+ "Székesfehérvár, Hungary": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear blue skies, cobblestone paths.",
+  "architecture": "Baroque and neoclassical buildings, pastel facades, red-tiled roofs, ornate windows.",
+  "commercial": "Hungarian shop signs, vibrant market stalls, traditional clothing, Cyrillic and Latin scripts."
+ },
+ "Thörl, Austria": {
+  "environment": "Lush alpine meadows, dense forests, mountainous terrain, clear blue skies, fresh streams",
+  "architecture": "Traditional Austrian chalets, wooden facades, steep gabled roofs, small windows, earthy tones",
+  "commercial": "German-language signs, rustic shopfronts, local crafts, traditional clothing, wooden market stalls"
+ },
+ "Tinum, Mexico": {
+  "environment": "Lush tropical vegetation, flat terrain, humid climate, clear blue sky, limestone ground.",
+  "architecture": "Traditional Mayan-style buildings, stone materials, thatched roofs, small windows, earthy colors.",
+  "commercial": "Colorful market stalls, handmade crafts, traditional clothing, Spanish signage, vibrant street scenes."
+ },
+ "Toronto, Canada": {
+  "environment": "Urban park with maple trees, clear blue sky, and a mix of grass and paved paths.",
+  "architecture": "Modern high-rise buildings with glass facades, flat roofs, and large windows.",
+  "commercial": "Bilingual English and French signs, diverse storefronts, colorful awnings, and eclectic street fashion."
+ },
+ "Town of Hyde Park, United States": {
+  "environment": "Lush deciduous forests, rolling hills, temperate climate, clear skies, serene riverbanks.",
+  "architecture": "Colonial-style buildings, brick and wood materials, gabled roofs, sash windows, muted colors.",
+  "commercial": "Quaint shopfronts, rustic market stalls, artisanal goods, casual clothing, English signage."
+ },
+ "Tulum, Mexico": {
+  "environment": "Lush tropical jungle, turquoise Caribbean sea, white sandy beaches, clear blue sky.",
+  "architecture": "Rustic thatched-roof huts, stucco walls, wooden beams, vibrant colors, open-air design.",
+  "commercial": "Colorful market stalls, handmade crafts, woven textiles, Spanish signage, lively street vendors."
+ },
+ "Ubud District, Indonesia": {
+  "environment": "Lush tropical rainforest, terraced rice paddies, humid climate, clear blue skies, flowing rivers.",
+  "architecture": "Traditional Balinese style, thatched roofs, carved wooden doors, open-air pavilions, earthy tones.",
+  "commercial": "Vibrant market stalls, batik fabrics, wooden carvings, signs in Balinese script, colorful sarongs."
+ },
+ "Ulaanbaatar, Mongolia": {
+  "environment": "Vast steppe landscape, sparse grass, clear blue sky, dry and windy climate.",
+  "architecture": "Traditional yurts, wooden structures, flat roofs, small windows, earthy tones.",
+  "commercial": "Colorful market stalls, Cyrillic signs, traditional Mongolian clothing, local crafts and textiles."
+ },
+ "Ullensvang, Norway": {
+  "environment": "Lush green valleys, steep mountains, clear fjord waters, overcast skies, scattered wildflowers.",
+  "architecture": "Traditional wooden houses, steep gabled roofs, white and red paint, large windows.",
+  "commercial": "Norwegian signs, cozy cafes, local crafts, woolen clothing, rustic wooden shopfronts."
+ },
+ "Unorganized Borough, United States": {
+  "environment": "Vast tundra landscape, sparse vegetation, snow-covered ground, overcast sky, icy rivers",
+  "architecture": "Wooden cabins, metal roofs, small windows, earthy tones, rustic and functional design",
+  "commercial": "Simple wooden storefronts, English signage, outdoor gear and supplies, practical clothing"
+ },
+ "Val de Bagnes, Switzerland": {
+  "environment": "Alpine landscape with lush green meadows, snow-capped peaks, and clear blue skies.",
+  "architecture": "Chalet-style buildings with wooden facades, sloped roofs, and large windows.",
+  "commercial": "Rustic shopfronts with wooden signs in French, selling local cheeses and crafts."
+ },
+ "Vallejo, United States": {
+  "environment": "Rolling hills with oak trees, clear blue sky, and dry grasslands.",
+  "architecture": "Victorian-style homes with wooden facades, gabled roofs, and pastel colors.",
+  "commercial": "English signage on vintage storefronts, eclectic boutiques, and casual outdoor cafes."
+ },
+ "Venice, Italy": {
+  "environment": "Serene canals with gondolas, cobblestone streets, and pastel-colored buildings under a clear sky.",
+  "architecture": "Renaissance and Gothic buildings with arched windows, terracotta roofs, and ornate facades.",
+  "commercial": "Charming boutiques with Italian signage, vibrant market stalls selling masks and glassware."
+ },
+ "Vernon, United States": {
+  "environment": "Rolling hills with lush green fields, scattered trees, and a clear blue sky.",
+  "architecture": "Red brick buildings with gabled roofs, white trim, and large rectangular windows.",
+  "commercial": "English signs on rustic storefronts, selling local crafts and farm produce."
+ },
+ "Versailles, France": {
+  "environment": "Lush gardens, manicured lawns, symmetrical flower beds, clear blue sky, gentle sunlight.",
+  "architecture": "Elegant French Baroque style, ornate facades, slate roofs, large windows, pastel colors.",
+  "commercial": "Chic boutiques, French signage, elegant window displays, stylish clothing, classic street cafes."
+ },
+ "Vienna, Austria": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear blue skies, cobblestone paths.",
+  "architecture": "Baroque and Gothic buildings, ornate facades, red-tiled roofs, arched windows, pastel colors.",
+  "commercial": "Elegant boutiques, German-language signs, traditional markets, wooden stalls, classic European fashion."
+ },
+ "Villa de Leyva, Colombia": {
+  "environment": "Arid landscape with rolling hills, sparse vegetation, clear blue skies.",
+  "architecture": "Colonial-style buildings with white walls, red-tiled roofs, wooden balconies.",
+  "commercial": "Colorful market stalls, Spanish signage, traditional crafts, vibrant textiles."
+ },
+ "Vladivostok, Russia": {
+  "environment": "Hilly terrain with lush greenery, overlooking the Sea of Japan under a clear sky.",
+  "architecture": "Soviet-era buildings with concrete facades, flat roofs, and large rectangular windows.",
+  "commercial": "Cyrillic signs on colorful shopfronts, street vendors selling seafood and local crafts."
+ },
+ "Washington, United States": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear blue sky, paved walkways.",
+  "architecture": "Neoclassical buildings, white stone facades, tall columns, large windows, symmetrical design.",
+  "commercial": "Brick storefronts, English signage, colorful awnings, diverse clothing styles, bustling sidewalks."
+ },
+ "Waukesha, United States": {
+  "environment": "Lush green parks, deciduous trees, clear blue skies, gently rolling terrain.",
+  "architecture": "Brick buildings, gabled roofs, large windows, warm earth tones, suburban style.",
+  "commercial": "English signs, quaint storefronts, local boutiques, casual clothing, small-town charm."
+ },
+ "Wolsztyn, Poland": {
+  "environment": "Lush greenery, flat terrain, temperate climate, clear skies, serene lakes, grassy fields.",
+  "architecture": "Red brick buildings, gabled roofs, wooden accents, large windows, earthy tones.",
+  "commercial": "Polish language signs, quaint shopfronts, local produce stalls, traditional clothing, simple signage."
+ },
+ "Wrocław, Poland": {
+  "environment": "Lush green parks, deciduous trees, temperate climate, clear skies, cobblestone paths.",
+  "architecture": "Colorful facades, Gothic and Baroque styles, red-tiled roofs, arched windows, pastel hues.",
+  "commercial": "Vibrant market stalls, Polish signage, traditional clothing, artisanal goods, bustling street life."
+ },
+ "Xicheng District, China": {
+  "environment": "Urban landscape with sparse trees, clear skies, and paved streets.",
+  "architecture": "Traditional Chinese buildings with tiled roofs, red and gold accents.",
+  "commercial": "Bustling street markets, Chinese script signs, vibrant clothing displays."
+ },
+ "Zipaquirá, Colombia": {
+  "environment": "Lush green hills, tropical vegetation, clear blue sky, mild climate, cobblestone paths.",
+  "architecture": "Colonial-style buildings, white facades, red-tiled roofs, wooden windows, vibrant colors.",
+  "commercial": "Colorful market stalls, Spanish signage, local crafts, traditional clothing, bustling street vendors."
+ },
+ "Çavuşin Köyü, Turkey": {
+  "environment": "Arid terrain with rocky formations, sparse vegetation, clear blue sky.",
+  "architecture": "Stone buildings with flat roofs, arched windows, earthy tones.",
+  "commercial": "Market stalls with Turkish goods, signs in Turkish script, vibrant textiles."
+ }
+}
