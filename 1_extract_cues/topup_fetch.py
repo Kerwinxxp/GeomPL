@@ -46,7 +46,7 @@ from segment import RUNS  # noqa: E402
 EFF = ROOT / "data/im2gps3k_effective200_20260915"
 IMG_DIR = ROOT / "data/sample_images"
 OUT = RUNS / "topup_candidates.json"
-UA = {"User-Agent": "GeoBayes-research/0.1 (academic)"}
+UA = {"User-Agent": "Geo-mPL-research/0.1 (academic)"}
 
 
 def fetch(iid):

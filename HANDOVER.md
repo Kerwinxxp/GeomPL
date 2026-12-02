@@ -1,4 +1,4 @@
-# GeoBayes handover guide
+# Geo-mPL handover guide
 
 A photo leaks where it was taken. This project answers: **which regions** of a photo leak, **how much** they leak, how much the leakage **drops** once those regions are replaced, and how much **use** the photo keeps.
 

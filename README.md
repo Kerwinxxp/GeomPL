@@ -1,4 +1,4 @@
-# GeoBayes: which parts of a photo leak its location, and what protection buys
+# Geo-mPL: which parts of a photo leak its location, and what protection buys
 
 **New here? Read [HANDOVER.md](HANDOVER.md).** It covers the framework, how to rerun every result, the environment, where the data lives and the open items.
 
