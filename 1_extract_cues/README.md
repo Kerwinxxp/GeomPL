@@ -1,64 +1,64 @@
-# ① 提取敏感线索
+# Block 1: Extract sensitive cues
 
-**输入：** 一张照片。**输出：** 线索表 `cue_table/`，记录这张照片的哪些区域是敏感线索。后面所有区块都从这里读区域。
+**Input:** a photo. **Output:** the cue table `cue_table/`, which records the regions of the photo that are sensitive cues. Every later block reads its regions from here.
 
-做法分三步：切区域 → 让攻击模型给每类区域打分 → 按规则选出敏感的。
+Three steps: cut the photo into regions → let the attacker score each kind of region → select the sensitive ones by a fixed rule.
 
-运行：`./run_mainline.sh extract`（在仓库根目录）。大文件在 `D:/GeoBayes_runs/attacker_first_20261011/`，下文写作 `RUNS/`。
+Run: `./run_mainline.sh extract` (at the repository root). Large files are in `D:/GeoBayes_runs/attacker_first_20261011/`, written `RUNS/` below.
 
-"解释器"一列：`py` = 系统 `python`；`py312` = uv 的 Python 3.12；`sam` = `cue_extract/.venv/Scripts/python.exe`。
+The "Interpreter" column: `py` = the system `python`; `py312` = the uv Python 3.12; `sam` = `cue_extract/.venv/Scripts/python.exe`.
 
-## 1 切区域
+## 1 Cut the photo into regions
 
-| 脚本 | 解释器 | 做什么 | 输出 |
+| Script | Interpreter | What it does | Output |
 |---|---|---|---|
-| `vocab.py` | 被导入 | 固定的 100 词词表，分 9 组（建筑、植被、天空……） | |
-| `segment.py` | sam | SAM 3 对每个词出掩膜 | `RUNS/masks_raw/<key>.npz` |
-| `partition.py` | py | 把掩膜合成一个划分：每个像素只属于一个区域，剩下的归 "other" | `RUNS/partition/<key>.npz`，`partition_stats.json` |
-| `analyze_vocab.py` | 被导入 | 词表掩膜的工具函数 | |
+| `vocab.py` | imported | The fixed vocabulary of 100 words in 9 groups (buildings, vegetation, sky, ...) | |
+| `segment.py` | sam | SAM 3 produces masks for every word | `RUNS/masks_raw/<key>.npz` |
+| `partition.py` | py | Merges the masks into a partition: every pixel belongs to exactly one region, and the rest goes to "other" | `RUNS/partition/<key>.npz`, `partition_stats.json` |
+| `analyze_vocab.py` | imported | Helper functions for the vocabulary masks | |
 
-`segment.py` 还定义了 `RUNS`、`photos()`、`original(key)`，其他脚本都从它导入。
+`segment.py` also defines `RUNS`, `photos()` and `original(key)`, which the other scripts import.
 
-## 2 攻击模型打分
+## 2 Let the attacker score the regions
 
-| 脚本 | 解释器 | 做什么 | 输出 |
+| Script | Interpreter | What it does | Output |
 |---|---|---|---|
-| `players.py` | py | 区域按 9 个词表组 + other 合并成"玩家"（每张 3–9 个） | `RUNS/players/<key>.npz` |
-| `render_coalitions.py` | py312 | 对每个玩家组合，把不在组合里的区域用 SD 1.5 抹掉重绘（每个 4 次） | `RUNS/render/<key>/` |
-| `score_coalitions.py` | py312 | GeoCLIP 对原图和所有重绘图在 215 个候选地点上打分 | `RUNS/scores/<key>.npz` |
-| `shapley_groups.py` | py312 | 精确 Shapley：每个玩家在 8 个空间尺度上贡献的证据；测量可靠性检验 | `ANALYSIS_groups.md`，`groups_stats.json`，`RUNS/shapley_groups.json` |
+| `players.py` | py | Groups the regions into "players": the 9 vocabulary groups + other (3 to 9 players per photo) | `RUNS/players/<key>.npz` |
+| `render_coalitions.py` | py312 | For every set of players, erases the regions outside the set with SD 1.5 inpainting (4 draws each) | `RUNS/render/<key>/` |
+| `score_coalitions.py` | py312 | GeoCLIP scores the original and every redrawn image on the 215 candidate places | `RUNS/scores/<key>.npz` |
+| `shapley_groups.py` | py312 | Exact Shapley values: the evidence each player contributes at 8 spatial scales; reliability checks of the measurement | `ANALYSIS_groups.md`, `groups_stats.json`, `RUNS/shapley_groups.json` |
 
-## 3 选敏感线索
+## 3 Select the sensitive cues
 
-| 脚本 | 解释器 | 做什么 | 输出 |
+| Script | Interpreter | What it does | Output |
 |---|---|---|---|
-| `cue_table.py` | py | 规则：证据密度高于整图平均，8 个尺度中至少 5 个满足 | `cue_table/cue_table.json`，`cue_table/masks/<key>.npz` |
+| `cue_table.py` | py | Rule: evidence density above the photo's average at 5 or more of the 8 scales | `cue_table/cue_table.json`, `cue_table/masks/<key>.npz` |
 
-`cue_table.py` 同时是读取接口：`load_table()` 返回有敏感线索的照片，`sensitive_mask(key)` 返回掩膜。
+`cue_table.py` is also the reading interface: `load_table()` returns the photos that have sensitive cues, and `sensitive_mask(key)` returns the mask.
 
-## 图
+## Figures
 
-| 脚本 | 解释器 | 输出 |
+| Script | Interpreter | Output |
 |---|---|---|
-| `plot_groups.py` | py | `fig_groups.png`（哪些类别敏感），`fig_groups_examples.png` |
-| `viz.py` | py | `fig_partition_1…4.png`，`fig_star_hits.png`（只看分割效果） |
+| `plot_groups.py` | py | `fig_groups.png` (which categories are sensitive), `fig_groups_examples.png` |
+| `viz.py` | py | `fig_partition_1…4.png`, `fig_star_hits.png` (the segmentation only) |
 
-## 照片名单（已冻结，一般不用跑）
+## The photo list (frozen; normally not rerun)
 
-| 脚本 | 做什么 |
+| Script | What it does |
 |---|---|
-| `photos.py` | 生成名单 `RUNS/plan.json`（222 张，分 4 批加入）和 `RUNS/originals/<key>.png`。每次扩充的规则写在文件开头 |
-| `topup_fetch.py`，`topup_stop.py` | 第 4 批的补充规则和停止点（补到 200 张有敏感线索为止） |
+| `photos.py` | Builds the list `RUNS/plan.json` (222 photos, added in 4 batches) and `RUNS/originals/<key>.png`. The rule of every extension is written in the file header |
+| `topup_fetch.py`, `topup_stop.py` | The top-up rule and the stopping point of batch 4 (top up until 200 photos have sensitive cues) |
 
-## 关键设定
+## Key settings
 
-| 设定 | 值 | 在哪 |
+| Setting | Value | Where |
 |---|---|---|
-| 候选地点 | 真实地点 + 8 个半径 × 8 个方位 + 150 个固定点 = 215 | `../common/common.py` |
-| 温度 | `softmax(分数 / 1.33)` | 各打分和分析脚本 |
-| 抹掉区域的方式 | SD 1.5 inpainting，每个组合 4 个种子 | `render_coalitions.py` |
-| 选择规则 | 证据密度高于整图平均，8 个尺度中 ≥ 5 个 | `cue_table.py` |
+| Candidate places | the true place + 8 radii × 8 bearings + 150 fixed places = 215 | `../common/common.py` |
+| Temperature | `softmax(score / 1.33)` | the scoring and analysis scripts |
+| How a region is erased | SD 1.5 inpainting, 4 seeds per set of players | `render_coalitions.py` |
+| Selection rule | evidence density above the photo's average at ≥ 5 of 8 scales | `cue_table.py` |
 
-## 结果
+## Result
 
-222 张照片中 200 张有敏感线索，共 459 条。各类别的敏感比例和可靠性检验见 `ANALYSIS_groups.md`。
+200 of the 222 photos have sensitive cues, 459 cues in total. The share of sensitive regions per category and the reliability checks are in `ANALYSIS_groups.md`.

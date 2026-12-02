@@ -1,6 +1,6 @@
 # GeoBayes: which parts of a photo leak its location, and what protection buys
 
-**New here? Read [HANDOVER.md](HANDOVER.md) (in Chinese).** It covers the framework, how to rerun every result, the environment, where the data lives and the open items.
+**New here? Read [HANDOVER.md](HANDOVER.md).** It covers the framework, how to rerun every result, the environment, where the data lives and the open items.
 
 Leakage is measured with one frozen attacker, **GeoCLIP**: its belief over 215 candidate places per photo, and how far a released photo moves that belief (mPL, nats per 1000 km).
 

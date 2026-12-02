@@ -1,57 +1,57 @@
-# ④ 效用评估：下游任务
+# Block 4: Utility, downstream tasks
 
-**问题。** 别人拿到保护后的发布图去做别的任务（认场景、检测物体、回答属性问题），得到的答案还和在原图上一样吗？
+**Question.** When someone takes a protected release and uses it for another task (recognising the scene, detecting objects, answering attribute questions), are the answers the same as on the original photo?
 
-项目总览见 [HANDOVER.md](../../HANDOVER.md)。本实验读区块 ② 的发布图，所以要在它跑完后运行。
+The project overview is in [HANDOVER.md](../../HANDOVER.md). This experiment reads the releases of block 2, so it runs after that block has finished.
 
-- 代码和结果表：本文件夹
-- 大文件：`D:/GeoBayes_runs/utility_tasks_20261019/`（`scene/`，`objects/`，`attributes/`，`references/`）
-- 所有脚本都用 uv 的 Python 3.12 运行
+- Code and result tables: this folder
+- Large files: `D:/GeoBayes_runs/utility_tasks_20261019/` (`scene/`, `objects/`, `attributes/`, `references/`), written `RUNS/` below
+- Every script runs with the uv Python 3.12, written `<py312>` below
 
-## 怎么衡量
+## What is measured
 
-im2gps3k 没有这些任务的标注，所以把**任务在原图上的输出当作标准答案**，发布图的效用 = 它的输出与原图输出的一致率（原图 = 100%）。这衡量的是"答案有没有被保护改掉"，不是"答案对不对"。
+im2gps3k has no labels for these tasks, so **the output of a task on the original photo is taken as the reference answer**, and the utility of a release is the rate at which its output agrees with the output on the original (original = 100%). This measures whether protection changed the answer, not whether the answer is correct.
 
-每张照片 38 张图：原图、参考图 R、36 张发布图（9 个 ε × 4 次）。200 张照片共 7600 张图。
+Each photo has 38 images: the original, the reference release R and 36 releases (9 values of ε × 4 draws). For 200 photos that is 7600 images.
 
-| 任务 | 模型 | 一致率怎么算 |
+| Task | Model | How agreement is computed |
 |---|---|---|
-| scene 场景 | CLIP ViT-L/14 零样本，Places365 的 365 类 | top-1 标签相同；top-5 重合；室内/室外相同 |
-| objects 物体 | Grounding DINO base，COCO 80 类 | 检测框 F1（重绘区域内、外分开算）；出现的类别 F1；人数分档 |
-| attributes 属性 | Qwen2-VL-7B，6 个选择题（室内外、时段、天气、季节、人物、主体） | 答案相同 |
+| scene | CLIP ViT-L/14 zero-shot, the 365 classes of Places365 | same top-1 label; top-5 overlap; same indoor/outdoor |
+| objects | Grounding DINO base, the 80 COCO classes | box F1 (inside and outside the redrawn regions separately); F1 of the classes present; people-count bin |
+| attributes | Qwen2-VL-7B, 6 multiple-choice questions (indoor/outdoor, time of day, weather, season, people, main subject) | same answer |
 
-精确定义（提示词、阈值、分辨率）都在 `tasks.py` 和 `analyze_tasks.py` 的 docstring 里，在出任何数字之前写定。
+The exact definitions (prompts, thresholds, resolutions) are in the docstrings of `tasks.py` and `analyze_tasks.py`, fixed before any number was produced.
 
-## 怎么跑
+## How to run
 
-| 命令 | 设备 | 做什么 | 耗时 |
+| Command | Device | What it does | Time |
 |---|---|---|---|
-| `./run.sh` | GPU | 三个任务跑完 200 张照片，然后 `analyze_tasks.py` | 约 3 小时 |
-| `./run_references.sh` | GPU | 两个对照发布图上的全部效用指标，然后 `analyze_references.py` | 约 40 分钟 |
-| `<py312> gray_mpl.py` | GPU | 两个对照发布图的 mPL | 未单独计时 |
-| `<py312> analyze_tasks.py` | CPU | 重新算表 | 几分钟 |
-| `<py312> plot_all_utility.py`，`plot_utility_table.py` | CPU | 汇总图 | 几分钟 |
+| `./run.sh` | GPU | The three tasks on all 200 photos, then `analyze_tasks.py` | about 3 hours |
+| `./run_references.sh` | GPU | Every utility measure on the two control releases, then `analyze_references.py` | about 40 minutes |
+| `<py312> gray_mpl.py` | GPU | mPL of the two control releases | not timed separately |
+| `<py312> analyze_tasks.py` | CPU | Recomputes the tables | a few minutes |
+| `<py312> plot_all_utility.py`, `plot_utility_table.py` | CPU | Summary figures | a few minutes |
 
-`tasks.py` 可续跑：`<py312> tasks.py scene|objects|attributes [--limit N] [--keys k1,k2]`。
+`tasks.py` can be resumed: `<py312> tasks.py scene|objects|attributes [--limit N] [--keys k1,k2]`.
 
-Places365 的两个标签文件放在 `D:/GeoBayes_runs/utility_tasks_20261019/places365/`。
+The two Places365 label files are in `D:/GeoBayes_runs/utility_tasks_20261019/places365/`.
 
-## 文件地图
+## File map
 
-| 脚本 | 输出 | 内容 |
+| Script | Output | Content |
 |---|---|---|
-| `tasks.py` | `RUNS/<task>/<key>.npz` 或 `.json` | 三个任务在所有图上的原始输出 |
-| `analyze_tasks.py` | `ANALYSIS_utility_tasks.md`，`utility_tasks_stats.json`，`fig_utility_tasks` | 一致率随 ε |
-| `references.py make\|sc\|gr` | `RUNS/references/` | 两个对照：**gray-out**（敏感区域涂灰，即直接删掉）和 **JPEG 90**（原图重压缩，即基本不动） |
-| `analyze_references.py` | `ANALYSIS_references.md`，`fig_references` | mechanism A 与两个对照并排 |
-| `gray_mpl.py` | `ANALYSIS_gray_mpl.md`，`fig_gray_mpl` | 两个对照的 mPL |
-| `plot_all_utility.py` | `fig_all_utility` | 所有效用指标随 ε 的总览图 |
-| `plot_utility_table.py` | `fig_utility_table` | 汇总表画成图 |
+| `tasks.py` | `RUNS/<task>/<key>.npz` or `.json` | The raw outputs of the three tasks on every image |
+| `analyze_tasks.py` | `ANALYSIS_utility_tasks.md`, `utility_tasks_stats.json`, `fig_utility_tasks` | Agreement against ε |
+| `references.py make\|sc\|gr` | `RUNS/references/` | Two controls: **gray-out** (the sensitive regions painted gray, i.e. simply removed) and **JPEG 90** (the original recompressed, i.e. almost untouched) |
+| `analyze_references.py` | `ANALYSIS_references.md`, `fig_references` | Mechanism A next to the two controls |
+| `gray_mpl.py` | `ANALYSIS_gray_mpl.md`, `fig_gray_mpl` | mPL of the two controls |
+| `plot_all_utility.py` | `fig_all_utility` | Overview of every utility measure against ε |
+| `plot_utility_table.py` | `fig_utility_table` | The summary table drawn as a figure |
 
-## 结论
+## Conclusions
 
-见 `ANALYSIS_utility_tasks.md` 的 Summary 表。
+See the Summary table of `ANALYSIS_utility_tasks.md`.
 
-- 多数任务的一致率在 ε 从 0.05 到 10 之间几乎不变，例如场景 top-1 约 26–29%，室内/室外约 85%。原因是 mechanism A 在每个 ε 都把敏感区域整块重绘，重绘内容与原图的相似度不随 ε 变化。
-- 随 ε 明显上升的有：位置任务（750 km 内 26.6% → 39.5%，2500 km 内 46.8% → 63.9%），以及两个属性问题（人物 +8.2 个百分点，主体 +9.2）。
-- 重绘区域内的物体几乎都保不住（检测框 F1 约 5%），区域外的保留约 57%。
+- For most tasks agreement hardly changes between ε = 0.05 and ε = 10; for example scene top-1 is about 26–29% and indoor/outdoor about 85%. The reason is that mechanism A redraws the sensitive regions in full at every ε, and the similarity of the redrawn content to the original does not depend on ε.
+- What rises clearly with ε: the location tasks (within 750 km 26.6% → 39.5%, within 2500 km 46.8% → 63.9%) and two attribute questions (people +8.2 percentage points, main subject +9.2).
+- Objects inside the redrawn regions are almost all lost (box F1 about 5%); outside the regions about 57% are kept.

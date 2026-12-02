@@ -1,30 +1,30 @@
-# ③ 计算 mPL
+# Block 3: Measure mPL
 
-**输入：** 发布图和参考图 R（区块 ②）。**输出：** 每张照片、每个 ε 的泄露量 mPL。**这是论文的主结果。**
+**Input:** the releases and the reference release R (block 2). **Output:** the leakage mPL of every photo at every ε. **This is the main result of the paper.**
 
-做法：
+How it is computed:
 
-1. GeoCLIP 给原图、参考图 R 和每张发布图在 215 个候选地点上打分，得到信念 `q = softmax(分数 / 1.33)`。
-2. 每个地点的证据：`F(c) = log q_发布图(c) − log q_R(c)`。
-3. mPL：对所有地点对取 `|F(a) − F(b)| / 距离(a, b)`，报告平均值和最大值，单位 nats/1000 km。
+1. GeoCLIP scores the original, the reference R and every release on the 215 candidate places, which gives the belief `q = softmax(score / 1.33)`.
+2. The evidence of each place: `F(c) = log q_release(c) − log q_R(c)`.
+3. mPL: `|F(a) − F(b)| / distance(a, b)` over all pairs of places. The mean and the maximum are reported, in nats per 1000 km.
 
-运行：`./run_mainline.sh mpl`（GPU 打分），`./run_mainline.sh tables`（CPU 出表和图）。`RUNS/` = `D:/GeoBayes_runs/attacker_first_20261011/`。
+Run: `./run_mainline.sh mpl` (scoring on the GPU), then `./run_mainline.sh tables` (tables and figures on the CPU). `RUNS/` = `D:/GeoBayes_runs/attacker_first_20261011/`.
 
-| 脚本 | 解释器 | 做什么 | 输出 |
+| Script | Interpreter | What it does | Output |
 |---|---|---|---|
-| `protect_a_score.py --corpus loc200` | uv Python 3.12 | GeoCLIP 打分 | `RUNS/protect_a_loc200_scores/<key>.npz` |
-| `protect_a_analyze.py --corpus loc200` | 系统 python | 由打分算 mPL，对照片汇总 | `ANALYSIS_protect_a_loc200.md`，`protect_a_loc200_stats.json`，`fig_protect_a_loc200*.png` |
-| `plot_walkthrough_a.py` | 系统 python | 一张照片走完 ①②③ 的示意图，最后一张是 mPL 曲线 | `fig_a_walk_1_cues` … `fig_a_walk_5_mpl` |
-| `protect_model_read.py` | 被导入 | mPL 读出的工具函数 | |
+| `protect_a_score.py --corpus loc200` | uv Python 3.12 | GeoCLIP scoring | `RUNS/protect_a_loc200_scores/<key>.npz` |
+| `protect_a_analyze.py --corpus loc200` | system python | Computes mPL from the scores and aggregates over photos | `ANALYSIS_protect_a_loc200.md`, `protect_a_loc200_stats.json`, `fig_protect_a_loc200*.png` |
+| `plot_walkthrough_a.py` | system python | One photo through blocks 1, 2 and 3; the last figure is the mPL curve | `fig_a_walk_1_cues` … `fig_a_walk_5_mpl` |
+| `protect_model_read.py` | imported | Helper functions for reading mPL | |
 
-## 结果
+## Result
 
-200 张照片，对地点对取平均，对照片取中位数：
+200 photos, mean over pairs of places, median over photos:
 
-| ε | 0.05 | 0.5 | 1 | 2 | 5 | 10 | 不保护 |
+| ε | 0.05 | 0.5 | 1 | 2 | 5 | 10 | unprotected |
 |---|---|---|---|---|---|---|---|
 | mPL | 0.49 | 1.51 | 1.91 | 2.07 | 2.68 | 2.75 | 4.54 |
 
-完整的表（含四分位、最大值口径）在 `ANALYSIS_protect_a_loc200.md`。
+The full table (with quartiles and the maximum version) is in `ANALYSIS_protect_a_loc200.md`.
 
-mPL ≤ ε 不是验收标准：这里是测量并与 ε 对比，不是证明上界。
+mPL ≤ ε is not a pass criterion: mPL is measured and compared with ε, not proved to be bounded by it.
